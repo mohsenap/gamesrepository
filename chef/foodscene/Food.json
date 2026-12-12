@@ -1,0 +1,4810 @@
+[
+  {
+    "Id": "bake_bread",
+    "Name": "پخت نان",
+    "ScriptPath": "foodscene/bake_bread/BakeBread.gd",
+    "category": "نان",
+    "version": 10,
+    "needToUpdate": false,
+    "assets": {
+      "materials": [
+        "Dough",
+        "Flour"
+      ],
+      "tools": [
+        "BreadBox",
+        "BreadOven",
+        "BreadPeel",
+        "PizzaPeel",
+        "RollingPin"
+      ],
+      "models": [
+        "foodmodels/BreadPeel.glb",
+        "foodmodels/Materials/Bread.glb",
+        "foodmodels/PizzaPeel.glb"
+      ],
+      "files": [
+        "foodmodels/BreadPeel.glb",
+        "foodmodels/Materials/Bread.glb",
+        "foodmodels/PizzaPeel.glb",
+        "foodscene/bake_bread/BakeBread.gd",
+        "foodscene/bake_bread/BreadStation.gd",
+        "foodscene/bake_bread/bake_bread-plan.txt",
+        "foodscene/bake_bread/sound/bake.mp3",
+        "foodscene/bake_bread/sound/box.mp3",
+        "foodscene/bake_bread/sound/finished.mp3",
+        "foodscene/bake_bread/sound/flour.mp3",
+        "foodscene/bake_bread/sound/order.mp3",
+        "foodscene/bake_bread/sound/roll_first.mp3",
+        "foodscene/bake_bread/sound/roll_second.mp3",
+        "foodscene/bake_bread/sound/welcome.mp3",
+        "foodscene/chocolate_cake/PastryProps.gd",
+        "foodscene/joojeh_kabab/KababProps.gd",
+        "foodscene/shared/CounterFoodProps.gd",
+        "foodscene/shared/RecipeFlow.gd",
+        "foodscene/sharedsounds/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3",
+        "foodscene/sharedsounds/Colander_CuttingBoard_Plate_ServingTray.mp3",
+        "foodscene/sharedsounds/FryingPan_PotLid_StockPot.mp3",
+        "foodscene/sharedsounds/Oil_Spaghetti_TomatoPaste.mp3",
+        "foodscene/sharedsounds/Onion_Potato.mp3",
+        "foodscene/sharedsounds/Plate_ServingTray.mp3",
+        "foodscene/sharedsounds/bring_cart.mp3",
+        "foodscene/sharedsounds/close.mp3",
+        "foodscene/sharedsounds/deliver.mp3",
+        "foodscene/sharedsounds/drawer_close.mp3",
+        "foodscene/sharedsounds/drawer_open.mp3",
+        "foodscene/sharedsounds/fryingpan.mp3",
+        "foodscene/sharedsounds/open.mp3",
+        "foodscene/sharedsounds/pan_down.mp3",
+        "foodscene/sharedsounds/pour.mp3",
+        "foodscene/sharedsounds/push_cart.mp3"
+      ],
+      "kinds": [
+        "BreadBox",
+        "BreadOven",
+        "BreadPeel",
+        "Dough",
+        "Flour",
+        "PizzaPeel",
+        "RollingPin"
+      ],
+      "script": "foodscene/bake_bread/BakeBread.gd",
+      "manifest": "foodscene/bake_bread/bake_bread-plan.txt",
+      "pay": "free"
+    },
+    "checksums": {
+      "foodmodels/BreadPeel.glb": [
+        59668,
+        "ac2a1cf6cfafdf5eeafd425e445832e86fe768e6ea84a3abce5b0160c3551189"
+      ],
+      "foodmodels/Materials/Bread.glb": [
+        513592,
+        "9f23cdf0ddad85b142cf82392547183247c154de207fe573f098d0b3376a64dc"
+      ],
+      "foodmodels/PizzaPeel.glb": [
+        72860,
+        "e6f2d46550cda4e2237b9a71c8488378a8677f9a76619e82044cfa18afd4ffb0"
+      ],
+      "foodscene/bake_bread/BakeBread.gd": [
+        6065,
+        "7164a71e5e8e1f2516071a40b756890b203d22c7b63c9b12ab1d9969b9b80b13",
+        "12060723fbff6384b7695111e5b5e090e39f86fb9de8727b7d0be26001284daa"
+      ],
+      "foodscene/bake_bread/BreadStation.gd": [
+        1707,
+        "90c9020e2fc1e71dbbe603864b4360f386012f5762aec0658f23d23a1fffc307",
+        "aaa7176a46d43eb826e4100014356be677dcd1a06552288019d91475247bd8fd"
+      ],
+      "foodscene/bake_bread/bake_bread-plan.txt": [
+        6005,
+        "1b131c612bd3a5b80855af69ac06c2a8e9a0a5608b77c951fd786b0771d8c635",
+        "cacf3afccae87453ff5e0d89a924551b504ee6e4780768d13074c14ef9db52cc"
+      ],
+      "foodscene/bake_bread/sound/bake.mp3": [
+        103454,
+        "5ce4ae09b924763707d6131d723dc0b91e673d4e468aaac0f66423b5aabcd3d3"
+      ],
+      "foodscene/bake_bread/sound/box.mp3": [
+        122680,
+        "6bf84ab85acafb8822c5ac3715d8b1b7fe097e229fe4c18bb533ecdd931e9753"
+      ],
+      "foodscene/bake_bread/sound/finished.mp3": [
+        126442,
+        "0661ed8eb15e77db8874b3728f677663b6da1256a35dda45a0021f1c1b5fcff8"
+      ],
+      "foodscene/bake_bread/sound/flour.mp3": [
+        78794,
+        "1ea3a30096568bc480f71235fa577c12ed84f8c05bcf72787501bf21de97b36a"
+      ],
+      "foodscene/bake_bread/sound/order.mp3": [
+        84228,
+        "32a34844adabc55736afaeceedb8c3ba15ad62e1f42618c9b7fe0c5744b341bf"
+      ],
+      "foodscene/bake_bread/sound/roll_first.mp3": [
+        104708,
+        "cdaa8e191e3ed0fa91b57138df10de89fe1cf0d218c130a72adf8d08d965933f"
+      ],
+      "foodscene/bake_bread/sound/roll_second.mp3": [
+        85482,
+        "60fc489db45afa27e8c7680995fe922d8313d76a06cf988038e1a4a63840a2f8"
+      ],
+      "foodscene/bake_bread/sound/welcome.mp3": [
+        115993,
+        "b4f53c806a0fb9dc7d3bfa0e135f845672c64ad07637178a85c04ea2fb431c02"
+      ],
+      "foodscene/chocolate_cake/PastryProps.gd": [
+        3135,
+        "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
+        "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
+      ],
+      "foodscene/joojeh_kabab/KababProps.gd": [
+        6272,
+        "8a227cac0e1630c98d0072c835f4a729ff3ae1c0371051c2252939ebdff25198",
+        "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
+      ],
+      "foodscene/shared/CounterFoodProps.gd": [
+        6201,
+        "99979014e7c710b655fab84d913c91371d8e09f798d542f84a28527f827e6266",
+        "aaac5352020d39a274f847f70e7e63b2da486406cab646df533657128f28000c"
+      ],
+      "foodscene/shared/RecipeFlow.gd": [
+        30095,
+        "ed2dd884d8fdf027521252e3d0af6b74a3e6fdada490553a43150d0131b15a97",
+        "1b95729b55e1032b136a49a11e2cbc278f34f4f0a645c9b5470a77553675741b"
+      ],
+      "foodscene/sharedsounds/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3": [
+        32688,
+        "7e8508619159476fa64d423f1a5ae2fd4893dc5f131c8e5bd7bdbe5f3fbdc0ea"
+      ],
+      "foodscene/sharedsounds/Colander_CuttingBoard_Plate_ServingTray.mp3": [
+        32832,
+        "cdcc01d89169396c2cff9fc3b41ca86ec3b1c6e88885f411e39d4d2ea83606ac"
+      ],
+      "foodscene/sharedsounds/FryingPan_PotLid_StockPot.mp3": [
+        34848,
+        "7b08bfec6d098e5fbef246da25ae3c62c9090d3adcefb6c9a0aa6ffad2f08b15"
+      ],
+      "foodscene/sharedsounds/Oil_Spaghetti_TomatoPaste.mp3": [
+        45072,
+        "7d622b12ca916650a59bd5bdfc5ef9bc0e161e115b0358e1bef5435acebcfbdc"
+      ],
+      "foodscene/sharedsounds/Onion_Potato.mp3": [
+        39456,
+        "ee509e8ba09cb718fee0ef19d9c858b3637c7593393f71474eb435f6c6482daa"
+      ],
+      "foodscene/sharedsounds/Plate_ServingTray.mp3": [
+        21312,
+        "27247d347b0d42e13c6095870d84f05db96a9f8a82bcbff62c5b1c8e4d2bc6e3"
+      ],
+      "foodscene/sharedsounds/bring_cart.mp3": [
+        33552,
+        "c2c8d9117a9c70aaae3f05af7da3309e95a69d36334889c61fa744bf1c5c60fe"
+      ],
+      "foodscene/sharedsounds/close.mp3": [
+        20016,
+        "7d103be648cc197ed754c5313d68370a4d32014c96c996dbda8e19a91a7d0195"
+      ],
+      "foodscene/sharedsounds/deliver.mp3": [
+        61901,
+        "ff21630ff3bde10d424867faf3e56ce3e28af5bef70d4a69c8c9b785f9544639"
+      ],
+      "foodscene/sharedsounds/drawer_close.mp3": [
+        13104,
+        "f6b039697c5869bf0d06ec8cac90fd379d0d593c063b46f61883e6c47e3070bd"
+      ],
+      "foodscene/sharedsounds/drawer_open.mp3": [
+        52705,
+        "ca7fd3f6cfbb5ccbfbb09778c5d95090316fb263f5fd872af2a857d92b5585c5"
+      ],
+      "foodscene/sharedsounds/fryingpan.mp3": [
+        69424,
+        "44b1e987e7d2cc4262788be625f5a8c03eff2bd6a44357a70f051397a1ae8b68"
+      ],
+      "foodscene/sharedsounds/open.mp3": [
+        54377,
+        "b2618290ba0fd68fc6e25710d408edb33b6326fe320b0d78f6b97ce08f1f414c"
+      ],
+      "foodscene/sharedsounds/pan_down.mp3": [
+        57721,
+        "e5dc42939463e266cfbc43c71e8186351e53304b5cbc962230c9adcd2ce436c7"
+      ],
+      "foodscene/sharedsounds/pour.mp3": [
+        57721,
+        "4a97e91f4fc6ac8105a00c213f24be993efb72834325283fc3b6ed4c11dad9ca"
+      ],
+      "foodscene/sharedsounds/push_cart.mp3": [
+        31680,
+        "a0a10d84ce012bb3387426c3b6413a6eddfe2f46eafe0ef34779b5b40e824225"
+      ]
+    },
+    "RequiredPay": "free"
+  },
+  {
+    "Id": "nimroo",
+    "Name": "نیمرو",
+    "ScriptPath": "foodscene/nimroo/FriedEgg.gd",
+    "category": "صبحانه",
+    "version": 8,
+    "needToUpdate": false,
+    "assets": {
+      "materials": [
+        "Bread",
+        "Egg",
+        "Oil",
+        "Salt"
+      ],
+      "tools": [
+        "FryingPan",
+        "Plate",
+        "Spatula"
+      ],
+      "models": [
+        "foodmodels/Materials/Bread.glb",
+        "foodmodels/Materials/Egg.glb",
+        "foodmodels/Materials/Oil.glb",
+        "foodmodels/Materials/Salt.glb",
+        "foodmodels/Prepared/FriedEgg.glb",
+        "foodmodels/Storage/EggCarton.glb",
+        "foodmodels/Tools/FryingPan.glb",
+        "foodmodels/Tools/Spatula.glb"
+      ],
+      "files": [
+        "foodmodels/Materials/Bread.glb",
+        "foodmodels/Materials/Egg.glb",
+        "foodmodels/Materials/Oil.glb",
+        "foodmodels/Materials/Salt.glb",
+        "foodmodels/Prepared/FriedEgg.glb",
+        "foodmodels/Storage/EggCarton.glb",
+        "foodmodels/Tools/FryingPan.glb",
+        "foodmodels/Tools/Spatula.glb",
+        "foodscene/chocolate_cake/PastryProps.gd",
+        "foodscene/joojeh_kabab/KababProps.gd",
+        "foodscene/nimroo/FriedEgg.gd",
+        "foodscene/nimroo/nimroo-plan.txt",
+        "foodscene/nimroo/sound/bread.mp3",
+        "foodscene/nimroo/sound/crack_and_season.mp3",
+        "foodscene/nimroo/sound/deliver_eggs.mp3",
+        "foodscene/nimroo/sound/deliver_table.mp3",
+        "foodscene/nimroo/sound/egg.mp3",
+        "foodscene/nimroo/sound/extinguish.mp3",
+        "foodscene/nimroo/sound/finished.mp3",
+        "foodscene/nimroo/sound/fry.mp3",
+        "foodscene/nimroo/sound/heat_oil.mp3",
+        "foodscene/nimroo/sound/ignite.mp3",
+        "foodscene/nimroo/sound/load_cart.mp3",
+        "foodscene/nimroo/sound/oil.mp3",
+        "foodscene/nimroo/sound/order.mp3",
+        "foodscene/nimroo/sound/pickup_plate.mp3",
+        "foodscene/nimroo/sound/plate.mp3",
+        "foodscene/nimroo/sound/salt.mp3",
+        "foodscene/nimroo/sound/serve.mp3",
+        "foodscene/nimroo/sound/servingtray.mp3",
+        "foodscene/nimroo/sound/spatula.mp3",
+        "foodscene/nimroo/sound/teaspoon.mp3",
+        "foodscene/nimroo/sound/welcome.mp3",
+        "foodscene/shared/CounterFoodProps.gd",
+        "foodscene/shared/RecipeFlow.gd",
+        "foodscene/sharedsounds/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3",
+        "foodscene/sharedsounds/Colander_CuttingBoard_Plate_ServingTray.mp3",
+        "foodscene/sharedsounds/FryingPan_PotLid_StockPot.mp3",
+        "foodscene/sharedsounds/Oil_Spaghetti_TomatoPaste.mp3",
+        "foodscene/sharedsounds/Onion_Potato.mp3",
+        "foodscene/sharedsounds/Plate_ServingTray.mp3",
+        "foodscene/sharedsounds/bring_cart.mp3",
+        "foodscene/sharedsounds/close.mp3",
+        "foodscene/sharedsounds/deliver.mp3",
+        "foodscene/sharedsounds/drawer_close.mp3",
+        "foodscene/sharedsounds/drawer_open.mp3",
+        "foodscene/sharedsounds/fryingpan.mp3",
+        "foodscene/sharedsounds/open.mp3",
+        "foodscene/sharedsounds/pan_down.mp3",
+        "foodscene/sharedsounds/pour.mp3",
+        "foodscene/sharedsounds/push_cart.mp3"
+      ],
+      "kinds": [
+        "Bread",
+        "Egg",
+        "EggCarton",
+        "FryingPan",
+        "Oil",
+        "Plate",
+        "Salt",
+        "Spatula"
+      ],
+      "script": "foodscene/nimroo/FriedEgg.gd",
+      "manifest": "foodscene/nimroo/nimroo-plan.txt",
+      "pay": "free"
+    },
+    "checksums": {
+      "foodmodels/Materials/Bread.glb": [
+        513592,
+        "9f23cdf0ddad85b142cf82392547183247c154de207fe573f098d0b3376a64dc"
+      ],
+      "foodmodels/Materials/Egg.glb": [
+        24928,
+        "9b66b9c425a30783ec6f19940f42eeb7a306a56cb5ad683b0a879b1019b30f35"
+      ],
+      "foodmodels/Materials/Oil.glb": [
+        54312,
+        "a5733b2d0ad3da02cbcf83442726e4dbe6414fa91b7e61ae7cd1fa449e17315d"
+      ],
+      "foodmodels/Materials/Salt.glb": [
+        33272,
+        "ae9c76d0d6504ebc89a0eced2d7a0fdda8251c12e943507e8788077d9c2ebc64"
+      ],
+      "foodmodels/Prepared/FriedEgg.glb": [
+        37584,
+        "06f0c0cf5e8490876afffecd938ffac220d2e4fecba58fab016232a9f7d88c66"
+      ],
+      "foodmodels/Storage/EggCarton.glb": [
+        1505824,
+        "2df834804f847b89bf93e8409203a541a8b330156ed33db64f47e41362c604b2"
+      ],
+      "foodmodels/Tools/FryingPan.glb": [
+        75748,
+        "4b4f3c44abd1a20c225e7238e7e695aac21ab1f8f10e936eccc5abde165a8384"
+      ],
+      "foodmodels/Tools/Spatula.glb": [
+        17792,
+        "7684f3f30ac28e1984a6a6685cef50e5dbe77672f276a9e9dc97f7da8c7c7e58"
+      ],
+      "foodscene/chocolate_cake/PastryProps.gd": [
+        3135,
+        "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
+        "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
+      ],
+      "foodscene/joojeh_kabab/KababProps.gd": [
+        6272,
+        "8a227cac0e1630c98d0072c835f4a729ff3ae1c0371051c2252939ebdff25198",
+        "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
+      ],
+      "foodscene/nimroo/FriedEgg.gd": [
+        11698,
+        "855d8dad37019e49730d60b1edcbb28b929fa211dc238b8c1c9e12f5024ed5ef",
+        "8d0a3a051eb07aad50a27e077fdf5853cd6bb4a284c29abbe3dedac9d17395b8"
+      ],
+      "foodscene/nimroo/nimroo-plan.txt": [
+        19089,
+        "0456f7239cb29b279368146c1ca689a055e51fd61714b087a9ac32308c4df66f",
+        "ef0443a4ff856153b2ec2c94fd7e0df861fcf41276002f2dd30b7077b8747956"
+      ],
+      "foodscene/nimroo/sound/bread.mp3": [
+        81963,
+        "7e9bf4f6d4ca67a99abf3ea47b1c51a52edcfb7d92d0b4a8d41dcac63c47fe79"
+      ],
+      "foodscene/nimroo/sound/crack_and_season.mp3": [
+        126266,
+        "a1b9c97368ef2e25172d91c716c183abd55b0194c0f34033cbbd47f921deceeb"
+      ],
+      "foodscene/nimroo/sound/deliver_eggs.mp3": [
+        74857,
+        "b8cfd05f56d851a64ee68a7b6a9ce2ff46854c92d6c7d4ee9820492aee4915c7"
+      ],
+      "foodscene/nimroo/sound/deliver_table.mp3": [
+        82798,
+        "40168118f73fc9591091274e57a571c4335f9afd6c19507640e1433544231856"
+      ],
+      "foodscene/nimroo/sound/egg.mp3": [
+        98681,
+        "7b0c4053e6ecda430b659c03e552af6bba7f35bf02e0098f69ac85f3a0fa9b8c"
+      ],
+      "foodscene/nimroo/sound/extinguish.mp3": [
+        54795,
+        "ce6c75be41781954275bc7628cc13c45b81a8894b3a163f527dc37ce2860b668"
+      ],
+      "foodscene/nimroo/sound/finished.mp3": [
+        126266,
+        "969a77a556afbc765154ce99ba266b8cec9ce083a42e3a688cfb688610c74758"
+      ],
+      "foodscene/nimroo/sound/fry.mp3": [
+        115399,
+        "22f0bbb0dd2517dcf50286323302bc722b3a37a60f84e72c8ab1842bc7a3e28d"
+      ],
+      "foodscene/nimroo/sound/heat_oil.mp3": [
+        77365,
+        "bd0fbaba198f36cd5cb824e7f7e9bebd952c5bc68ecd871036f4abd3e493f687"
+      ],
+      "foodscene/nimroo/sound/ignite.mp3": [
+        96591,
+        "36ad49549bed9cc44eb5e8d9212880eccb64cb273154bad4fd2fbb553cd5bdae"
+      ],
+      "foodscene/nimroo/sound/load_cart.mp3": [
+        42256,
+        "1c8110c64e8f831d3a231d515bf3c25198ace88f344f63a43390c69abfc4c7ba"
+      ],
+      "foodscene/nimroo/sound/oil.mp3": [
+        85306,
+        "069def9db49cb0ec5612dcd8dce386f4687b382da9f93397ec2053eb89a4cc3b"
+      ],
+      "foodscene/nimroo/sound/order.mp3": [
+        30816,
+        "6247716594ec731fbbfd1c3d0f5dea32a449cc21c3d5285c5ed0ccd1d6a72f32"
+      ],
+      "foodscene/nimroo/sound/pickup_plate.mp3": [
+        69842,
+        "d53ae1479cc2d61617a5799d7502cc92556729a130c06e34301162ef8defdcd1"
+      ],
+      "foodscene/nimroo/sound/plate.mp3": [
+        116653,
+        "363b51fc2deb82afff168f2539df9be90e168056bd70145ef766ca2a361dbbad"
+      ],
+      "foodscene/nimroo/sound/salt.mp3": [
+        94083,
+        "28cb1a1034b3ff9ab325e308089ed62b00723e50976d6155cf0f8eaed4ae79ef"
+      ],
+      "foodscene/nimroo/sound/serve.mp3": [
+        42674,
+        "e744ee2451370e242a01a1cdfbfa0e8591c1ba3f1b3600107d645387570720de"
+      ],
+      "foodscene/nimroo/sound/servingtray.mp3": [
+        87396,
+        "7ce82b15e85fe3523673296807fcc93933badb3beea8d2c14a388f4c5928210b"
+      ],
+      "foodscene/nimroo/sound/spatula.mp3": [
+        87396,
+        "24f9b6ff853d8eef3f588b04937e28a41bef67169f4a582803d3ada8c0efb87e"
+      ],
+      "foodscene/nimroo/sound/teaspoon.mp3": [
+        51452,
+        "0dbce6e170d0e02b75883b5c61b24f3a84b68dee04faf58e0c67122710abbc12"
+      ],
+      "foodscene/nimroo/sound/welcome.mp3": [
+        405463,
+        "a19c0ed917bdb089ce2e2190f0aa0ab1cf2affadfa319803122deaca55438bfa"
+      ],
+      "foodscene/shared/CounterFoodProps.gd": [
+        6201,
+        "99979014e7c710b655fab84d913c91371d8e09f798d542f84a28527f827e6266",
+        "aaac5352020d39a274f847f70e7e63b2da486406cab646df533657128f28000c"
+      ],
+      "foodscene/shared/RecipeFlow.gd": [
+        30095,
+        "ed2dd884d8fdf027521252e3d0af6b74a3e6fdada490553a43150d0131b15a97",
+        "1b95729b55e1032b136a49a11e2cbc278f34f4f0a645c9b5470a77553675741b"
+      ],
+      "foodscene/sharedsounds/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3": [
+        32688,
+        "7e8508619159476fa64d423f1a5ae2fd4893dc5f131c8e5bd7bdbe5f3fbdc0ea"
+      ],
+      "foodscene/sharedsounds/Colander_CuttingBoard_Plate_ServingTray.mp3": [
+        32832,
+        "cdcc01d89169396c2cff9fc3b41ca86ec3b1c6e88885f411e39d4d2ea83606ac"
+      ],
+      "foodscene/sharedsounds/FryingPan_PotLid_StockPot.mp3": [
+        34848,
+        "7b08bfec6d098e5fbef246da25ae3c62c9090d3adcefb6c9a0aa6ffad2f08b15"
+      ],
+      "foodscene/sharedsounds/Oil_Spaghetti_TomatoPaste.mp3": [
+        45072,
+        "7d622b12ca916650a59bd5bdfc5ef9bc0e161e115b0358e1bef5435acebcfbdc"
+      ],
+      "foodscene/sharedsounds/Onion_Potato.mp3": [
+        39456,
+        "ee509e8ba09cb718fee0ef19d9c858b3637c7593393f71474eb435f6c6482daa"
+      ],
+      "foodscene/sharedsounds/Plate_ServingTray.mp3": [
+        21312,
+        "27247d347b0d42e13c6095870d84f05db96a9f8a82bcbff62c5b1c8e4d2bc6e3"
+      ],
+      "foodscene/sharedsounds/bring_cart.mp3": [
+        33552,
+        "c2c8d9117a9c70aaae3f05af7da3309e95a69d36334889c61fa744bf1c5c60fe"
+      ],
+      "foodscene/sharedsounds/close.mp3": [
+        20016,
+        "7d103be648cc197ed754c5313d68370a4d32014c96c996dbda8e19a91a7d0195"
+      ],
+      "foodscene/sharedsounds/deliver.mp3": [
+        61901,
+        "ff21630ff3bde10d424867faf3e56ce3e28af5bef70d4a69c8c9b785f9544639"
+      ],
+      "foodscene/sharedsounds/drawer_close.mp3": [
+        13104,
+        "f6b039697c5869bf0d06ec8cac90fd379d0d593c063b46f61883e6c47e3070bd"
+      ],
+      "foodscene/sharedsounds/drawer_open.mp3": [
+        52705,
+        "ca7fd3f6cfbb5ccbfbb09778c5d95090316fb263f5fd872af2a857d92b5585c5"
+      ],
+      "foodscene/sharedsounds/fryingpan.mp3": [
+        69424,
+        "44b1e987e7d2cc4262788be625f5a8c03eff2bd6a44357a70f051397a1ae8b68"
+      ],
+      "foodscene/sharedsounds/open.mp3": [
+        54377,
+        "b2618290ba0fd68fc6e25710d408edb33b6326fe320b0d78f6b97ce08f1f414c"
+      ],
+      "foodscene/sharedsounds/pan_down.mp3": [
+        57721,
+        "e5dc42939463e266cfbc43c71e8186351e53304b5cbc962230c9adcd2ce436c7"
+      ],
+      "foodscene/sharedsounds/pour.mp3": [
+        57721,
+        "4a97e91f4fc6ac8105a00c213f24be993efb72834325283fc3b6ed4c11dad9ca"
+      ],
+      "foodscene/sharedsounds/push_cart.mp3": [
+        31680,
+        "a0a10d84ce012bb3387426c3b6413a6eddfe2f46eafe0ef34779b5b40e824225"
+      ]
+    },
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "املت گوجه‌فرنگی",
+    "category": "صبحانه",
+    "version": 1,
+    "needToUpdate": false,
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
+    "RequiredPay": "free"
+  },
+  {
+    "Id": "joojeh_kabab",
+    "Name": "جوجه کباب با پلو",
+    "ScriptPath": "foodscene/joojeh_kabab/JoojehKabab.gd",
+    "category": "غذای اصلی",
+    "version": 11,
+    "needToUpdate": false,
+    "assets": {
+      "materials": [
+        "BlackPepper",
+        "Chicken",
+        "LemonJuice",
+        "Oil",
+        "Onion",
+        "Potato",
+        "RiceBag",
+        "Saffron",
+        "Salt",
+        "Tomatoes",
+        "Yogurt"
+      ],
+      "tools": [
+        "Colander",
+        "CuttingBoard",
+        "MarinadeBowl",
+        "Platter",
+        "PotLid",
+        "RiceCup",
+        "SautePan",
+        "ServingTray",
+        "StockPot",
+        "TableKnife",
+        "Teaspoon"
+      ],
+      "models": [
+        "foodmodels/Materials/BlackPepper.glb",
+        "foodmodels/Materials/Oil.glb",
+        "foodmodels/Materials/Onion.glb",
+        "foodmodels/Materials/Potato.glb",
+        "foodmodels/Materials/Salt.glb",
+        "foodmodels/Prepared/BoiledSpaghetti.glb",
+        "foodmodels/Prepared/Makaroni.glb",
+        "foodmodels/Prepared/MeatSauce.glb",
+        "foodmodels/Tools/Colander.glb",
+        "foodmodels/Tools/CuttingBoard.glb",
+        "foodmodels/Tools/PotLid.glb",
+        "foodmodels/Tools/SautePan.glb",
+        "foodmodels/Tools/ServingTray.glb",
+        "foodmodels/Tools/StockPot.glb",
+        "foodmodels/Tools/TableKnife.glb"
+      ],
+      "files": [
+        "foodmodels/Materials/BlackPepper.glb",
+        "foodmodels/Materials/Oil.glb",
+        "foodmodels/Materials/Onion.glb",
+        "foodmodels/Materials/Potato.glb",
+        "foodmodels/Materials/Salt.glb",
+        "foodmodels/Prepared/BoiledSpaghetti.glb",
+        "foodmodels/Prepared/Makaroni.glb",
+        "foodmodels/Prepared/MeatSauce.glb",
+        "foodmodels/Tools/Colander.glb",
+        "foodmodels/Tools/CuttingBoard.glb",
+        "foodmodels/Tools/PotLid.glb",
+        "foodmodels/Tools/SautePan.glb",
+        "foodmodels/Tools/ServingTray.glb",
+        "foodmodels/Tools/StockPot.glb",
+        "foodmodels/Tools/TableKnife.glb",
+        "foodscene/chocolate_cake/PastryProps.gd",
+        "foodscene/joojeh_kabab/JoojehKabab.gd",
+        "foodscene/joojeh_kabab/KababProps.gd",
+        "foodscene/joojeh_kabab/joojeh_kabab-plan.txt",
+        "foodscene/joojeh_kabab/sound/BlackPepper.mp3",
+        "foodscene/joojeh_kabab/sound/Chicken.mp3",
+        "foodscene/joojeh_kabab/sound/Colander.mp3",
+        "foodscene/joojeh_kabab/sound/CuttingBoard.mp3",
+        "foodscene/joojeh_kabab/sound/LemonJuice.mp3",
+        "foodscene/joojeh_kabab/sound/MarinadeBowl.mp3",
+        "foodscene/joojeh_kabab/sound/MixBowl.mp3",
+        "foodscene/joojeh_kabab/sound/Oil.mp3",
+        "foodscene/joojeh_kabab/sound/Onion.mp3",
+        "foodscene/joojeh_kabab/sound/Platter.mp3",
+        "foodscene/joojeh_kabab/sound/PotLid.mp3",
+        "foodscene/joojeh_kabab/sound/Potato.mp3",
+        "foodscene/joojeh_kabab/sound/RiceBag.mp3",
+        "foodscene/joojeh_kabab/sound/RiceCup.mp3",
+        "foodscene/joojeh_kabab/sound/Saffron.mp3",
+        "foodscene/joojeh_kabab/sound/Salt.mp3",
+        "foodscene/joojeh_kabab/sound/SautePan.mp3",
+        "foodscene/joojeh_kabab/sound/ServingTray.mp3",
+        "foodscene/joojeh_kabab/sound/StockPot.mp3",
+        "foodscene/joojeh_kabab/sound/TableKnife.mp3",
+        "foodscene/joojeh_kabab/sound/Teaspoon.mp3",
+        "foodscene/joojeh_kabab/sound/Tomatoes.mp3",
+        "foodscene/joojeh_kabab/sound/Yogurt.mp3",
+        "foodscene/joojeh_kabab/sound/boil.mp3",
+        "foodscene/joojeh_kabab/sound/bring_cart.mp3",
+        "foodscene/joojeh_kabab/sound/cut.mp3",
+        "foodscene/joojeh_kabab/sound/deliver.mp3",
+        "foodscene/joojeh_kabab/sound/deliver_table.mp3",
+        "foodscene/joojeh_kabab/sound/drain.mp3",
+        "foodscene/joojeh_kabab/sound/finished.mp3",
+        "foodscene/joojeh_kabab/sound/grill.mp3",
+        "foodscene/joojeh_kabab/sound/load_cart.mp3",
+        "foodscene/joojeh_kabab/sound/marinade.mp3",
+        "foodscene/joojeh_kabab/sound/measure.mp3",
+        "foodscene/joojeh_kabab/sound/order.mp3",
+        "foodscene/joojeh_kabab/sound/plate.mp3",
+        "foodscene/joojeh_kabab/sound/push_cart.mp3",
+        "foodscene/joojeh_kabab/sound/rest.mp3",
+        "foodscene/joojeh_kabab/sound/steam.mp3",
+        "foodscene/joojeh_kabab/sound/tahdig.mp3",
+        "foodscene/joojeh_kabab/sound/thread.mp3",
+        "foodscene/joojeh_kabab/sound/wash.mp3",
+        "foodscene/joojeh_kabab/sound/welcome.mp3",
+        "foodscene/makaroni/Makaroni.gd",
+        "foodscene/shared/CounterFoodProps.gd",
+        "foodscene/shared/RecipeFlow.gd",
+        "foodscene/sharedsounds/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3",
+        "foodscene/sharedsounds/Colander_CuttingBoard_Plate_ServingTray.mp3",
+        "foodscene/sharedsounds/FryingPan_PotLid_StockPot.mp3",
+        "foodscene/sharedsounds/Oil_Spaghetti_TomatoPaste.mp3",
+        "foodscene/sharedsounds/Onion_Potato.mp3",
+        "foodscene/sharedsounds/Plate_ServingTray.mp3",
+        "foodscene/sharedsounds/bring_cart.mp3",
+        "foodscene/sharedsounds/close.mp3",
+        "foodscene/sharedsounds/deliver.mp3",
+        "foodscene/sharedsounds/drawer_close.mp3",
+        "foodscene/sharedsounds/drawer_open.mp3",
+        "foodscene/sharedsounds/fryingpan.mp3",
+        "foodscene/sharedsounds/open.mp3",
+        "foodscene/sharedsounds/pan_down.mp3",
+        "foodscene/sharedsounds/pour.mp3",
+        "foodscene/sharedsounds/push_cart.mp3"
+      ],
+      "kinds": [
+        "BlackPepper",
+        "Chicken",
+        "Colander",
+        "CuttingBoard",
+        "LemonJuice",
+        "MarinadeBowl",
+        "Oil",
+        "Onion",
+        "Platter",
+        "PotLid",
+        "Potato",
+        "RiceBag",
+        "RiceCup",
+        "Saffron",
+        "Salt",
+        "SautePan",
+        "ServingTray",
+        "StockPot",
+        "TableKnife",
+        "Teaspoon",
+        "Tomatoes",
+        "Yogurt"
+      ],
+      "script": "foodscene/joojeh_kabab/JoojehKabab.gd",
+      "manifest": "foodscene/joojeh_kabab/joojeh_kabab-plan.txt",
+      "pay": "free"
+    },
+    "checksums": {
+      "foodmodels/Materials/BlackPepper.glb": [
+        38956,
+        "25e614c757f9de06db6a2125e86ca6ed3dfcf3f2fddb0ba2ba66ce09fec44b4d"
+      ],
+      "foodmodels/Materials/Oil.glb": [
+        54312,
+        "a5733b2d0ad3da02cbcf83442726e4dbe6414fa91b7e61ae7cd1fa449e17315d"
+      ],
+      "foodmodels/Materials/Onion.glb": [
+        13856,
+        "d2f7927d87832335e98bc934bc83340fedd95356626ead8873de107bc28a32ad"
+      ],
+      "foodmodels/Materials/Potato.glb": [
+        58888,
+        "d080bbe1a0d798d88dbadfed19e8c258236ec9a06fe81c53855f57b98564f894"
+      ],
+      "foodmodels/Materials/Salt.glb": [
+        33272,
+        "ae9c76d0d6504ebc89a0eced2d7a0fdda8251c12e943507e8788077d9c2ebc64"
+      ],
+      "foodmodels/Prepared/BoiledSpaghetti.glb": [
+        501116,
+        "94e9dd7bd81be981a963df4292fed015bf2dcd1c4bc695f72636c990da9c73b0"
+      ],
+      "foodmodels/Prepared/Makaroni.glb": [
+        658292,
+        "00c3a899f23b9f41216efcc25a9fb33cf9f0b81636b777c1e9132fe404be5764"
+      ],
+      "foodmodels/Prepared/MeatSauce.glb": [
+        1050280,
+        "fe394c0856e2088a4bf7b838cd1e7d3dac7a98f7eeb34e3d05fa2103949fe826"
+      ],
+      "foodmodels/Tools/Colander.glb": [
+        208920,
+        "a5a967030303ace98214ade39943a404f5eae46a0cd779cd5b55add41ff03773"
+      ],
+      "foodmodels/Tools/CuttingBoard.glb": [
+        1776,
+        "5f679e29faf11e294c23ebee000f774562af5ef9e7c28b9296557829ddd75ae3"
+      ],
+      "foodmodels/Tools/PotLid.glb": [
+        60044,
+        "dabebe6c92566670500d341d8f978d01ae15176dfaa58c3bffad4b224f1337af"
+      ],
+      "foodmodels/Tools/SautePan.glb": [
+        6424892,
+        "7e1336de0d849a19b4a3078a978415e8cfc80ab12502712657ba666df3a6699b"
+      ],
+      "foodmodels/Tools/ServingTray.glb": [
+        370712,
+        "b4e75f03e8e40f7a5958041396e41a79b66447549005923e2a8b90f19bdedcb3"
+      ],
+      "foodmodels/Tools/StockPot.glb": [
+        69128,
+        "af319a1e52cb6ac881d9dc8fc85a3a8a75ef3104e3ae058716e5ee70b031bb43"
+      ],
+      "foodmodels/Tools/TableKnife.glb": [
+        3796,
+        "4e570594114a2c1f985788ee51ea0b351164e0265b8fc130e0438d1e22518f24"
+      ],
+      "foodscene/chocolate_cake/PastryProps.gd": [
+        3135,
+        "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
+        "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
+      ],
+      "foodscene/joojeh_kabab/JoojehKabab.gd": [
+        20139,
+        "2e0859e3269118469471b92de0c918376eabc4cf5f7e01b5bcdcde5fe04b8e66",
+        "0d1c07bd1edf0f33038a84cf6640e5ffcb3d582a728b4310da62dbb3535a5c8f"
+      ],
+      "foodscene/joojeh_kabab/KababProps.gd": [
+        6272,
+        "8a227cac0e1630c98d0072c835f4a729ff3ae1c0371051c2252939ebdff25198",
+        "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
+      ],
+      "foodscene/joojeh_kabab/joojeh_kabab-plan.txt": [
+        34617,
+        "c3d369af05d65f6b91bef2c8d39408179ba7b7ad5898971c4edf5aac358363fb",
+        "b33a9a69889bd6002de589dca939d8dc19703442fa3695e5f570c39631939f0e"
+      ],
+      "foodscene/joojeh_kabab/sound/BlackPepper.mp3": [
+        15408,
+        "4ec20cc4dc2d087d7ac06b1498d8407b20fc3d47a56e04e85b04d0910d16193e"
+      ],
+      "foodscene/joojeh_kabab/sound/Chicken.mp3": [
+        15120,
+        "f71e2f462cd56e6d3a210db0b05b3149dccd383a2837f192ab125406cf5aa909"
+      ],
+      "foodscene/joojeh_kabab/sound/Colander.mp3": [
+        53299,
+        "37c77e526262ed7f142010903f47fc89d0ebd73daa41dc6ec2281234deaece44"
+      ],
+      "foodscene/joojeh_kabab/sound/CuttingBoard.mp3": [
+        72525,
+        "d796cc1d06b94fa4b2046add4d61da0bdb232d378c322ebf453ef45083102de2"
+      ],
+      "foodscene/joojeh_kabab/sound/LemonJuice.mp3": [
+        13392,
+        "e18de7863f86501aca21840bfecc25d2d741385f0e0e6234416472e2c2c8aba5"
+      ],
+      "foodscene/joojeh_kabab/sound/MarinadeBowl.mp3": [
+        20880,
+        "39cbddd3db7b06277861a57924faa68be730bf53ecbcb95a371506b359fc6cf4"
+      ],
+      "foodscene/joojeh_kabab/sound/MixBowl.mp3": [
+        15120,
+        "8a7b0d4458ffa0b54f82e365e2def8e2659ccbee6e2aaa9d00a445f1d1e21ced"
+      ],
+      "foodscene/joojeh_kabab/sound/Oil.mp3": [
+        12672,
+        "103e900b3f6b1b6f5f35b3e1b4ca5befce3dfb00e684dc4190323963eb165b89"
+      ],
+      "foodscene/joojeh_kabab/sound/Onion.mp3": [
+        12528,
+        "595743af1b17425ea4b2ed33af5300e0d0cd866c6df28b85adf0132854c66a10"
+      ],
+      "foodscene/joojeh_kabab/sound/Platter.mp3": [
+        11808,
+        "398ebf203ef79a497e1ddf896b16cb817c2ddc2ba343c9fa06f9661152c9a215"
+      ],
+      "foodscene/joojeh_kabab/sound/PotLid.mp3": [
+        57061,
+        "3aeaf13523c4fd20bff4c0064bb8607d4b8371842fe00f065be502f4840e6e90"
+      ],
+      "foodscene/joojeh_kabab/sound/Potato.mp3": [
+        14256,
+        "275a318472a0daf632ec5eb6ef69a3c0609b6ec24122ad0b9deec51b7f4d170a"
+      ],
+      "foodscene/joojeh_kabab/sound/RiceBag.mp3": [
+        14544,
+        "7b3089fa1ac609196f1d6fe725d694cf34012e44d687c82c8b29a178f7188f84"
+      ],
+      "foodscene/joojeh_kabab/sound/RiceCup.mp3": [
+        13248,
+        "fc9823782df4c51c9d83a85cbbffebb7be25ceb2431a8aa04ccb857ca4176f2f"
+      ],
+      "foodscene/joojeh_kabab/sound/Saffron.mp3": [
+        14112,
+        "192a08e59d82fd0dabe7273c79f402a010da902407ee4090c15c4e03723440e4"
+      ],
+      "foodscene/joojeh_kabab/sound/Salt.mp3": [
+        12816,
+        "17b515bef7e36cb6c14348a7e8a72b12ae7a4afa72094f02f417150742fea8be"
+      ],
+      "foodscene/joojeh_kabab/sound/SautePan.mp3": [
+        17280,
+        "baf6d256131575cc5d84a6823e14feb7afa30c6c322cba5fae707009c254896b"
+      ],
+      "foodscene/joojeh_kabab/sound/ServingTray.mp3": [
+        21168,
+        "78848be80f127d703e7f9dfe71dd5045c7f05bdd5086f21919f8d36251a1af69"
+      ],
+      "foodscene/joojeh_kabab/sound/StockPot.mp3": [
+        62494,
+        "1c9b73e5ef217be4f5c82682340a1273f174be4e729963b9a739a35b4bfbc902"
+      ],
+      "foodscene/joojeh_kabab/sound/TableKnife.mp3": [
+        62494,
+        "914a6d472f8f25684d3f4a3a276d498c02750a3dc3ca4cf299312aac72740bfa"
+      ],
+      "foodscene/joojeh_kabab/sound/Teaspoon.mp3": [
+        12672,
+        "829892cd613c972d14117aec3a3efbccebd048b8bd587c3693ec028e7060b76f"
+      ],
+      "foodscene/joojeh_kabab/sound/Tomatoes.mp3": [
+        15264,
+        "1dd6e1a4bee3dc1c7dbe018f52a12aeddbea695f94b4c91f8ef5ee5d175be3cd"
+      ],
+      "foodscene/joojeh_kabab/sound/Yogurt.mp3": [
+        12384,
+        "ece8a2efb3a89be9e5ce9e034910eb6eb0a543fc4f3af6d5fb666175277e6f53"
+      ],
+      "foodscene/joojeh_kabab/sound/boil.mp3": [
+        67680,
+        "eb6664250a94c594e86008bb28f913ee880838bcc09ccb15afe9cb61ea672112"
+      ],
+      "foodscene/joojeh_kabab/sound/bring_cart.mp3": [
+        29808,
+        "0e2f7b020d437e548d7cd31cad7a7ac6c64fa203a25f5221fb951a9c7d7019b0"
+      ],
+      "foodscene/joojeh_kabab/sound/cut.mp3": [
+        52560,
+        "3b0e9425c43d9681f42f0b1f9724e151c4c4433f2bdbcc2a526de5603d6e9c0a"
+      ],
+      "foodscene/joojeh_kabab/sound/deliver.mp3": [
+        13824,
+        "ff1d8afb0d058d53ce74aec29668a1576b74684a237fc9010b9e3dd33f48a8d5"
+      ],
+      "foodscene/joojeh_kabab/sound/deliver_table.mp3": [
+        34128,
+        "fe3858d4f3a4ec85ea9fef1cdbfffe9c752fa47b2ad94444dc2fd48ab680864c"
+      ],
+      "foodscene/joojeh_kabab/sound/drain.mp3": [
+        27648,
+        "942884d9eb29b9bb0af4b3f8bca8af2d41c1bcc9b0028fde57ae4a5ed637b3f6"
+      ],
+      "foodscene/joojeh_kabab/sound/finished.mp3": [
+        33120,
+        "c2edf06bc19f73649716e710f121a01c05c92484b97545af80f0faee5aa833da"
+      ],
+      "foodscene/joojeh_kabab/sound/grill.mp3": [
+        75600,
+        "82a29412ab8c22cd54bd38f80f3929e4038ff0462f4200b8d1c0b638e4557ebf"
+      ],
+      "foodscene/joojeh_kabab/sound/load_cart.mp3": [
+        25632,
+        "90656abb6bd288e2974da6884eb74085f2daffb6ff704fd304bfdaeffbc97c41"
+      ],
+      "foodscene/joojeh_kabab/sound/marinade.mp3": [
+        87264,
+        "d83c0bcadc4ff8188fd29ae279a7fd704d1f1f9603902d7aa366a7a1fe4497a5"
+      ],
+      "foodscene/joojeh_kabab/sound/measure.mp3": [
+        30384,
+        "98d7358573ca2f2a859126dc4e2639399404d7b4ad60a5248b35c9ca1d33044e"
+      ],
+      "foodscene/joojeh_kabab/sound/order.mp3": [
+        36288,
+        "5f140186cbf03a7f60d563af40fb3d0affffa8e3107568eed190b64821e5113e"
+      ],
+      "foodscene/joojeh_kabab/sound/plate.mp3": [
+        43344,
+        "05bed3ed627051ddcb6281de8a3762b056e0a0e365914b75a4b47a8a3f2c6aa3"
+      ],
+      "foodscene/joojeh_kabab/sound/push_cart.mp3": [
+        28080,
+        "49c674f8deba1ec19c7bed72f897dbb602aed2197c8757b60313abc1741c37bf"
+      ],
+      "foodscene/joojeh_kabab/sound/rest.mp3": [
+        42192,
+        "4c4871696cab72dd3137ad010d0f245147847f36bf95708b67eeb2beeda147f3"
+      ],
+      "foodscene/joojeh_kabab/sound/steam.mp3": [
+        58464,
+        "caa73943f11e9392dbc9fe153ad01f832ac29b67f37e976c8127749da6e914a6"
+      ],
+      "foodscene/joojeh_kabab/sound/tahdig.mp3": [
+        45792,
+        "625a2a59a6660a51c21d8ebb0c5f739d0325dc93e27ad0ebb26897447b3da90a"
+      ],
+      "foodscene/joojeh_kabab/sound/thread.mp3": [
+        53280,
+        "5ead82c93ba041faf5192996d16a2ace154d5361aaaac4c65ad7ee336d5d76c4"
+      ],
+      "foodscene/joojeh_kabab/sound/wash.mp3": [
+        49968,
+        "737c78f38d820e9d825e5d12980491d6c9f3ac58b7fda58dfcf9ff6675ba5eac"
+      ],
+      "foodscene/joojeh_kabab/sound/welcome.mp3": [
+        44064,
+        "4b127331e608f089331035dd89bc8f9c436973d6a299f663d07102d4163509f7"
+      ],
+      "foodscene/makaroni/Makaroni.gd": [
+        12772,
+        "ba850abbdf9bf47de389554d999791bfa4ed45a8ad52daeaa1c650448b6d8db3",
+        "a9a4f33ecd091d3dcdaab50aa1309e3bb7f90c97257823f1d477b11538ee7ef9"
+      ],
+      "foodscene/shared/CounterFoodProps.gd": [
+        6201,
+        "99979014e7c710b655fab84d913c91371d8e09f798d542f84a28527f827e6266",
+        "aaac5352020d39a274f847f70e7e63b2da486406cab646df533657128f28000c"
+      ],
+      "foodscene/shared/RecipeFlow.gd": [
+        30095,
+        "ed2dd884d8fdf027521252e3d0af6b74a3e6fdada490553a43150d0131b15a97",
+        "1b95729b55e1032b136a49a11e2cbc278f34f4f0a645c9b5470a77553675741b"
+      ],
+      "foodscene/sharedsounds/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3": [
+        32688,
+        "7e8508619159476fa64d423f1a5ae2fd4893dc5f131c8e5bd7bdbe5f3fbdc0ea"
+      ],
+      "foodscene/sharedsounds/Colander_CuttingBoard_Plate_ServingTray.mp3": [
+        32832,
+        "cdcc01d89169396c2cff9fc3b41ca86ec3b1c6e88885f411e39d4d2ea83606ac"
+      ],
+      "foodscene/sharedsounds/FryingPan_PotLid_StockPot.mp3": [
+        34848,
+        "7b08bfec6d098e5fbef246da25ae3c62c9090d3adcefb6c9a0aa6ffad2f08b15"
+      ],
+      "foodscene/sharedsounds/Oil_Spaghetti_TomatoPaste.mp3": [
+        45072,
+        "7d622b12ca916650a59bd5bdfc5ef9bc0e161e115b0358e1bef5435acebcfbdc"
+      ],
+      "foodscene/sharedsounds/Onion_Potato.mp3": [
+        39456,
+        "ee509e8ba09cb718fee0ef19d9c858b3637c7593393f71474eb435f6c6482daa"
+      ],
+      "foodscene/sharedsounds/Plate_ServingTray.mp3": [
+        21312,
+        "27247d347b0d42e13c6095870d84f05db96a9f8a82bcbff62c5b1c8e4d2bc6e3"
+      ],
+      "foodscene/sharedsounds/bring_cart.mp3": [
+        33552,
+        "c2c8d9117a9c70aaae3f05af7da3309e95a69d36334889c61fa744bf1c5c60fe"
+      ],
+      "foodscene/sharedsounds/close.mp3": [
+        20016,
+        "7d103be648cc197ed754c5313d68370a4d32014c96c996dbda8e19a91a7d0195"
+      ],
+      "foodscene/sharedsounds/deliver.mp3": [
+        61901,
+        "ff21630ff3bde10d424867faf3e56ce3e28af5bef70d4a69c8c9b785f9544639"
+      ],
+      "foodscene/sharedsounds/drawer_close.mp3": [
+        13104,
+        "f6b039697c5869bf0d06ec8cac90fd379d0d593c063b46f61883e6c47e3070bd"
+      ],
+      "foodscene/sharedsounds/drawer_open.mp3": [
+        52705,
+        "ca7fd3f6cfbb5ccbfbb09778c5d95090316fb263f5fd872af2a857d92b5585c5"
+      ],
+      "foodscene/sharedsounds/fryingpan.mp3": [
+        69424,
+        "44b1e987e7d2cc4262788be625f5a8c03eff2bd6a44357a70f051397a1ae8b68"
+      ],
+      "foodscene/sharedsounds/open.mp3": [
+        54377,
+        "b2618290ba0fd68fc6e25710d408edb33b6326fe320b0d78f6b97ce08f1f414c"
+      ],
+      "foodscene/sharedsounds/pan_down.mp3": [
+        57721,
+        "e5dc42939463e266cfbc43c71e8186351e53304b5cbc962230c9adcd2ce436c7"
+      ],
+      "foodscene/sharedsounds/pour.mp3": [
+        57721,
+        "4a97e91f4fc6ac8105a00c213f24be993efb72834325283fc3b6ed4c11dad9ca"
+      ],
+      "foodscene/sharedsounds/push_cart.mp3": [
+        31680,
+        "a0a10d84ce012bb3387426c3b6413a6eddfe2f46eafe0ef34779b5b40e824225"
+      ]
+    },
+    "RequiredPay": "free"
+  },
+  {
+    "Id": "makaroni",
+    "Name": "ماکارانی",
+    "ScriptPath": "foodscene/makaroni/Makaroni.gd",
+    "category": "غذای اصلی",
+    "version": 11,
+    "needToUpdate": false,
+    "assets": {
+      "materials": [
+        "BlackPepper",
+        "Cumin",
+        "GroundBeef",
+        "Oil",
+        "Onion",
+        "Paprika",
+        "Potato",
+        "Salt",
+        "Spaghetti",
+        "TomatoPaste",
+        "Turmeric"
+      ],
+      "tools": [
+        "Colander",
+        "CuttingBoard",
+        "FryingPan",
+        "Platter",
+        "PotLid",
+        "StockPot",
+        "TableKnife"
+      ],
+      "models": [
+        "foodmodels/Materials/BlackPepper.glb",
+        "foodmodels/Materials/Cumin.glb",
+        "foodmodels/Materials/GroundBeef.glb",
+        "foodmodels/Materials/Oil.glb",
+        "foodmodels/Materials/Onion.glb",
+        "foodmodels/Materials/Paprika.glb",
+        "foodmodels/Materials/Potato.glb",
+        "foodmodels/Materials/Salt.glb",
+        "foodmodels/Materials/Spaghetti.glb",
+        "foodmodels/Materials/TomatoPaste.glb",
+        "foodmodels/Materials/Turmeric.glb",
+        "foodmodels/Prepared/BoiledSpaghetti.glb",
+        "foodmodels/Prepared/Makaroni.glb",
+        "foodmodels/Prepared/MeatSauce.glb",
+        "foodmodels/Tools/Colander.glb",
+        "foodmodels/Tools/CuttingBoard.glb",
+        "foodmodels/Tools/FryingPan.glb",
+        "foodmodels/Tools/PotLid.glb",
+        "foodmodels/Tools/StockPot.glb",
+        "foodmodels/Tools/TableKnife.glb"
+      ],
+      "files": [
+        "foodmodels/Materials/BlackPepper.glb",
+        "foodmodels/Materials/Cumin.glb",
+        "foodmodels/Materials/GroundBeef.glb",
+        "foodmodels/Materials/Oil.glb",
+        "foodmodels/Materials/Onion.glb",
+        "foodmodels/Materials/Paprika.glb",
+        "foodmodels/Materials/Potato.glb",
+        "foodmodels/Materials/Salt.glb",
+        "foodmodels/Materials/Spaghetti.glb",
+        "foodmodels/Materials/TomatoPaste.glb",
+        "foodmodels/Materials/Turmeric.glb",
+        "foodmodels/Prepared/BoiledSpaghetti.glb",
+        "foodmodels/Prepared/Makaroni.glb",
+        "foodmodels/Prepared/MeatSauce.glb",
+        "foodmodels/Tools/Colander.glb",
+        "foodmodels/Tools/CuttingBoard.glb",
+        "foodmodels/Tools/FryingPan.glb",
+        "foodmodels/Tools/PotLid.glb",
+        "foodmodels/Tools/StockPot.glb",
+        "foodmodels/Tools/TableKnife.glb",
+        "foodscene/chocolate_cake/PastryProps.gd",
+        "foodscene/joojeh_kabab/KababProps.gd",
+        "foodscene/makaroni/Makaroni.gd",
+        "foodscene/makaroni/makaroni-plan.txt",
+        "foodscene/makaroni/sound/BlackPepper.mp3",
+        "foodscene/makaroni/sound/Colander.mp3",
+        "foodscene/makaroni/sound/Cumin.mp3",
+        "foodscene/makaroni/sound/CuttingBoard.mp3",
+        "foodscene/makaroni/sound/GroundBeef.mp3",
+        "foodscene/makaroni/sound/Oil.mp3",
+        "foodscene/makaroni/sound/Onion.mp3",
+        "foodscene/makaroni/sound/Paprika.mp3",
+        "foodscene/makaroni/sound/Plate.mp3",
+        "foodscene/makaroni/sound/PotLid.mp3",
+        "foodscene/makaroni/sound/Potato.mp3",
+        "foodscene/makaroni/sound/Salt.mp3",
+        "foodscene/makaroni/sound/ServingTray.mp3",
+        "foodscene/makaroni/sound/Spaghetti.mp3",
+        "foodscene/makaroni/sound/Spatula.mp3",
+        "foodscene/makaroni/sound/StockPot.mp3",
+        "foodscene/makaroni/sound/TableKnife.mp3",
+        "foodscene/makaroni/sound/TomatoPaste.mp3",
+        "foodscene/makaroni/sound/Turmeric.mp3",
+        "foodscene/makaroni/sound/boil.mp3",
+        "foodscene/makaroni/sound/brown.mp3",
+        "foodscene/makaroni/sound/chop.mp3",
+        "foodscene/makaroni/sound/dish.mp3",
+        "foodscene/makaroni/sound/drain.mp3",
+        "foodscene/makaroni/sound/finished.mp3",
+        "foodscene/makaroni/sound/layer.mp3",
+        "foodscene/makaroni/sound/order.mp3",
+        "foodscene/makaroni/sound/pasta.mp3",
+        "foodscene/makaroni/sound/sauce.mp3",
+        "foodscene/makaroni/sound/saute.mp3",
+        "foodscene/makaroni/sound/serve.mp3",
+        "foodscene/makaroni/sound/steam.mp3",
+        "foodscene/makaroni/sound/tahdig.mp3",
+        "foodscene/makaroni/sound/welcome.mp3",
+        "foodscene/shared/CounterFoodProps.gd",
+        "foodscene/shared/RecipeFlow.gd",
+        "foodscene/sharedsounds/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3",
+        "foodscene/sharedsounds/Colander_CuttingBoard_Plate_ServingTray.mp3",
+        "foodscene/sharedsounds/FryingPan_PotLid_StockPot.mp3",
+        "foodscene/sharedsounds/Oil_Spaghetti_TomatoPaste.mp3",
+        "foodscene/sharedsounds/Onion_Potato.mp3",
+        "foodscene/sharedsounds/Plate_ServingTray.mp3",
+        "foodscene/sharedsounds/bring_cart.mp3",
+        "foodscene/sharedsounds/close.mp3",
+        "foodscene/sharedsounds/deliver.mp3",
+        "foodscene/sharedsounds/drawer_close.mp3",
+        "foodscene/sharedsounds/drawer_open.mp3",
+        "foodscene/sharedsounds/fryingpan.mp3",
+        "foodscene/sharedsounds/open.mp3",
+        "foodscene/sharedsounds/pan_down.mp3",
+        "foodscene/sharedsounds/pour.mp3",
+        "foodscene/sharedsounds/push_cart.mp3"
+      ],
+      "kinds": [
+        "BlackPepper",
+        "Colander",
+        "Cumin",
+        "CuttingBoard",
+        "FryingPan",
+        "GroundBeef",
+        "Oil",
+        "Onion",
+        "Paprika",
+        "Platter",
+        "PotLid",
+        "Potato",
+        "Salt",
+        "Spaghetti",
+        "StockPot",
+        "TableKnife",
+        "TomatoPaste",
+        "Turmeric"
+      ],
+      "script": "foodscene/makaroni/Makaroni.gd",
+      "manifest": "foodscene/makaroni/makaroni-plan.txt",
+      "pay": "free"
+    },
+    "checksums": {
+      "foodmodels/Materials/BlackPepper.glb": [
+        38956,
+        "25e614c757f9de06db6a2125e86ca6ed3dfcf3f2fddb0ba2ba66ce09fec44b4d"
+      ],
+      "foodmodels/Materials/Cumin.glb": [
+        38952,
+        "e4577c5f372f220b6a0c2647e7daf6d55801e76862de8bad866060eb025e2c09"
+      ],
+      "foodmodels/Materials/GroundBeef.glb": [
+        839296,
+        "fa0475527f4cad59f059ed58ad7e32f87f94fb18bfca2612bc7a4768a787ec7b"
+      ],
+      "foodmodels/Materials/Oil.glb": [
+        54312,
+        "a5733b2d0ad3da02cbcf83442726e4dbe6414fa91b7e61ae7cd1fa449e17315d"
+      ],
+      "foodmodels/Materials/Onion.glb": [
+        13856,
+        "d2f7927d87832335e98bc934bc83340fedd95356626ead8873de107bc28a32ad"
+      ],
+      "foodmodels/Materials/Paprika.glb": [
+        38952,
+        "f219113d8d2db4ae34b24871be5ea03e5e2d00817add07ce39a307da15ba6bc5"
+      ],
+      "foodmodels/Materials/Potato.glb": [
+        58888,
+        "d080bbe1a0d798d88dbadfed19e8c258236ec9a06fe81c53855f57b98564f894"
+      ],
+      "foodmodels/Materials/Salt.glb": [
+        33272,
+        "ae9c76d0d6504ebc89a0eced2d7a0fdda8251c12e943507e8788077d9c2ebc64"
+      ],
+      "foodmodels/Materials/Spaghetti.glb": [
+        129248,
+        "9a751e307913b599610f48897edb9c979c654e4bdad659ea08d5c21f31c3df41"
+      ],
+      "foodmodels/Materials/TomatoPaste.glb": [
+        32192,
+        "d84455cc9dfad07717f827251c165c77a9d61553a00fa00aebf9255b11975a93"
+      ],
+      "foodmodels/Materials/Turmeric.glb": [
+        38904,
+        "7f6e7da0e08ffc06d3b6bf4ba5b34e041d2d679364d93e3bee1174dbbbf8a14d"
+      ],
+      "foodmodels/Prepared/BoiledSpaghetti.glb": [
+        501116,
+        "94e9dd7bd81be981a963df4292fed015bf2dcd1c4bc695f72636c990da9c73b0"
+      ],
+      "foodmodels/Prepared/Makaroni.glb": [
+        658292,
+        "00c3a899f23b9f41216efcc25a9fb33cf9f0b81636b777c1e9132fe404be5764"
+      ],
+      "foodmodels/Prepared/MeatSauce.glb": [
+        1050280,
+        "fe394c0856e2088a4bf7b838cd1e7d3dac7a98f7eeb34e3d05fa2103949fe826"
+      ],
+      "foodmodels/Tools/Colander.glb": [
+        208920,
+        "a5a967030303ace98214ade39943a404f5eae46a0cd779cd5b55add41ff03773"
+      ],
+      "foodmodels/Tools/CuttingBoard.glb": [
+        1776,
+        "5f679e29faf11e294c23ebee000f774562af5ef9e7c28b9296557829ddd75ae3"
+      ],
+      "foodmodels/Tools/FryingPan.glb": [
+        75748,
+        "4b4f3c44abd1a20c225e7238e7e695aac21ab1f8f10e936eccc5abde165a8384"
+      ],
+      "foodmodels/Tools/PotLid.glb": [
+        60044,
+        "dabebe6c92566670500d341d8f978d01ae15176dfaa58c3bffad4b224f1337af"
+      ],
+      "foodmodels/Tools/StockPot.glb": [
+        69128,
+        "af319a1e52cb6ac881d9dc8fc85a3a8a75ef3104e3ae058716e5ee70b031bb43"
+      ],
+      "foodmodels/Tools/TableKnife.glb": [
+        3796,
+        "4e570594114a2c1f985788ee51ea0b351164e0265b8fc130e0438d1e22518f24"
+      ],
+      "foodscene/chocolate_cake/PastryProps.gd": [
+        3135,
+        "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
+        "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
+      ],
+      "foodscene/joojeh_kabab/KababProps.gd": [
+        6272,
+        "8a227cac0e1630c98d0072c835f4a729ff3ae1c0371051c2252939ebdff25198",
+        "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
+      ],
+      "foodscene/makaroni/Makaroni.gd": [
+        12772,
+        "ba850abbdf9bf47de389554d999791bfa4ed45a8ad52daeaa1c650448b6d8db3",
+        "a9a4f33ecd091d3dcdaab50aa1309e3bb7f90c97257823f1d477b11538ee7ef9"
+      ],
+      "foodscene/makaroni/makaroni-plan.txt": [
+        27395,
+        "e38b7b5604cfd348ff00cc40848a8038e257a94a7409f4b12129a788e88fb01b",
+        "50b3e9e2a288350198f655b7bf28463240dcffdb1b6302880ec2b3907dd14b56"
+      ],
+      "foodscene/makaroni/sound/BlackPepper.mp3": [
+        44522,
+        "9ad3029a3a8a1f4f1f606a7b3b016d7638046fa8c65759c0e2cb82a7d8ae1d4b"
+      ],
+      "foodscene/makaroni/sound/Colander.mp3": [
+        53299,
+        "37c77e526262ed7f142010903f47fc89d0ebd73daa41dc6ec2281234deaece44"
+      ],
+      "foodscene/makaroni/sound/Cumin.mp3": [
+        39506,
+        "30359c5a9447042204c36e8398c77c8d8aabd2dc3ebcb9e8e84e1bd5cac83542"
+      ],
+      "foodscene/makaroni/sound/CuttingBoard.mp3": [
+        72525,
+        "d796cc1d06b94fa4b2046add4d61da0bdb232d378c322ebf453ef45083102de2"
+      ],
+      "foodscene/makaroni/sound/GroundBeef.mp3": [
+        50791,
+        "743bc326ffe923b77ca44a86c550e255ea79cb1b57900494f460ae408b87a581"
+      ],
+      "foodscene/makaroni/sound/Oil.mp3": [
+        39506,
+        "4bc763a62e66fd29e9d93e8855514f8d7283b70b7ee094aba3a3c6b0615a3b8c"
+      ],
+      "foodscene/makaroni/sound/Onion.mp3": [
+        39506,
+        "e0a142c18d7603d6cc9d0a1086146013239829ce0a6578f1a9d41c14c1951ce1"
+      ],
+      "foodscene/makaroni/sound/Paprika.mp3": [
+        36581,
+        "04acda21293ecaaca101ed9b0ae5f8c695997f4772ec72fa0e67fe7c6b8ac9e6"
+      ],
+      "foodscene/makaroni/sound/Plate.mp3": [
+        54553,
+        "fe71be17c0083bf89cc89051d9473d12fe49968bc5a8b0f1d0230e49dc3cc0ca"
+      ],
+      "foodscene/makaroni/sound/PotLid.mp3": [
+        57061,
+        "3aeaf13523c4fd20bff4c0064bb8607d4b8371842fe00f065be502f4840e6e90"
+      ],
+      "foodscene/makaroni/sound/Potato.mp3": [
+        37834,
+        "425c878d66585350f56b944206bb78c9ac49fc963045d413ece3d21a4f7fbd8a"
+      ],
+      "foodscene/makaroni/sound/Salt.mp3": [
+        39506,
+        "a9ee33bb9d1f811b2b27f84dbf7ebfe3ee6af6d5248205854f05e8ae9b2ba953"
+      ],
+      "foodscene/makaroni/sound/ServingTray.mp3": [
+        57061,
+        "6afcf07e656b21314dc4913778c1ec28e206d7a8b65b17f438f8e44c3bd71fdf"
+      ],
+      "foodscene/makaroni/sound/Spaghetti.mp3": [
+        37834,
+        "84a253f94075e1f01661a1ae5605792717bec59fe60d947c4af33475c655a179"
+      ],
+      "foodscene/makaroni/sound/Spatula.mp3": [
+        72525,
+        "37b67fa8b1dd315e15629cb0a702627a4de34795629188d4ac859caf0eecdd6e"
+      ],
+      "foodscene/makaroni/sound/StockPot.mp3": [
+        62494,
+        "1c9b73e5ef217be4f5c82682340a1273f174be4e729963b9a739a35b4bfbc902"
+      ],
+      "foodscene/makaroni/sound/TableKnife.mp3": [
+        62494,
+        "914a6d472f8f25684d3f4a3a276d498c02750a3dc3ca4cf299312aac72740bfa"
+      ],
+      "foodscene/makaroni/sound/TomatoPaste.mp3": [
+        47030,
+        "9dbe67b3109e9837918737051b5a0465b2879b08151634e513667b700383f6f6"
+      ],
+      "foodscene/makaroni/sound/Turmeric.mp3": [
+        37834,
+        "0af7f02ccd4fadc224966417226cf8ebd465a8c3337fb303ad5fd03902f2a506"
+      ],
+      "foodscene/makaroni/sound/boil.mp3": [
+        128950,
+        "1ab24f2f185e552b029e08eadf972b785890bc2b232af9fb23b59f1d34116110"
+      ],
+      "foodscene/makaroni/sound/brown.mp3": [
+        90497,
+        "b35065c8f61fea990585ba41ce60de1acafeb1f5a83f018ef58638a5a0edd812"
+      ],
+      "foodscene/makaroni/sound/chop.mp3": [
+        98021,
+        "e957c2782a22392f4d06c2058ea8254cbae20fa9bb9c1a4159e546c8d7d941d3"
+      ],
+      "foodscene/makaroni/sound/dish.mp3": [
+        109723,
+        "faff94a2d6656bbb144b380ca0e507687857b7a0dbdeb1647281ab4715f96f27"
+      ],
+      "foodscene/makaroni/sound/drain.mp3": [
+        78794,
+        "9fc0f8cc21b83413cbe5c3b330a2521ddda9e8f2a927507c98ed89f9c84437c3"
+      ],
+      "foodscene/makaroni/sound/finished.mp3": [
+        121426,
+        "22477d9ebb76c0b2396d4b736d991a2eb27119f4c096b012dbf070fe724c6aca"
+      ],
+      "foodscene/makaroni/sound/layer.mp3": [
+        90497,
+        "c4b1d99c9cbcfb50ba31fd862ec4a65f4974b3c0c668d0e00aaf7a3451e62ae2"
+      ],
+      "foodscene/makaroni/sound/order.mp3": [
+        81720,
+        "70e01e322379446311030fc79d2666f9afaa9bf072954c09b44a2ea71e75cf9e"
+      ],
+      "foodscene/makaroni/sound/pasta.mp3": [
+        128950,
+        "bc3964b14d3392ab361f621aed02ab539d03039450a007972df7d81a18516f1e"
+      ],
+      "foodscene/makaroni/sound/sauce.mp3": [
+        168656,
+        "d882cfb8df582d5864b6b57fe41985fc24132fd4e354e9ee259b6dcab729211d"
+      ],
+      "foodscene/makaroni/sound/saute.mp3": [
+        108470,
+        "1657094193b7cdf26958200342c7b1eb72a10b7ff66467a601e79eb73a86caac"
+      ],
+      "foodscene/makaroni/sound/serve.mp3": [
+        85482,
+        "e831069c5a69efc674205f08e9b12d7204db6a2e3b79997e1bc40ca744ebad85"
+      ],
+      "foodscene/makaroni/sound/steam.mp3": [
+        130203,
+        "315b28c0a8a5ffb126de042346509d5c8ee58a822c63ce09f0c3b75bb19e4388"
+      ],
+      "foodscene/makaroni/sound/tahdig.mp3": [
+        98021,
+        "b5ffbe5e32775e5647bcf2af52ba1f976bc94ad5ee28350a9f7afe90a1b36dff"
+      ],
+      "foodscene/makaroni/sound/welcome.mp3": [
+        115993,
+        "e95f63aed8499343da1812871f2b2448512c41c8e4e7c3da7dd7008e6c7e9d91"
+      ],
+      "foodscene/shared/CounterFoodProps.gd": [
+        6201,
+        "99979014e7c710b655fab84d913c91371d8e09f798d542f84a28527f827e6266",
+        "aaac5352020d39a274f847f70e7e63b2da486406cab646df533657128f28000c"
+      ],
+      "foodscene/shared/RecipeFlow.gd": [
+        30095,
+        "ed2dd884d8fdf027521252e3d0af6b74a3e6fdada490553a43150d0131b15a97",
+        "1b95729b55e1032b136a49a11e2cbc278f34f4f0a645c9b5470a77553675741b"
+      ],
+      "foodscene/sharedsounds/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3": [
+        32688,
+        "7e8508619159476fa64d423f1a5ae2fd4893dc5f131c8e5bd7bdbe5f3fbdc0ea"
+      ],
+      "foodscene/sharedsounds/Colander_CuttingBoard_Plate_ServingTray.mp3": [
+        32832,
+        "cdcc01d89169396c2cff9fc3b41ca86ec3b1c6e88885f411e39d4d2ea83606ac"
+      ],
+      "foodscene/sharedsounds/FryingPan_PotLid_StockPot.mp3": [
+        34848,
+        "7b08bfec6d098e5fbef246da25ae3c62c9090d3adcefb6c9a0aa6ffad2f08b15"
+      ],
+      "foodscene/sharedsounds/Oil_Spaghetti_TomatoPaste.mp3": [
+        45072,
+        "7d622b12ca916650a59bd5bdfc5ef9bc0e161e115b0358e1bef5435acebcfbdc"
+      ],
+      "foodscene/sharedsounds/Onion_Potato.mp3": [
+        39456,
+        "ee509e8ba09cb718fee0ef19d9c858b3637c7593393f71474eb435f6c6482daa"
+      ],
+      "foodscene/sharedsounds/Plate_ServingTray.mp3": [
+        21312,
+        "27247d347b0d42e13c6095870d84f05db96a9f8a82bcbff62c5b1c8e4d2bc6e3"
+      ],
+      "foodscene/sharedsounds/bring_cart.mp3": [
+        33552,
+        "c2c8d9117a9c70aaae3f05af7da3309e95a69d36334889c61fa744bf1c5c60fe"
+      ],
+      "foodscene/sharedsounds/close.mp3": [
+        20016,
+        "7d103be648cc197ed754c5313d68370a4d32014c96c996dbda8e19a91a7d0195"
+      ],
+      "foodscene/sharedsounds/deliver.mp3": [
+        61901,
+        "ff21630ff3bde10d424867faf3e56ce3e28af5bef70d4a69c8c9b785f9544639"
+      ],
+      "foodscene/sharedsounds/drawer_close.mp3": [
+        13104,
+        "f6b039697c5869bf0d06ec8cac90fd379d0d593c063b46f61883e6c47e3070bd"
+      ],
+      "foodscene/sharedsounds/drawer_open.mp3": [
+        52705,
+        "ca7fd3f6cfbb5ccbfbb09778c5d95090316fb263f5fd872af2a857d92b5585c5"
+      ],
+      "foodscene/sharedsounds/fryingpan.mp3": [
+        69424,
+        "44b1e987e7d2cc4262788be625f5a8c03eff2bd6a44357a70f051397a1ae8b68"
+      ],
+      "foodscene/sharedsounds/open.mp3": [
+        54377,
+        "b2618290ba0fd68fc6e25710d408edb33b6326fe320b0d78f6b97ce08f1f414c"
+      ],
+      "foodscene/sharedsounds/pan_down.mp3": [
+        57721,
+        "e5dc42939463e266cfbc43c71e8186351e53304b5cbc962230c9adcd2ce436c7"
+      ],
+      "foodscene/sharedsounds/pour.mp3": [
+        57721,
+        "4a97e91f4fc6ac8105a00c213f24be993efb72834325283fc3b6ed4c11dad9ca"
+      ],
+      "foodscene/sharedsounds/push_cart.mp3": [
+        31680,
+        "a0a10d84ce012bb3387426c3b6413a6eddfe2f46eafe0ef34779b5b40e824225"
+      ]
+    },
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "زرشک‌پلو با مرغ",
+    "category": "غذای اصلی",
+    "version": 11,
+    "needToUpdate": false,
+    "RequiredPay": "free",
+    "Id": "zereshk_polo",
+    "ScriptPath": "foodscene/zereshk_polo/ZereshkPolo.gd",
+    "assets": {
+      "materials": [
+        "BlackPepper",
+        "Chicken",
+        "Oil",
+        "Onion",
+        "RiceBag",
+        "Saffron",
+        "Salt",
+        "TomatoPaste",
+        "Turmeric",
+        "زرشک"
+      ],
+      "tools": [
+        "Colander",
+        "CuttingBoard",
+        "FryingPan",
+        "Platter",
+        "PotLid",
+        "RiceCup",
+        "SautePan",
+        "StockPot",
+        "TableKnife",
+        "Teaspoon"
+      ],
+      "models": [
+        "foodmodels/Materials/BlackPepper.glb",
+        "foodmodels/Materials/Oil.glb",
+        "foodmodels/Materials/Onion.glb",
+        "foodmodels/Materials/Salt.glb",
+        "foodmodels/Materials/TomatoPaste.glb",
+        "foodmodels/Materials/Turmeric.glb",
+        "foodmodels/Prepared/BoiledSpaghetti.glb",
+        "foodmodels/Prepared/Makaroni.glb",
+        "foodmodels/Prepared/MeatSauce.glb",
+        "foodmodels/Tools/Colander.glb",
+        "foodmodels/Tools/CuttingBoard.glb",
+        "foodmodels/Tools/FryingPan.glb",
+        "foodmodels/Tools/PotLid.glb",
+        "foodmodels/Tools/SautePan.glb",
+        "foodmodels/Tools/StockPot.glb",
+        "foodmodels/Tools/TableKnife.glb"
+      ],
+      "files": [
+        "foodmodels/Materials/BlackPepper.glb",
+        "foodmodels/Materials/Oil.glb",
+        "foodmodels/Materials/Onion.glb",
+        "foodmodels/Materials/Salt.glb",
+        "foodmodels/Materials/TomatoPaste.glb",
+        "foodmodels/Materials/Turmeric.glb",
+        "foodmodels/Prepared/BoiledSpaghetti.glb",
+        "foodmodels/Prepared/Makaroni.glb",
+        "foodmodels/Prepared/MeatSauce.glb",
+        "foodmodels/Tools/Colander.glb",
+        "foodmodels/Tools/CuttingBoard.glb",
+        "foodmodels/Tools/FryingPan.glb",
+        "foodmodels/Tools/PotLid.glb",
+        "foodmodels/Tools/SautePan.glb",
+        "foodmodels/Tools/StockPot.glb",
+        "foodmodels/Tools/TableKnife.glb",
+        "foodscene/chocolate_cake/PastryProps.gd",
+        "foodscene/joojeh_kabab/JoojehKabab.gd",
+        "foodscene/joojeh_kabab/KababProps.gd",
+        "foodscene/makaroni/Makaroni.gd",
+        "foodscene/shared/CounterFoodProps.gd",
+        "foodscene/shared/PersianRiceMeals.gd",
+        "foodscene/shared/RecipeFlow.gd",
+        "foodscene/sharedsounds/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3",
+        "foodscene/sharedsounds/Colander_CuttingBoard_Plate_ServingTray.mp3",
+        "foodscene/sharedsounds/FryingPan_PotLid_StockPot.mp3",
+        "foodscene/sharedsounds/Oil_Spaghetti_TomatoPaste.mp3",
+        "foodscene/sharedsounds/Onion_Potato.mp3",
+        "foodscene/sharedsounds/Plate_ServingTray.mp3",
+        "foodscene/sharedsounds/bring_cart.mp3",
+        "foodscene/sharedsounds/close.mp3",
+        "foodscene/sharedsounds/deliver.mp3",
+        "foodscene/sharedsounds/drawer_close.mp3",
+        "foodscene/sharedsounds/drawer_open.mp3",
+        "foodscene/sharedsounds/fryingpan.mp3",
+        "foodscene/sharedsounds/open.mp3",
+        "foodscene/sharedsounds/pan_down.mp3",
+        "foodscene/sharedsounds/pour.mp3",
+        "foodscene/sharedsounds/push_cart.mp3",
+        "foodscene/zereshk_polo/ZereshkPolo.gd",
+        "foodscene/zereshk_polo/zereshk_polo-plan.txt"
+      ],
+      "kinds": [
+        "BlackPepper",
+        "Chicken",
+        "Colander",
+        "CuttingBoard",
+        "FryingPan",
+        "Oil",
+        "Onion",
+        "Platter",
+        "PotLid",
+        "RiceBag",
+        "RiceCup",
+        "Saffron",
+        "Salt",
+        "SautePan",
+        "StockPot",
+        "TableKnife",
+        "Teaspoon",
+        "TomatoPaste",
+        "Turmeric",
+        "زرشک"
+      ],
+      "script": "foodscene/zereshk_polo/ZereshkPolo.gd",
+      "manifest": "foodscene/zereshk_polo/zereshk_polo-plan.txt",
+      "pay": "free"
+    },
+    "checksums": {
+      "foodmodels/Materials/BlackPepper.glb": [
+        38956,
+        "25e614c757f9de06db6a2125e86ca6ed3dfcf3f2fddb0ba2ba66ce09fec44b4d"
+      ],
+      "foodmodels/Materials/Oil.glb": [
+        54312,
+        "a5733b2d0ad3da02cbcf83442726e4dbe6414fa91b7e61ae7cd1fa449e17315d"
+      ],
+      "foodmodels/Materials/Onion.glb": [
+        13856,
+        "d2f7927d87832335e98bc934bc83340fedd95356626ead8873de107bc28a32ad"
+      ],
+      "foodmodels/Materials/Salt.glb": [
+        33272,
+        "ae9c76d0d6504ebc89a0eced2d7a0fdda8251c12e943507e8788077d9c2ebc64"
+      ],
+      "foodmodels/Materials/TomatoPaste.glb": [
+        32192,
+        "d84455cc9dfad07717f827251c165c77a9d61553a00fa00aebf9255b11975a93"
+      ],
+      "foodmodels/Materials/Turmeric.glb": [
+        38904,
+        "7f6e7da0e08ffc06d3b6bf4ba5b34e041d2d679364d93e3bee1174dbbbf8a14d"
+      ],
+      "foodmodels/Prepared/BoiledSpaghetti.glb": [
+        501116,
+        "94e9dd7bd81be981a963df4292fed015bf2dcd1c4bc695f72636c990da9c73b0"
+      ],
+      "foodmodels/Prepared/Makaroni.glb": [
+        658292,
+        "00c3a899f23b9f41216efcc25a9fb33cf9f0b81636b777c1e9132fe404be5764"
+      ],
+      "foodmodels/Prepared/MeatSauce.glb": [
+        1050280,
+        "fe394c0856e2088a4bf7b838cd1e7d3dac7a98f7eeb34e3d05fa2103949fe826"
+      ],
+      "foodmodels/Tools/Colander.glb": [
+        208920,
+        "a5a967030303ace98214ade39943a404f5eae46a0cd779cd5b55add41ff03773"
+      ],
+      "foodmodels/Tools/CuttingBoard.glb": [
+        1776,
+        "5f679e29faf11e294c23ebee000f774562af5ef9e7c28b9296557829ddd75ae3"
+      ],
+      "foodmodels/Tools/FryingPan.glb": [
+        75748,
+        "4b4f3c44abd1a20c225e7238e7e695aac21ab1f8f10e936eccc5abde165a8384"
+      ],
+      "foodmodels/Tools/PotLid.glb": [
+        60044,
+        "dabebe6c92566670500d341d8f978d01ae15176dfaa58c3bffad4b224f1337af"
+      ],
+      "foodmodels/Tools/SautePan.glb": [
+        6424892,
+        "7e1336de0d849a19b4a3078a978415e8cfc80ab12502712657ba666df3a6699b"
+      ],
+      "foodmodels/Tools/StockPot.glb": [
+        69128,
+        "af319a1e52cb6ac881d9dc8fc85a3a8a75ef3104e3ae058716e5ee70b031bb43"
+      ],
+      "foodmodels/Tools/TableKnife.glb": [
+        3796,
+        "4e570594114a2c1f985788ee51ea0b351164e0265b8fc130e0438d1e22518f24"
+      ],
+      "foodscene/chocolate_cake/PastryProps.gd": [
+        3135,
+        "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
+        "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
+      ],
+      "foodscene/joojeh_kabab/JoojehKabab.gd": [
+        20139,
+        "2e0859e3269118469471b92de0c918376eabc4cf5f7e01b5bcdcde5fe04b8e66",
+        "0d1c07bd1edf0f33038a84cf6640e5ffcb3d582a728b4310da62dbb3535a5c8f"
+      ],
+      "foodscene/joojeh_kabab/KababProps.gd": [
+        6272,
+        "8a227cac0e1630c98d0072c835f4a729ff3ae1c0371051c2252939ebdff25198",
+        "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
+      ],
+      "foodscene/makaroni/Makaroni.gd": [
+        12772,
+        "ba850abbdf9bf47de389554d999791bfa4ed45a8ad52daeaa1c650448b6d8db3",
+        "a9a4f33ecd091d3dcdaab50aa1309e3bb7f90c97257823f1d477b11538ee7ef9"
+      ],
+      "foodscene/shared/CounterFoodProps.gd": [
+        6201,
+        "99979014e7c710b655fab84d913c91371d8e09f798d542f84a28527f827e6266",
+        "aaac5352020d39a274f847f70e7e63b2da486406cab646df533657128f28000c"
+      ],
+      "foodscene/shared/PersianRiceMeals.gd": [
+        7832,
+        "674ab8cd56d9d091fb8fa22277de3ef425f5524443b54336c177f8071e4b45ad",
+        "9dc6d3595d6b746598edbbb294d3de9db8e6fea0e7a5c82c805df7bd93c88c5a"
+      ],
+      "foodscene/shared/RecipeFlow.gd": [
+        30095,
+        "ed2dd884d8fdf027521252e3d0af6b74a3e6fdada490553a43150d0131b15a97",
+        "1b95729b55e1032b136a49a11e2cbc278f34f4f0a645c9b5470a77553675741b"
+      ],
+      "foodscene/sharedsounds/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3": [
+        32688,
+        "7e8508619159476fa64d423f1a5ae2fd4893dc5f131c8e5bd7bdbe5f3fbdc0ea"
+      ],
+      "foodscene/sharedsounds/Colander_CuttingBoard_Plate_ServingTray.mp3": [
+        32832,
+        "cdcc01d89169396c2cff9fc3b41ca86ec3b1c6e88885f411e39d4d2ea83606ac"
+      ],
+      "foodscene/sharedsounds/FryingPan_PotLid_StockPot.mp3": [
+        34848,
+        "7b08bfec6d098e5fbef246da25ae3c62c9090d3adcefb6c9a0aa6ffad2f08b15"
+      ],
+      "foodscene/sharedsounds/Oil_Spaghetti_TomatoPaste.mp3": [
+        45072,
+        "7d622b12ca916650a59bd5bdfc5ef9bc0e161e115b0358e1bef5435acebcfbdc"
+      ],
+      "foodscene/sharedsounds/Onion_Potato.mp3": [
+        39456,
+        "ee509e8ba09cb718fee0ef19d9c858b3637c7593393f71474eb435f6c6482daa"
+      ],
+      "foodscene/sharedsounds/Plate_ServingTray.mp3": [
+        21312,
+        "27247d347b0d42e13c6095870d84f05db96a9f8a82bcbff62c5b1c8e4d2bc6e3"
+      ],
+      "foodscene/sharedsounds/bring_cart.mp3": [
+        33552,
+        "c2c8d9117a9c70aaae3f05af7da3309e95a69d36334889c61fa744bf1c5c60fe"
+      ],
+      "foodscene/sharedsounds/close.mp3": [
+        20016,
+        "7d103be648cc197ed754c5313d68370a4d32014c96c996dbda8e19a91a7d0195"
+      ],
+      "foodscene/sharedsounds/deliver.mp3": [
+        61901,
+        "ff21630ff3bde10d424867faf3e56ce3e28af5bef70d4a69c8c9b785f9544639"
+      ],
+      "foodscene/sharedsounds/drawer_close.mp3": [
+        13104,
+        "f6b039697c5869bf0d06ec8cac90fd379d0d593c063b46f61883e6c47e3070bd"
+      ],
+      "foodscene/sharedsounds/drawer_open.mp3": [
+        52705,
+        "ca7fd3f6cfbb5ccbfbb09778c5d95090316fb263f5fd872af2a857d92b5585c5"
+      ],
+      "foodscene/sharedsounds/fryingpan.mp3": [
+        69424,
+        "44b1e987e7d2cc4262788be625f5a8c03eff2bd6a44357a70f051397a1ae8b68"
+      ],
+      "foodscene/sharedsounds/open.mp3": [
+        54377,
+        "b2618290ba0fd68fc6e25710d408edb33b6326fe320b0d78f6b97ce08f1f414c"
+      ],
+      "foodscene/sharedsounds/pan_down.mp3": [
+        57721,
+        "e5dc42939463e266cfbc43c71e8186351e53304b5cbc962230c9adcd2ce436c7"
+      ],
+      "foodscene/sharedsounds/pour.mp3": [
+        57721,
+        "4a97e91f4fc6ac8105a00c213f24be993efb72834325283fc3b6ed4c11dad9ca"
+      ],
+      "foodscene/sharedsounds/push_cart.mp3": [
+        31680,
+        "a0a10d84ce012bb3387426c3b6413a6eddfe2f46eafe0ef34779b5b40e824225"
+      ],
+      "foodscene/zereshk_polo/ZereshkPolo.gd": [
+        54,
+        "265fbf7a0d6ccf02c0d2e24bf46b8f832071fca889686dae3096832ecfb394bb",
+        "9e8cb988589111aa5efafc00e5a0e2efb54faafcc7fbdbafd4e00274384584ff"
+      ],
+      "foodscene/zereshk_polo/zereshk_polo-plan.txt": [
+        12706,
+        "78ecfed98d635dada017e51c0d0aacab3862f075c7d0f12d160ffb826f935d68",
+        "cc20c1c24cb0c60680019614d2265e8ad7026914269a9d320c409b554e03a908"
+      ]
+    }
+  },
+  {
+    "Id": "fried_chicken",
+    "Name": "مرغ سوخاری",
+    "ScriptPath": "foodscene/fried_chicken/FriedChicken.gd",
+    "category": "سوخاری",
+    "version": 12,
+    "needToUpdate": false,
+    "assets": {
+      "materials": [
+        "Baguette",
+        "BlackPepper",
+        "CakeFlour",
+        "Chicken",
+        "DillPickle",
+        "Paprika",
+        "Potato",
+        "Salt",
+        "Tomatoes",
+        "Yogurt"
+      ],
+      "tools": [
+        "CuttingBoard",
+        "FryerSkimmer",
+        "MarinadeBowl",
+        "MixBowl",
+        "ServingTray",
+        "TableKnife",
+        "Whisk"
+      ],
+      "models": [
+        "foodmodels/Materials/BlackPepper.glb",
+        "foodmodels/Materials/Paprika.glb",
+        "foodmodels/Materials/Potato.glb",
+        "foodmodels/Materials/Salt.glb",
+        "foodmodels/Prepared/BoiledSpaghetti.glb",
+        "foodmodels/Prepared/Makaroni.glb",
+        "foodmodels/Prepared/MeatSauce.glb",
+        "foodmodels/Tools/CuttingBoard.glb",
+        "foodmodels/Tools/ServingTray.glb",
+        "foodmodels/Tools/TableKnife.glb"
+      ],
+      "files": [
+        "foodmodels/Materials/BlackPepper.glb",
+        "foodmodels/Materials/Paprika.glb",
+        "foodmodels/Materials/Potato.glb",
+        "foodmodels/Materials/Salt.glb",
+        "foodmodels/Prepared/BoiledSpaghetti.glb",
+        "foodmodels/Prepared/Makaroni.glb",
+        "foodmodels/Prepared/MeatSauce.glb",
+        "foodmodels/Tools/CuttingBoard.glb",
+        "foodmodels/Tools/ServingTray.glb",
+        "foodmodels/Tools/TableKnife.glb",
+        "foodscene/chocolate_cake/PastryProps.gd",
+        "foodscene/fried_chicken/FriedChicken.gd",
+        "foodscene/fried_chicken/fried_chicken-plan.txt",
+        "foodscene/fried_chicken/sound/order.mp3",
+        "foodscene/joojeh_kabab/KababProps.gd",
+        "foodscene/makaroni/Makaroni.gd",
+        "foodscene/shared/CounterFoodProps.gd",
+        "foodscene/shared/FryerMeals.gd",
+        "foodscene/shared/RecipeFlow.gd",
+        "foodscene/sharedsounds/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3",
+        "foodscene/sharedsounds/Colander_CuttingBoard_Plate_ServingTray.mp3",
+        "foodscene/sharedsounds/FryingPan_PotLid_StockPot.mp3",
+        "foodscene/sharedsounds/Oil_Spaghetti_TomatoPaste.mp3",
+        "foodscene/sharedsounds/Onion_Potato.mp3",
+        "foodscene/sharedsounds/Plate_ServingTray.mp3",
+        "foodscene/sharedsounds/bring_cart.mp3",
+        "foodscene/sharedsounds/close.mp3",
+        "foodscene/sharedsounds/deliver.mp3",
+        "foodscene/sharedsounds/drawer_close.mp3",
+        "foodscene/sharedsounds/drawer_open.mp3",
+        "foodscene/sharedsounds/fryingpan.mp3",
+        "foodscene/sharedsounds/open.mp3",
+        "foodscene/sharedsounds/pan_down.mp3",
+        "foodscene/sharedsounds/pour.mp3",
+        "foodscene/sharedsounds/push_cart.mp3"
+      ],
+      "kinds": [
+        "Baguette",
+        "BlackPepper",
+        "CakeFlour",
+        "Chicken",
+        "CuttingBoard",
+        "DillPickle",
+        "FryerSkimmer",
+        "MarinadeBowl",
+        "MixBowl",
+        "Paprika",
+        "Potato",
+        "Salt",
+        "ServingTray",
+        "TableKnife",
+        "Tomatoes",
+        "Whisk",
+        "Yogurt"
+      ],
+      "script": "foodscene/fried_chicken/FriedChicken.gd",
+      "manifest": "foodscene/fried_chicken/fried_chicken-plan.txt",
+      "pay": "free"
+    },
+    "checksums": {
+      "foodmodels/Materials/BlackPepper.glb": [
+        38956,
+        "25e614c757f9de06db6a2125e86ca6ed3dfcf3f2fddb0ba2ba66ce09fec44b4d"
+      ],
+      "foodmodels/Materials/Paprika.glb": [
+        38952,
+        "f219113d8d2db4ae34b24871be5ea03e5e2d00817add07ce39a307da15ba6bc5"
+      ],
+      "foodmodels/Materials/Potato.glb": [
+        58888,
+        "d080bbe1a0d798d88dbadfed19e8c258236ec9a06fe81c53855f57b98564f894"
+      ],
+      "foodmodels/Materials/Salt.glb": [
+        33272,
+        "ae9c76d0d6504ebc89a0eced2d7a0fdda8251c12e943507e8788077d9c2ebc64"
+      ],
+      "foodmodels/Prepared/BoiledSpaghetti.glb": [
+        501116,
+        "94e9dd7bd81be981a963df4292fed015bf2dcd1c4bc695f72636c990da9c73b0"
+      ],
+      "foodmodels/Prepared/Makaroni.glb": [
+        658292,
+        "00c3a899f23b9f41216efcc25a9fb33cf9f0b81636b777c1e9132fe404be5764"
+      ],
+      "foodmodels/Prepared/MeatSauce.glb": [
+        1050280,
+        "fe394c0856e2088a4bf7b838cd1e7d3dac7a98f7eeb34e3d05fa2103949fe826"
+      ],
+      "foodmodels/Tools/CuttingBoard.glb": [
+        1776,
+        "5f679e29faf11e294c23ebee000f774562af5ef9e7c28b9296557829ddd75ae3"
+      ],
+      "foodmodels/Tools/ServingTray.glb": [
+        370712,
+        "b4e75f03e8e40f7a5958041396e41a79b66447549005923e2a8b90f19bdedcb3"
+      ],
+      "foodmodels/Tools/TableKnife.glb": [
+        3796,
+        "4e570594114a2c1f985788ee51ea0b351164e0265b8fc130e0438d1e22518f24"
+      ],
+      "foodscene/chocolate_cake/PastryProps.gd": [
+        3135,
+        "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
+        "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
+      ],
+      "foodscene/fried_chicken/FriedChicken.gd": [
+        48,
+        "b76eee7f66ddcf3c2bdd90584d7e148d7478ba9ddbfcc41689e03386d439b8d0",
+        "ab651281d2dcd65d102d64f9d192bf0e9749b37a210fbe62994629651d722e49"
+      ],
+      "foodscene/fried_chicken/fried_chicken-plan.txt": [
+        15310,
+        "0ad87bd127c99d97c97cd66b1d241a9c4bc1d57e94121bbaa84a874922bd9ff7",
+        "b6086ba89605ca32f38a0ce67369bd6c74896cc998dc255923c97fff79291cd9"
+      ],
+      "foodscene/fried_chicken/sound/order.mp3": [
+        32112,
+        "b8e60fd743de9802b516fd059dac62dc094029eed4341ec0734e9d38d386604c"
+      ],
+      "foodscene/joojeh_kabab/KababProps.gd": [
+        6272,
+        "8a227cac0e1630c98d0072c835f4a729ff3ae1c0371051c2252939ebdff25198",
+        "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
+      ],
+      "foodscene/makaroni/Makaroni.gd": [
+        12772,
+        "ba850abbdf9bf47de389554d999791bfa4ed45a8ad52daeaa1c650448b6d8db3",
+        "a9a4f33ecd091d3dcdaab50aa1309e3bb7f90c97257823f1d477b11538ee7ef9"
+      ],
+      "foodscene/shared/CounterFoodProps.gd": [
+        6201,
+        "99979014e7c710b655fab84d913c91371d8e09f798d542f84a28527f827e6266",
+        "aaac5352020d39a274f847f70e7e63b2da486406cab646df533657128f28000c"
+      ],
+      "foodscene/shared/FryerMeals.gd": [
+        18812,
+        "a3f280280a7ebedaf243bafaf7ab16f95a371f94687d174417660ab3dd0c194d",
+        "37d4c26931f90c5f35a3f0a470281f85239cb3ebc176e1791d090889a4d4da61"
+      ],
+      "foodscene/shared/RecipeFlow.gd": [
+        30095,
+        "ed2dd884d8fdf027521252e3d0af6b74a3e6fdada490553a43150d0131b15a97",
+        "1b95729b55e1032b136a49a11e2cbc278f34f4f0a645c9b5470a77553675741b"
+      ],
+      "foodscene/sharedsounds/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3": [
+        32688,
+        "7e8508619159476fa64d423f1a5ae2fd4893dc5f131c8e5bd7bdbe5f3fbdc0ea"
+      ],
+      "foodscene/sharedsounds/Colander_CuttingBoard_Plate_ServingTray.mp3": [
+        32832,
+        "cdcc01d89169396c2cff9fc3b41ca86ec3b1c6e88885f411e39d4d2ea83606ac"
+      ],
+      "foodscene/sharedsounds/FryingPan_PotLid_StockPot.mp3": [
+        34848,
+        "7b08bfec6d098e5fbef246da25ae3c62c9090d3adcefb6c9a0aa6ffad2f08b15"
+      ],
+      "foodscene/sharedsounds/Oil_Spaghetti_TomatoPaste.mp3": [
+        45072,
+        "7d622b12ca916650a59bd5bdfc5ef9bc0e161e115b0358e1bef5435acebcfbdc"
+      ],
+      "foodscene/sharedsounds/Onion_Potato.mp3": [
+        39456,
+        "ee509e8ba09cb718fee0ef19d9c858b3637c7593393f71474eb435f6c6482daa"
+      ],
+      "foodscene/sharedsounds/Plate_ServingTray.mp3": [
+        21312,
+        "27247d347b0d42e13c6095870d84f05db96a9f8a82bcbff62c5b1c8e4d2bc6e3"
+      ],
+      "foodscene/sharedsounds/bring_cart.mp3": [
+        33552,
+        "c2c8d9117a9c70aaae3f05af7da3309e95a69d36334889c61fa744bf1c5c60fe"
+      ],
+      "foodscene/sharedsounds/close.mp3": [
+        20016,
+        "7d103be648cc197ed754c5313d68370a4d32014c96c996dbda8e19a91a7d0195"
+      ],
+      "foodscene/sharedsounds/deliver.mp3": [
+        61901,
+        "ff21630ff3bde10d424867faf3e56ce3e28af5bef70d4a69c8c9b785f9544639"
+      ],
+      "foodscene/sharedsounds/drawer_close.mp3": [
+        13104,
+        "f6b039697c5869bf0d06ec8cac90fd379d0d593c063b46f61883e6c47e3070bd"
+      ],
+      "foodscene/sharedsounds/drawer_open.mp3": [
+        52705,
+        "ca7fd3f6cfbb5ccbfbb09778c5d95090316fb263f5fd872af2a857d92b5585c5"
+      ],
+      "foodscene/sharedsounds/fryingpan.mp3": [
+        69424,
+        "44b1e987e7d2cc4262788be625f5a8c03eff2bd6a44357a70f051397a1ae8b68"
+      ],
+      "foodscene/sharedsounds/open.mp3": [
+        54377,
+        "b2618290ba0fd68fc6e25710d408edb33b6326fe320b0d78f6b97ce08f1f414c"
+      ],
+      "foodscene/sharedsounds/pan_down.mp3": [
+        57721,
+        "e5dc42939463e266cfbc43c71e8186351e53304b5cbc962230c9adcd2ce436c7"
+      ],
+      "foodscene/sharedsounds/pour.mp3": [
+        57721,
+        "4a97e91f4fc6ac8105a00c213f24be993efb72834325283fc3b6ed4c11dad9ca"
+      ],
+      "foodscene/sharedsounds/push_cart.mp3": [
+        31680,
+        "a0a10d84ce012bb3387426c3b6413a6eddfe2f46eafe0ef34779b5b40e824225"
+      ]
+    },
+    "RequiredPay": "free"
+  },
+  {
+    "Id": "hot_dog",
+    "Name": "هات داگ",
+    "ScriptPath": "foodscene/hot_dog/HotDog.gd",
+    "category": "ساندویج",
+    "version": 13,
+    "needToUpdate": false,
+    "assets": {
+      "materials": [
+        "Baguette",
+        "BeefFrank",
+        "DillPickle",
+        "FrenchBottle",
+        "KetchupBottle",
+        "MustardBottle",
+        "Tomatoes"
+      ],
+      "tools": [
+        "CuttingBoard",
+        "FryerSkimmer",
+        "FryerTongs",
+        "ServingTray",
+        "TableKnife"
+      ],
+      "models": [
+        "foodmodels/Pizza/FrenchBottle.glb",
+        "foodmodels/Pizza/KetchupBottle.glb",
+        "foodmodels/Pizza/MustardBottle.glb",
+        "foodmodels/Prepared/BoiledSpaghetti.glb",
+        "foodmodels/Prepared/Makaroni.glb",
+        "foodmodels/Prepared/MeatSauce.glb",
+        "foodmodels/Tools/CuttingBoard.glb",
+        "foodmodels/Tools/ServingTray.glb",
+        "foodmodels/Tools/TableKnife.glb"
+      ],
+      "files": [
+        "foodmodels/Pizza/FrenchBottle.glb",
+        "foodmodels/Pizza/KetchupBottle.glb",
+        "foodmodels/Pizza/MustardBottle.glb",
+        "foodmodels/Prepared/BoiledSpaghetti.glb",
+        "foodmodels/Prepared/Makaroni.glb",
+        "foodmodels/Prepared/MeatSauce.glb",
+        "foodmodels/Tools/CuttingBoard.glb",
+        "foodmodels/Tools/ServingTray.glb",
+        "foodmodels/Tools/TableKnife.glb",
+        "foodscene/chocolate_cake/PastryProps.gd",
+        "foodscene/hot_dog/HotDog.gd",
+        "foodscene/hot_dog/hot_dog-plan.txt",
+        "foodscene/hot_dog/sound/Baguette.wav",
+        "foodscene/hot_dog/sound/BeefFrank.wav",
+        "foodscene/hot_dog/sound/CuttingBoard.wav",
+        "foodscene/hot_dog/sound/DillPickle.wav",
+        "foodscene/hot_dog/sound/FrenchBottle.wav",
+        "foodscene/hot_dog/sound/FryerSkimmer.wav",
+        "foodscene/hot_dog/sound/FryerTongs.wav",
+        "foodscene/hot_dog/sound/KetchupBottle.wav",
+        "foodscene/hot_dog/sound/MustardBottle.wav",
+        "foodscene/hot_dog/sound/ServingTray.wav",
+        "foodscene/hot_dog/sound/TableKnife.wav",
+        "foodscene/hot_dog/sound/Tomatoes.wav",
+        "foodscene/hot_dog/sound/order.mp3",
+        "foodscene/hot_dog/sound/welcome.wav",
+        "foodscene/joojeh_kabab/KababProps.gd",
+        "foodscene/makaroni/Makaroni.gd",
+        "foodscene/shared/CounterFoodProps.gd",
+        "foodscene/shared/FryerMeals.gd",
+        "foodscene/shared/RecipeFlow.gd",
+        "foodscene/sharedsounds/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3",
+        "foodscene/sharedsounds/Colander_CuttingBoard_Plate_ServingTray.mp3",
+        "foodscene/sharedsounds/FryingPan_PotLid_StockPot.mp3",
+        "foodscene/sharedsounds/Oil_Spaghetti_TomatoPaste.mp3",
+        "foodscene/sharedsounds/Onion_Potato.mp3",
+        "foodscene/sharedsounds/Plate_ServingTray.mp3",
+        "foodscene/sharedsounds/bring_cart.mp3",
+        "foodscene/sharedsounds/close.mp3",
+        "foodscene/sharedsounds/deliver.mp3",
+        "foodscene/sharedsounds/drawer_close.mp3",
+        "foodscene/sharedsounds/drawer_open.mp3",
+        "foodscene/sharedsounds/fryingpan.mp3",
+        "foodscene/sharedsounds/open.mp3",
+        "foodscene/sharedsounds/pan_down.mp3",
+        "foodscene/sharedsounds/pour.mp3",
+        "foodscene/sharedsounds/push_cart.mp3"
+      ],
+      "kinds": [
+        "Baguette",
+        "BeefFrank",
+        "CuttingBoard",
+        "DillPickle",
+        "FrenchBottle",
+        "FryerSkimmer",
+        "FryerTongs",
+        "KetchupBottle",
+        "MustardBottle",
+        "ServingTray",
+        "TableKnife",
+        "Tomatoes"
+      ],
+      "script": "foodscene/hot_dog/HotDog.gd",
+      "manifest": "foodscene/hot_dog/hot_dog-plan.txt",
+      "pay": "free"
+    },
+    "checksums": {
+      "foodmodels/Pizza/FrenchBottle.glb": [
+        265900,
+        "8f797f8c155640a8c1be03cbb124638c9f4b178b1b5cbfa24edf1924e83aea7f"
+      ],
+      "foodmodels/Pizza/KetchupBottle.glb": [
+        265604,
+        "671d6548b224735e3d483c28da41479f7a162164a47789b59b6c21277001ae8d"
+      ],
+      "foodmodels/Pizza/MustardBottle.glb": [
+        268392,
+        "a533889f997e2367afd35bd8d8905c52972174bb52d49c43c86662b9b3662676"
+      ],
+      "foodmodels/Prepared/BoiledSpaghetti.glb": [
+        501116,
+        "94e9dd7bd81be981a963df4292fed015bf2dcd1c4bc695f72636c990da9c73b0"
+      ],
+      "foodmodels/Prepared/Makaroni.glb": [
+        658292,
+        "00c3a899f23b9f41216efcc25a9fb33cf9f0b81636b777c1e9132fe404be5764"
+      ],
+      "foodmodels/Prepared/MeatSauce.glb": [
+        1050280,
+        "fe394c0856e2088a4bf7b838cd1e7d3dac7a98f7eeb34e3d05fa2103949fe826"
+      ],
+      "foodmodels/Tools/CuttingBoard.glb": [
+        1776,
+        "5f679e29faf11e294c23ebee000f774562af5ef9e7c28b9296557829ddd75ae3"
+      ],
+      "foodmodels/Tools/ServingTray.glb": [
+        370712,
+        "b4e75f03e8e40f7a5958041396e41a79b66447549005923e2a8b90f19bdedcb3"
+      ],
+      "foodmodels/Tools/TableKnife.glb": [
+        3796,
+        "4e570594114a2c1f985788ee51ea0b351164e0265b8fc130e0438d1e22518f24"
+      ],
+      "foodscene/chocolate_cake/PastryProps.gd": [
+        3135,
+        "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
+        "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
+      ],
+      "foodscene/hot_dog/HotDog.gd": [
+        1955,
+        "fe1e29fc5cfa17ef61aeba1c9c7dda6c2e399c6149917813a1be96d2b25a975e",
+        "f5ad427d87510ab0a9d2b5f48518d4cc136ecefb1dbc134677c0ec1ae04dcab8"
+      ],
+      "foodscene/hot_dog/hot_dog-plan.txt": [
+        10349,
+        "4a5bc96a06e0a75c9d1ec608d33e7c2c5a13b159b9e4ecd1bd07cbe892b2edd5",
+        "7158a48ef2eb801a46d073d5c9eedd87ae1e325c3bba973eff855647d5eba4d8"
+      ],
+      "foodscene/hot_dog/sound/Baguette.wav": [
+        70972,
+        "48bf596977e6279617ec114f48a78eb014c6ed9d230dabd229f71e61593ac8f7"
+      ],
+      "foodscene/hot_dog/sound/BeefFrank.wav": [
+        85362,
+        "138417bd0282ed4f484a2b069774a3024be5652562d14e6a5fd46725d62294a0"
+      ],
+      "foodscene/hot_dog/sound/CuttingBoard.wav": [
+        78728,
+        "5bf3e3769e9949da752e475b28041f9bc7dda527cbfd7574fb2a6958610f2acf"
+      ],
+      "foodscene/hot_dog/sound/DillPickle.wav": [
+        68200,
+        "540cc96aebe57ef39aa0c80f9001310fd7997862b498273a42751700c508d504"
+      ],
+      "foodscene/hot_dog/sound/FrenchBottle.wav": [
+        105318,
+        "4d3a0ee25b1d0d3bc8c8ad94c8734ac66983fede10c7419ec441452cab1cab29"
+      ],
+      "foodscene/hot_dog/sound/FryerSkimmer.wav": [
+        96766,
+        "0c10b5652b096415fa5bccd9b234ff55cc248140148eaa5b853f7f13feda7753"
+      ],
+      "foodscene/hot_dog/sound/FryerTongs.wav": [
+        54268,
+        "c5d4b47b8b9b5a025da4cbed848a64a7f11f5644725c6b53a52c638f69364096"
+      ],
+      "foodscene/hot_dog/sound/KetchupBottle.wav": [
+        93900,
+        "c671cf094eb5e51f5666da8282509ea497681d1b0500217f20dc14b60873bff5"
+      ],
+      "foodscene/hot_dog/sound/MustardBottle.wav": [
+        94066,
+        "cda99d3cad428a2acd32e6afefb55e8358d4fa831535f68806f209c808d905ff"
+      ],
+      "foodscene/hot_dog/sound/ServingTray.wav": [
+        68230,
+        "65ef82cc917e7895352e38e3d369046a93db89f568a70928051c3d698f4f24b4"
+      ],
+      "foodscene/hot_dog/sound/TableKnife.wav": [
+        56812,
+        "e90f8abdc32ef4e4d4e99e35f10b5de70a36e1fa03d22505b9a0b5b326a5253d"
+      ],
+      "foodscene/hot_dog/sound/Tomatoes.wav": [
+        77986,
+        "f76afb12267ac1667c44f485dfef00a833c366866c581b277c45c4098632ec1b"
+      ],
+      "foodscene/hot_dog/sound/order.mp3": [
+        31248,
+        "e37e1219034fa5dcf1918f82e9c1770a0386e244f06fd11f2a87aede6e061f01"
+      ],
+      "foodscene/hot_dog/sound/welcome.wav": [
+        197376,
+        "b1867894a8ab9a7ab87dc426c31e805eb11d659874f1a756d38330b260b48b9d"
+      ],
+      "foodscene/joojeh_kabab/KababProps.gd": [
+        6272,
+        "8a227cac0e1630c98d0072c835f4a729ff3ae1c0371051c2252939ebdff25198",
+        "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
+      ],
+      "foodscene/makaroni/Makaroni.gd": [
+        12772,
+        "ba850abbdf9bf47de389554d999791bfa4ed45a8ad52daeaa1c650448b6d8db3",
+        "a9a4f33ecd091d3dcdaab50aa1309e3bb7f90c97257823f1d477b11538ee7ef9"
+      ],
+      "foodscene/shared/CounterFoodProps.gd": [
+        6201,
+        "99979014e7c710b655fab84d913c91371d8e09f798d542f84a28527f827e6266",
+        "aaac5352020d39a274f847f70e7e63b2da486406cab646df533657128f28000c"
+      ],
+      "foodscene/shared/FryerMeals.gd": [
+        18812,
+        "a3f280280a7ebedaf243bafaf7ab16f95a371f94687d174417660ab3dd0c194d",
+        "37d4c26931f90c5f35a3f0a470281f85239cb3ebc176e1791d090889a4d4da61"
+      ],
+      "foodscene/shared/RecipeFlow.gd": [
+        30095,
+        "ed2dd884d8fdf027521252e3d0af6b74a3e6fdada490553a43150d0131b15a97",
+        "1b95729b55e1032b136a49a11e2cbc278f34f4f0a645c9b5470a77553675741b"
+      ],
+      "foodscene/sharedsounds/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3": [
+        32688,
+        "7e8508619159476fa64d423f1a5ae2fd4893dc5f131c8e5bd7bdbe5f3fbdc0ea"
+      ],
+      "foodscene/sharedsounds/Colander_CuttingBoard_Plate_ServingTray.mp3": [
+        32832,
+        "cdcc01d89169396c2cff9fc3b41ca86ec3b1c6e88885f411e39d4d2ea83606ac"
+      ],
+      "foodscene/sharedsounds/FryingPan_PotLid_StockPot.mp3": [
+        34848,
+        "7b08bfec6d098e5fbef246da25ae3c62c9090d3adcefb6c9a0aa6ffad2f08b15"
+      ],
+      "foodscene/sharedsounds/Oil_Spaghetti_TomatoPaste.mp3": [
+        45072,
+        "7d622b12ca916650a59bd5bdfc5ef9bc0e161e115b0358e1bef5435acebcfbdc"
+      ],
+      "foodscene/sharedsounds/Onion_Potato.mp3": [
+        39456,
+        "ee509e8ba09cb718fee0ef19d9c858b3637c7593393f71474eb435f6c6482daa"
+      ],
+      "foodscene/sharedsounds/Plate_ServingTray.mp3": [
+        21312,
+        "27247d347b0d42e13c6095870d84f05db96a9f8a82bcbff62c5b1c8e4d2bc6e3"
+      ],
+      "foodscene/sharedsounds/bring_cart.mp3": [
+        33552,
+        "c2c8d9117a9c70aaae3f05af7da3309e95a69d36334889c61fa744bf1c5c60fe"
+      ],
+      "foodscene/sharedsounds/close.mp3": [
+        20016,
+        "7d103be648cc197ed754c5313d68370a4d32014c96c996dbda8e19a91a7d0195"
+      ],
+      "foodscene/sharedsounds/deliver.mp3": [
+        61901,
+        "ff21630ff3bde10d424867faf3e56ce3e28af5bef70d4a69c8c9b785f9544639"
+      ],
+      "foodscene/sharedsounds/drawer_close.mp3": [
+        13104,
+        "f6b039697c5869bf0d06ec8cac90fd379d0d593c063b46f61883e6c47e3070bd"
+      ],
+      "foodscene/sharedsounds/drawer_open.mp3": [
+        52705,
+        "ca7fd3f6cfbb5ccbfbb09778c5d95090316fb263f5fd872af2a857d92b5585c5"
+      ],
+      "foodscene/sharedsounds/fryingpan.mp3": [
+        69424,
+        "44b1e987e7d2cc4262788be625f5a8c03eff2bd6a44357a70f051397a1ae8b68"
+      ],
+      "foodscene/sharedsounds/open.mp3": [
+        54377,
+        "b2618290ba0fd68fc6e25710d408edb33b6326fe320b0d78f6b97ce08f1f414c"
+      ],
+      "foodscene/sharedsounds/pan_down.mp3": [
+        57721,
+        "e5dc42939463e266cfbc43c71e8186351e53304b5cbc962230c9adcd2ce436c7"
+      ],
+      "foodscene/sharedsounds/pour.mp3": [
+        57721,
+        "4a97e91f4fc6ac8105a00c213f24be993efb72834325283fc3b6ed4c11dad9ca"
+      ],
+      "foodscene/sharedsounds/push_cart.mp3": [
+        31680,
+        "a0a10d84ce012bb3387426c3b6413a6eddfe2f46eafe0ef34779b5b40e824225"
+      ]
+    },
+    "RequiredPay": "free"
+  },
+  {
+    "Id": "margherita",
+    "Name": "مارگاریتا",
+    "ScriptPath": "foodscene/margherita/Margherita.gd",
+    "category": "پیتزا",
+    "version": 9,
+    "needToUpdate": false,
+    "assets": {
+      "materials": [
+        "Basil",
+        "Dough",
+        "KetchupBottle",
+        "Mozzarella"
+      ],
+      "tools": [
+        "BreadPeel",
+        "PizzaBox",
+        "PizzaPeel",
+        "PizzaRocker",
+        "RollingPin",
+        "ServingBoard"
+      ],
+      "models": [
+        "foodmodels/BreadPeel.glb",
+        "foodmodels/Margherita.glb",
+        "foodmodels/Materials/Bread.glb",
+        "foodmodels/Pizza/CutCrust.glb",
+        "foodmodels/Pizza/FrenchBottle.glb",
+        "foodmodels/Pizza/FrenchPacket.glb",
+        "foodmodels/Pizza/KetchupBottle.glb",
+        "foodmodels/Pizza/KetchupPacket.glb",
+        "foodmodels/Pizza/MayoPacket.glb",
+        "foodmodels/Pizza/Mozzarella.glb",
+        "foodmodels/Pizza/MustardBottle.glb",
+        "foodmodels/Pizza/PizzaBox.glb",
+        "foodmodels/PizzaPeel.glb"
+      ],
+      "files": [
+        "foodmodels/BreadPeel.glb",
+        "foodmodels/Margherita.glb",
+        "foodmodels/Materials/Bread.glb",
+        "foodmodels/Pizza/CutCrust.glb",
+        "foodmodels/Pizza/FrenchBottle.glb",
+        "foodmodels/Pizza/FrenchPacket.glb",
+        "foodmodels/Pizza/KetchupBottle.glb",
+        "foodmodels/Pizza/KetchupPacket.glb",
+        "foodmodels/Pizza/MayoPacket.glb",
+        "foodmodels/Pizza/Mozzarella.glb",
+        "foodmodels/Pizza/MustardBottle.glb",
+        "foodmodels/Pizza/PizzaBox.glb",
+        "foodmodels/PizzaPeel.glb",
+        "foodscene/bake_bread/BakeBread.gd",
+        "foodscene/bake_bread/BreadStation.gd",
+        "foodscene/chocolate_cake/PastryProps.gd",
+        "foodscene/joojeh_kabab/KababProps.gd",
+        "foodscene/margherita/Margherita.gd",
+        "foodscene/margherita/margherita-plan.txt",
+        "foodscene/margherita/sound/Mozzarella.wav",
+        "foodscene/margherita/sound/PizzaSauce.wav",
+        "foodscene/margherita/sound/TableKnife.wav",
+        "foodscene/margherita/sound/bake.wav",
+        "foodscene/margherita/sound/cheese.wav",
+        "foodscene/margherita/sound/deliver.wav",
+        "foodscene/margherita/sound/dispatch.wav",
+        "foodscene/margherita/sound/drawer_open.wav",
+        "foodscene/margherita/sound/finished.wav",
+        "foodscene/margherita/sound/get_box.wav",
+        "foodscene/margherita/sound/open.wav",
+        "foodscene/margherita/sound/open_table.wav",
+        "foodscene/margherita/sound/order.mp3",
+        "foodscene/margherita/sound/pack.wav",
+        "foodscene/margherita/sound/sauce.wav",
+        "foodscene/margherita/sound/serve.wav",
+        "foodscene/margherita/sound/shape.wav",
+        "foodscene/margherita/sound/slice.wav",
+        "foodscene/margherita/sound/welcome.wav",
+        "foodscene/shared/CounterFoodProps.gd",
+        "foodscene/shared/RecipeFlow.gd",
+        "foodscene/sharedsounds/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3",
+        "foodscene/sharedsounds/Colander_CuttingBoard_Plate_ServingTray.mp3",
+        "foodscene/sharedsounds/FryingPan_PotLid_StockPot.mp3",
+        "foodscene/sharedsounds/Oil_Spaghetti_TomatoPaste.mp3",
+        "foodscene/sharedsounds/Onion_Potato.mp3",
+        "foodscene/sharedsounds/Plate_ServingTray.mp3",
+        "foodscene/sharedsounds/bring_cart.mp3",
+        "foodscene/sharedsounds/close.mp3",
+        "foodscene/sharedsounds/deliver.mp3",
+        "foodscene/sharedsounds/drawer_close.mp3",
+        "foodscene/sharedsounds/drawer_open.mp3",
+        "foodscene/sharedsounds/fryingpan.mp3",
+        "foodscene/sharedsounds/open.mp3",
+        "foodscene/sharedsounds/pan_down.mp3",
+        "foodscene/sharedsounds/pour.mp3",
+        "foodscene/sharedsounds/push_cart.mp3"
+      ],
+      "kinds": [
+        "Basil",
+        "BreadPeel",
+        "Dough",
+        "FrenchBottle",
+        "FrenchPacket",
+        "KetchupBottle",
+        "KetchupPacket",
+        "MayoPacket",
+        "Mozzarella",
+        "MustardBottle",
+        "PizzaBox",
+        "PizzaPeel",
+        "PizzaRocker",
+        "RollingPin",
+        "ServingBoard"
+      ],
+      "script": "foodscene/margherita/Margherita.gd",
+      "manifest": "foodscene/margherita/margherita-plan.txt",
+      "pay": "free"
+    },
+    "checksums": {
+      "foodmodels/BreadPeel.glb": [
+        59668,
+        "ac2a1cf6cfafdf5eeafd425e445832e86fe768e6ea84a3abce5b0160c3551189"
+      ],
+      "foodmodels/Margherita.glb": [
+        1450708,
+        "071e536a219f2e81acf5966130669e4db371443b5208b221ec2d29b8d953f173"
+      ],
+      "foodmodels/Materials/Bread.glb": [
+        513592,
+        "9f23cdf0ddad85b142cf82392547183247c154de207fe573f098d0b3376a64dc"
+      ],
+      "foodmodels/Pizza/CutCrust.glb": [
+        887640,
+        "7448390a95353f62f7c82819395312e1ac1bec63dc52fa65b7911aeeb127ccc5"
+      ],
+      "foodmodels/Pizza/FrenchBottle.glb": [
+        265900,
+        "8f797f8c155640a8c1be03cbb124638c9f4b178b1b5cbfa24edf1924e83aea7f"
+      ],
+      "foodmodels/Pizza/FrenchPacket.glb": [
+        343860,
+        "1943b2928a0f0a6a64093f073eabe87bd51bc554ef7adaeea1a5cb2805a7a8b5"
+      ],
+      "foodmodels/Pizza/KetchupBottle.glb": [
+        265604,
+        "671d6548b224735e3d483c28da41479f7a162164a47789b59b6c21277001ae8d"
+      ],
+      "foodmodels/Pizza/KetchupPacket.glb": [
+        343576,
+        "d4eb3484a59cc6e46930c3b1e429c3528c055c6d324c14f621f5ecb50ff5bd5a"
+      ],
+      "foodmodels/Pizza/MayoPacket.glb": [
+        342612,
+        "26c24ce302af294e0b906f408c660f473b17707edde64065885e07cab659572a"
+      ],
+      "foodmodels/Pizza/Mozzarella.glb": [
+        79780,
+        "6285fde5d6b4143b4dca605e23434a34c5bea6f3031cd52d28773f297ffa218a"
+      ],
+      "foodmodels/Pizza/MustardBottle.glb": [
+        268392,
+        "a533889f997e2367afd35bd8d8905c52972174bb52d49c43c86662b9b3662676"
+      ],
+      "foodmodels/Pizza/PizzaBox.glb": [
+        15684,
+        "b71f82ffd8690dd0943ef8c626e4c7ec9813f40b1006f709e1219b0334ba1069"
+      ],
+      "foodmodels/PizzaPeel.glb": [
+        72860,
+        "e6f2d46550cda4e2237b9a71c8488378a8677f9a76619e82044cfa18afd4ffb0"
+      ],
+      "foodscene/bake_bread/BakeBread.gd": [
+        6065,
+        "7164a71e5e8e1f2516071a40b756890b203d22c7b63c9b12ab1d9969b9b80b13",
+        "12060723fbff6384b7695111e5b5e090e39f86fb9de8727b7d0be26001284daa"
+      ],
+      "foodscene/bake_bread/BreadStation.gd": [
+        1707,
+        "90c9020e2fc1e71dbbe603864b4360f386012f5762aec0658f23d23a1fffc307",
+        "aaa7176a46d43eb826e4100014356be677dcd1a06552288019d91475247bd8fd"
+      ],
+      "foodscene/chocolate_cake/PastryProps.gd": [
+        3135,
+        "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
+        "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
+      ],
+      "foodscene/joojeh_kabab/KababProps.gd": [
+        6272,
+        "8a227cac0e1630c98d0072c835f4a729ff3ae1c0371051c2252939ebdff25198",
+        "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
+      ],
+      "foodscene/margherita/Margherita.gd": [
+        18571,
+        "becedfe128ed8e7ab8ee585c2aac0f1ecd330ea913736d9ee767a11fa5ebee24",
+        "9e25366f75d045262a3c69bea15d92d1d2c62f5ee820f764c9404276b156954c"
+      ],
+      "foodscene/margherita/margherita-plan.txt": [
+        13300,
+        "bfa03e0cb489918faf7be238577f6a3c9834d6b531a1d31c38e3362646550440",
+        "08fe9c37202de7554cb9db39c7f5542c8fefee4c7bd643bd82b8964bcf911702"
+      ],
+      "foodscene/margherita/sound/Mozzarella.wav": [
+        182094,
+        "db1517259334e99a64c426ab4cb0ac7ff9822c967ae59193b838ebcbf58920b4"
+      ],
+      "foodscene/margherita/sound/PizzaSauce.wav": [
+        285774,
+        "3bd58f9b843cd8ea506492c162b9f8c0ea14102262608cdff547a3f9df1ffe89"
+      ],
+      "foodscene/margherita/sound/TableKnife.wav": [
+        260430,
+        "daf44f3837302a0fee93c02b4f97c1a207d926cfd838e8e944fbf4685a9b19c0"
+      ],
+      "foodscene/margherita/sound/bake.wav": [
+        394062,
+        "59f4ac1888c3060f3064499943f6f36b1322a000be6c21b2de99d452946d0595"
+      ],
+      "foodscene/margherita/sound/cheese.wav": [
+        157902,
+        "6a9d61c28ac5862c760ce60fc0c72b38f5699396d70aa81351ef1906b0f76414"
+      ],
+      "foodscene/margherita/sound/deliver.wav": [
+        215502,
+        "145031df2a0b0c893c7012c6f1793139056bede91e550a9d8dfd25b8aba06c45"
+      ],
+      "foodscene/margherita/sound/dispatch.wav": [
+        267342,
+        "68f1d8e9c6a53149af8403494a4ba3975c9752468eb150b80a0707ff2c325b28"
+      ],
+      "foodscene/margherita/sound/drawer_open.wav": [
+        171726,
+        "24b20d4ab71cb22f9e0d917393d4d96bb45ea0aa8bcf539d294127603b390e34"
+      ],
+      "foodscene/margherita/sound/finished.wav": [
+        230478,
+        "f2b6be113ed0b143ba4121966daccaf0046de4635e51bbd79624ae65aedcfb00"
+      ],
+      "foodscene/margherita/sound/get_box.wav": [
+        293838,
+        "f4252701acf9bbe91f989b7691e0cb74d5d8f5af7f911e9b8df40fdd47e34500"
+      ],
+      "foodscene/margherita/sound/open.wav": [
+        165966,
+        "3450567c070fa1fe5798ff774af8ac0171ebaa342e305d027efbde67a9dc9f2a"
+      ],
+      "foodscene/margherita/sound/open_table.wav": [
+        185550,
+        "68e669583b6ca35106feb6afab2d60fd486344de3c8d05f99d7293d1c5784c52"
+      ],
+      "foodscene/margherita/sound/order.mp3": [
+        36000,
+        "a85053817141e62cc1459264e1c1f662a3655745fdd7df1c2b7eafcbc4815f90"
+      ],
+      "foodscene/margherita/sound/pack.wav": [
+        273102,
+        "12422c00426a51a82571010bad7c5224d6d62afc5f342c7e95a9549ac02cf4fd"
+      ],
+      "foodscene/margherita/sound/sauce.wav": [
+        182094,
+        "706655f1de7faeaabb402b74626fff303ef1b57de7bcf1c5ec3ef2bbaad42bcc"
+      ],
+      "foodscene/margherita/sound/serve.wav": [
+        396366,
+        "4f7a749a0455a2d1d2065e54f4c2f00e21a427ae2ed02aab26a44120ae80eced"
+      ],
+      "foodscene/margherita/sound/shape.wav": [
+        178638,
+        "1bc725c0be0727ae166198949d043233f3f3169799412932364797669ddc507d"
+      ],
+      "foodscene/margherita/sound/slice.wav": [
+        259278,
+        "82837603dccf8bdf4b9ddfa8e7eaba44e32606975ef6f649a721c1933ae93fb4"
+      ],
+      "foodscene/margherita/sound/welcome.wav": [
+        380238,
+        "330056722b2d3c359d9c151cadcfc884b3acd4f4b796f70762d60bbc77abfce2"
+      ],
+      "foodscene/shared/CounterFoodProps.gd": [
+        6201,
+        "99979014e7c710b655fab84d913c91371d8e09f798d542f84a28527f827e6266",
+        "aaac5352020d39a274f847f70e7e63b2da486406cab646df533657128f28000c"
+      ],
+      "foodscene/shared/RecipeFlow.gd": [
+        30095,
+        "ed2dd884d8fdf027521252e3d0af6b74a3e6fdada490553a43150d0131b15a97",
+        "1b95729b55e1032b136a49a11e2cbc278f34f4f0a645c9b5470a77553675741b"
+      ],
+      "foodscene/sharedsounds/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3": [
+        32688,
+        "7e8508619159476fa64d423f1a5ae2fd4893dc5f131c8e5bd7bdbe5f3fbdc0ea"
+      ],
+      "foodscene/sharedsounds/Colander_CuttingBoard_Plate_ServingTray.mp3": [
+        32832,
+        "cdcc01d89169396c2cff9fc3b41ca86ec3b1c6e88885f411e39d4d2ea83606ac"
+      ],
+      "foodscene/sharedsounds/FryingPan_PotLid_StockPot.mp3": [
+        34848,
+        "7b08bfec6d098e5fbef246da25ae3c62c9090d3adcefb6c9a0aa6ffad2f08b15"
+      ],
+      "foodscene/sharedsounds/Oil_Spaghetti_TomatoPaste.mp3": [
+        45072,
+        "7d622b12ca916650a59bd5bdfc5ef9bc0e161e115b0358e1bef5435acebcfbdc"
+      ],
+      "foodscene/sharedsounds/Onion_Potato.mp3": [
+        39456,
+        "ee509e8ba09cb718fee0ef19d9c858b3637c7593393f71474eb435f6c6482daa"
+      ],
+      "foodscene/sharedsounds/Plate_ServingTray.mp3": [
+        21312,
+        "27247d347b0d42e13c6095870d84f05db96a9f8a82bcbff62c5b1c8e4d2bc6e3"
+      ],
+      "foodscene/sharedsounds/bring_cart.mp3": [
+        33552,
+        "c2c8d9117a9c70aaae3f05af7da3309e95a69d36334889c61fa744bf1c5c60fe"
+      ],
+      "foodscene/sharedsounds/close.mp3": [
+        20016,
+        "7d103be648cc197ed754c5313d68370a4d32014c96c996dbda8e19a91a7d0195"
+      ],
+      "foodscene/sharedsounds/deliver.mp3": [
+        61901,
+        "ff21630ff3bde10d424867faf3e56ce3e28af5bef70d4a69c8c9b785f9544639"
+      ],
+      "foodscene/sharedsounds/drawer_close.mp3": [
+        13104,
+        "f6b039697c5869bf0d06ec8cac90fd379d0d593c063b46f61883e6c47e3070bd"
+      ],
+      "foodscene/sharedsounds/drawer_open.mp3": [
+        52705,
+        "ca7fd3f6cfbb5ccbfbb09778c5d95090316fb263f5fd872af2a857d92b5585c5"
+      ],
+      "foodscene/sharedsounds/fryingpan.mp3": [
+        69424,
+        "44b1e987e7d2cc4262788be625f5a8c03eff2bd6a44357a70f051397a1ae8b68"
+      ],
+      "foodscene/sharedsounds/open.mp3": [
+        54377,
+        "b2618290ba0fd68fc6e25710d408edb33b6326fe320b0d78f6b97ce08f1f414c"
+      ],
+      "foodscene/sharedsounds/pan_down.mp3": [
+        57721,
+        "e5dc42939463e266cfbc43c71e8186351e53304b5cbc962230c9adcd2ce436c7"
+      ],
+      "foodscene/sharedsounds/pour.mp3": [
+        57721,
+        "4a97e91f4fc6ac8105a00c213f24be993efb72834325283fc3b6ed4c11dad9ca"
+      ],
+      "foodscene/sharedsounds/push_cart.mp3": [
+        31680,
+        "a0a10d84ce012bb3387426c3b6413a6eddfe2f46eafe0ef34779b5b40e824225"
+      ]
+    },
+    "RequiredPay": "free"
+  },
+  {
+    "Id": "vegetable_pizza",
+    "Name": "پیتزای سبزیجات",
+    "ScriptPath": "foodscene/vegetable_pizza/VegetablePizza.gd",
+    "category": "پیتزا",
+    "version": 9,
+    "needToUpdate": false,
+    "assets": {
+      "materials": [
+        "Corn",
+        "Dough",
+        "Gouda",
+        "KetchupBottle",
+        "Mushrooms",
+        "Olives",
+        "ShreddedMozzarella"
+      ],
+      "tools": [
+        "BreadPeel",
+        "PizzaBox",
+        "PizzaPeel",
+        "PizzaRocker",
+        "RollingPin",
+        "ServingBoard"
+      ],
+      "models": [
+        "foodmodels/BreadPeel.glb",
+        "foodmodels/Margherita.glb",
+        "foodmodels/Materials/Bread.glb",
+        "foodmodels/Pizza/Corn.glb",
+        "foodmodels/Pizza/CutCrust.glb",
+        "foodmodels/Pizza/FrenchBottle.glb",
+        "foodmodels/Pizza/FrenchPacket.glb",
+        "foodmodels/Pizza/Gouda.glb",
+        "foodmodels/Pizza/KetchupBottle.glb",
+        "foodmodels/Pizza/KetchupPacket.glb",
+        "foodmodels/Pizza/MayoPacket.glb",
+        "foodmodels/Pizza/Mushrooms.glb",
+        "foodmodels/Pizza/MustardBottle.glb",
+        "foodmodels/Pizza/Olives.glb",
+        "foodmodels/Pizza/PizzaBox.glb",
+        "foodmodels/Pizza/ShreddedMozzarella.glb",
+        "foodmodels/PizzaPeel.glb"
+      ],
+      "files": [
+        "foodmodels/BreadPeel.glb",
+        "foodmodels/Margherita.glb",
+        "foodmodels/Materials/Bread.glb",
+        "foodmodels/Pizza/Corn.glb",
+        "foodmodels/Pizza/CutCrust.glb",
+        "foodmodels/Pizza/FrenchBottle.glb",
+        "foodmodels/Pizza/FrenchPacket.glb",
+        "foodmodels/Pizza/Gouda.glb",
+        "foodmodels/Pizza/KetchupBottle.glb",
+        "foodmodels/Pizza/KetchupPacket.glb",
+        "foodmodels/Pizza/MayoPacket.glb",
+        "foodmodels/Pizza/Mushrooms.glb",
+        "foodmodels/Pizza/MustardBottle.glb",
+        "foodmodels/Pizza/Olives.glb",
+        "foodmodels/Pizza/PizzaBox.glb",
+        "foodmodels/Pizza/ShreddedMozzarella.glb",
+        "foodmodels/PizzaPeel.glb",
+        "foodscene/bake_bread/BakeBread.gd",
+        "foodscene/bake_bread/BreadStation.gd",
+        "foodscene/chocolate_cake/PastryProps.gd",
+        "foodscene/joojeh_kabab/KababProps.gd",
+        "foodscene/margherita/Margherita.gd",
+        "foodscene/margherita/sound/Mozzarella.wav",
+        "foodscene/margherita/sound/PizzaSauce.wav",
+        "foodscene/margherita/sound/TableKnife.wav",
+        "foodscene/margherita/sound/bake.wav",
+        "foodscene/margherita/sound/cheese.wav",
+        "foodscene/margherita/sound/deliver.wav",
+        "foodscene/margherita/sound/dispatch.wav",
+        "foodscene/margherita/sound/drawer_open.wav",
+        "foodscene/margherita/sound/finished.wav",
+        "foodscene/margherita/sound/get_box.wav",
+        "foodscene/margherita/sound/open.wav",
+        "foodscene/margherita/sound/open_table.wav",
+        "foodscene/margherita/sound/pack.wav",
+        "foodscene/margherita/sound/sauce.wav",
+        "foodscene/margherita/sound/serve.wav",
+        "foodscene/margherita/sound/shape.wav",
+        "foodscene/margherita/sound/slice.wav",
+        "foodscene/margherita/sound/welcome.wav",
+        "foodscene/shared/CounterFoodProps.gd",
+        "foodscene/shared/RecipeFlow.gd",
+        "foodscene/sharedsounds/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3",
+        "foodscene/sharedsounds/Colander_CuttingBoard_Plate_ServingTray.mp3",
+        "foodscene/sharedsounds/FryingPan_PotLid_StockPot.mp3",
+        "foodscene/sharedsounds/Oil_Spaghetti_TomatoPaste.mp3",
+        "foodscene/sharedsounds/Onion_Potato.mp3",
+        "foodscene/sharedsounds/Plate_ServingTray.mp3",
+        "foodscene/sharedsounds/bring_cart.mp3",
+        "foodscene/sharedsounds/close.mp3",
+        "foodscene/sharedsounds/deliver.mp3",
+        "foodscene/sharedsounds/drawer_close.mp3",
+        "foodscene/sharedsounds/drawer_open.mp3",
+        "foodscene/sharedsounds/fryingpan.mp3",
+        "foodscene/sharedsounds/open.mp3",
+        "foodscene/sharedsounds/pan_down.mp3",
+        "foodscene/sharedsounds/pour.mp3",
+        "foodscene/sharedsounds/push_cart.mp3",
+        "foodscene/vegetable_pizza/VegetablePizza.gd",
+        "foodscene/vegetable_pizza/sound/PizzaSauce.wav",
+        "foodscene/vegetable_pizza/sound/ShreddedMozzarella.wav",
+        "foodscene/vegetable_pizza/sound/cheese.wav",
+        "foodscene/vegetable_pizza/sound/finished.wav",
+        "foodscene/vegetable_pizza/sound/order.mp3",
+        "foodscene/vegetable_pizza/sound/serve.wav",
+        "foodscene/vegetable_pizza/sound/vegetables.wav",
+        "foodscene/vegetable_pizza/sound/welcome.wav",
+        "foodscene/vegetable_pizza/vegetable_pizza-plan.txt"
+      ],
+      "kinds": [
+        "BreadPeel",
+        "Corn",
+        "Dough",
+        "FrenchBottle",
+        "FrenchPacket",
+        "Gouda",
+        "KetchupBottle",
+        "KetchupPacket",
+        "MayoPacket",
+        "Mushrooms",
+        "MustardBottle",
+        "Olives",
+        "PizzaBox",
+        "PizzaPeel",
+        "PizzaRocker",
+        "RollingPin",
+        "ServingBoard",
+        "ShreddedMozzarella"
+      ],
+      "script": "foodscene/vegetable_pizza/VegetablePizza.gd",
+      "manifest": "foodscene/vegetable_pizza/vegetable_pizza-plan.txt",
+      "pay": "free"
+    },
+    "checksums": {
+      "foodmodels/BreadPeel.glb": [
+        59668,
+        "ac2a1cf6cfafdf5eeafd425e445832e86fe768e6ea84a3abce5b0160c3551189"
+      ],
+      "foodmodels/Margherita.glb": [
+        1450708,
+        "071e536a219f2e81acf5966130669e4db371443b5208b221ec2d29b8d953f173"
+      ],
+      "foodmodels/Materials/Bread.glb": [
+        513592,
+        "9f23cdf0ddad85b142cf82392547183247c154de207fe573f098d0b3376a64dc"
+      ],
+      "foodmodels/Pizza/Corn.glb": [
+        314944,
+        "ebc3bf88a379eec800c7805ff98476c153b5823782796505ed0404965894c3e9"
+      ],
+      "foodmodels/Pizza/CutCrust.glb": [
+        887640,
+        "7448390a95353f62f7c82819395312e1ac1bec63dc52fa65b7911aeeb127ccc5"
+      ],
+      "foodmodels/Pizza/FrenchBottle.glb": [
+        265900,
+        "8f797f8c155640a8c1be03cbb124638c9f4b178b1b5cbfa24edf1924e83aea7f"
+      ],
+      "foodmodels/Pizza/FrenchPacket.glb": [
+        343860,
+        "1943b2928a0f0a6a64093f073eabe87bd51bc554ef7adaeea1a5cb2805a7a8b5"
+      ],
+      "foodmodels/Pizza/Gouda.glb": [
+        141328,
+        "14b08383c07cb096b85a21c1be3bb29187fec464f3612ed07c43b6c29470b0a9"
+      ],
+      "foodmodels/Pizza/KetchupBottle.glb": [
+        265604,
+        "671d6548b224735e3d483c28da41479f7a162164a47789b59b6c21277001ae8d"
+      ],
+      "foodmodels/Pizza/KetchupPacket.glb": [
+        343576,
+        "d4eb3484a59cc6e46930c3b1e429c3528c055c6d324c14f621f5ecb50ff5bd5a"
+      ],
+      "foodmodels/Pizza/MayoPacket.glb": [
+        342612,
+        "26c24ce302af294e0b906f408c660f473b17707edde64065885e07cab659572a"
+      ],
+      "foodmodels/Pizza/Mushrooms.glb": [
+        708124,
+        "6f038dec8aed9117831a2c3d0bae7b2a5ed9a12482f7d9f005b252bba7a5256c"
+      ],
+      "foodmodels/Pizza/MustardBottle.glb": [
+        268392,
+        "a533889f997e2367afd35bd8d8905c52972174bb52d49c43c86662b9b3662676"
+      ],
+      "foodmodels/Pizza/Olives.glb": [
+        172508,
+        "d8bf385fae10f28559e3636104cfa0ad4cc27817a406ba61075f71cfdb5aa1e6"
+      ],
+      "foodmodels/Pizza/PizzaBox.glb": [
+        15684,
+        "b71f82ffd8690dd0943ef8c626e4c7ec9813f40b1006f709e1219b0334ba1069"
+      ],
+      "foodmodels/Pizza/ShreddedMozzarella.glb": [
+        349316,
+        "8754164fd9659a7858b1443192eb7f34886043dd737e1b6d92f2fde0328bc945"
+      ],
+      "foodmodels/PizzaPeel.glb": [
+        72860,
+        "e6f2d46550cda4e2237b9a71c8488378a8677f9a76619e82044cfa18afd4ffb0"
+      ],
+      "foodscene/bake_bread/BakeBread.gd": [
+        6065,
+        "7164a71e5e8e1f2516071a40b756890b203d22c7b63c9b12ab1d9969b9b80b13",
+        "12060723fbff6384b7695111e5b5e090e39f86fb9de8727b7d0be26001284daa"
+      ],
+      "foodscene/bake_bread/BreadStation.gd": [
+        1707,
+        "90c9020e2fc1e71dbbe603864b4360f386012f5762aec0658f23d23a1fffc307",
+        "aaa7176a46d43eb826e4100014356be677dcd1a06552288019d91475247bd8fd"
+      ],
+      "foodscene/chocolate_cake/PastryProps.gd": [
+        3135,
+        "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
+        "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
+      ],
+      "foodscene/joojeh_kabab/KababProps.gd": [
+        6272,
+        "8a227cac0e1630c98d0072c835f4a729ff3ae1c0371051c2252939ebdff25198",
+        "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
+      ],
+      "foodscene/margherita/Margherita.gd": [
+        18571,
+        "becedfe128ed8e7ab8ee585c2aac0f1ecd330ea913736d9ee767a11fa5ebee24",
+        "9e25366f75d045262a3c69bea15d92d1d2c62f5ee820f764c9404276b156954c"
+      ],
+      "foodscene/margherita/sound/Mozzarella.wav": [
+        182094,
+        "db1517259334e99a64c426ab4cb0ac7ff9822c967ae59193b838ebcbf58920b4"
+      ],
+      "foodscene/margherita/sound/PizzaSauce.wav": [
+        285774,
+        "3bd58f9b843cd8ea506492c162b9f8c0ea14102262608cdff547a3f9df1ffe89"
+      ],
+      "foodscene/margherita/sound/TableKnife.wav": [
+        260430,
+        "daf44f3837302a0fee93c02b4f97c1a207d926cfd838e8e944fbf4685a9b19c0"
+      ],
+      "foodscene/margherita/sound/bake.wav": [
+        394062,
+        "59f4ac1888c3060f3064499943f6f36b1322a000be6c21b2de99d452946d0595"
+      ],
+      "foodscene/margherita/sound/cheese.wav": [
+        157902,
+        "6a9d61c28ac5862c760ce60fc0c72b38f5699396d70aa81351ef1906b0f76414"
+      ],
+      "foodscene/margherita/sound/deliver.wav": [
+        215502,
+        "145031df2a0b0c893c7012c6f1793139056bede91e550a9d8dfd25b8aba06c45"
+      ],
+      "foodscene/margherita/sound/dispatch.wav": [
+        267342,
+        "68f1d8e9c6a53149af8403494a4ba3975c9752468eb150b80a0707ff2c325b28"
+      ],
+      "foodscene/margherita/sound/drawer_open.wav": [
+        171726,
+        "24b20d4ab71cb22f9e0d917393d4d96bb45ea0aa8bcf539d294127603b390e34"
+      ],
+      "foodscene/margherita/sound/finished.wav": [
+        230478,
+        "f2b6be113ed0b143ba4121966daccaf0046de4635e51bbd79624ae65aedcfb00"
+      ],
+      "foodscene/margherita/sound/get_box.wav": [
+        293838,
+        "f4252701acf9bbe91f989b7691e0cb74d5d8f5af7f911e9b8df40fdd47e34500"
+      ],
+      "foodscene/margherita/sound/open.wav": [
+        165966,
+        "3450567c070fa1fe5798ff774af8ac0171ebaa342e305d027efbde67a9dc9f2a"
+      ],
+      "foodscene/margherita/sound/open_table.wav": [
+        185550,
+        "68e669583b6ca35106feb6afab2d60fd486344de3c8d05f99d7293d1c5784c52"
+      ],
+      "foodscene/margherita/sound/pack.wav": [
+        273102,
+        "12422c00426a51a82571010bad7c5224d6d62afc5f342c7e95a9549ac02cf4fd"
+      ],
+      "foodscene/margherita/sound/sauce.wav": [
+        182094,
+        "706655f1de7faeaabb402b74626fff303ef1b57de7bcf1c5ec3ef2bbaad42bcc"
+      ],
+      "foodscene/margherita/sound/serve.wav": [
+        396366,
+        "4f7a749a0455a2d1d2065e54f4c2f00e21a427ae2ed02aab26a44120ae80eced"
+      ],
+      "foodscene/margherita/sound/shape.wav": [
+        178638,
+        "1bc725c0be0727ae166198949d043233f3f3169799412932364797669ddc507d"
+      ],
+      "foodscene/margherita/sound/slice.wav": [
+        259278,
+        "82837603dccf8bdf4b9ddfa8e7eaba44e32606975ef6f649a721c1933ae93fb4"
+      ],
+      "foodscene/margherita/sound/welcome.wav": [
+        380238,
+        "330056722b2d3c359d9c151cadcfc884b3acd4f4b796f70762d60bbc77abfce2"
+      ],
+      "foodscene/shared/CounterFoodProps.gd": [
+        6201,
+        "99979014e7c710b655fab84d913c91371d8e09f798d542f84a28527f827e6266",
+        "aaac5352020d39a274f847f70e7e63b2da486406cab646df533657128f28000c"
+      ],
+      "foodscene/shared/RecipeFlow.gd": [
+        30095,
+        "ed2dd884d8fdf027521252e3d0af6b74a3e6fdada490553a43150d0131b15a97",
+        "1b95729b55e1032b136a49a11e2cbc278f34f4f0a645c9b5470a77553675741b"
+      ],
+      "foodscene/sharedsounds/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3": [
+        32688,
+        "7e8508619159476fa64d423f1a5ae2fd4893dc5f131c8e5bd7bdbe5f3fbdc0ea"
+      ],
+      "foodscene/sharedsounds/Colander_CuttingBoard_Plate_ServingTray.mp3": [
+        32832,
+        "cdcc01d89169396c2cff9fc3b41ca86ec3b1c6e88885f411e39d4d2ea83606ac"
+      ],
+      "foodscene/sharedsounds/FryingPan_PotLid_StockPot.mp3": [
+        34848,
+        "7b08bfec6d098e5fbef246da25ae3c62c9090d3adcefb6c9a0aa6ffad2f08b15"
+      ],
+      "foodscene/sharedsounds/Oil_Spaghetti_TomatoPaste.mp3": [
+        45072,
+        "7d622b12ca916650a59bd5bdfc5ef9bc0e161e115b0358e1bef5435acebcfbdc"
+      ],
+      "foodscene/sharedsounds/Onion_Potato.mp3": [
+        39456,
+        "ee509e8ba09cb718fee0ef19d9c858b3637c7593393f71474eb435f6c6482daa"
+      ],
+      "foodscene/sharedsounds/Plate_ServingTray.mp3": [
+        21312,
+        "27247d347b0d42e13c6095870d84f05db96a9f8a82bcbff62c5b1c8e4d2bc6e3"
+      ],
+      "foodscene/sharedsounds/bring_cart.mp3": [
+        33552,
+        "c2c8d9117a9c70aaae3f05af7da3309e95a69d36334889c61fa744bf1c5c60fe"
+      ],
+      "foodscene/sharedsounds/close.mp3": [
+        20016,
+        "7d103be648cc197ed754c5313d68370a4d32014c96c996dbda8e19a91a7d0195"
+      ],
+      "foodscene/sharedsounds/deliver.mp3": [
+        61901,
+        "ff21630ff3bde10d424867faf3e56ce3e28af5bef70d4a69c8c9b785f9544639"
+      ],
+      "foodscene/sharedsounds/drawer_close.mp3": [
+        13104,
+        "f6b039697c5869bf0d06ec8cac90fd379d0d593c063b46f61883e6c47e3070bd"
+      ],
+      "foodscene/sharedsounds/drawer_open.mp3": [
+        52705,
+        "ca7fd3f6cfbb5ccbfbb09778c5d95090316fb263f5fd872af2a857d92b5585c5"
+      ],
+      "foodscene/sharedsounds/fryingpan.mp3": [
+        69424,
+        "44b1e987e7d2cc4262788be625f5a8c03eff2bd6a44357a70f051397a1ae8b68"
+      ],
+      "foodscene/sharedsounds/open.mp3": [
+        54377,
+        "b2618290ba0fd68fc6e25710d408edb33b6326fe320b0d78f6b97ce08f1f414c"
+      ],
+      "foodscene/sharedsounds/pan_down.mp3": [
+        57721,
+        "e5dc42939463e266cfbc43c71e8186351e53304b5cbc962230c9adcd2ce436c7"
+      ],
+      "foodscene/sharedsounds/pour.mp3": [
+        57721,
+        "4a97e91f4fc6ac8105a00c213f24be993efb72834325283fc3b6ed4c11dad9ca"
+      ],
+      "foodscene/sharedsounds/push_cart.mp3": [
+        31680,
+        "a0a10d84ce012bb3387426c3b6413a6eddfe2f46eafe0ef34779b5b40e824225"
+      ],
+      "foodscene/vegetable_pizza/VegetablePizza.gd": [
+        52,
+        "66887b59c28ab87e17365b855254b1b7d97b32bbb40374ad4df947513c23b7e7",
+        "d51de9d90adfc65ed779482553d89a6f1d6b7e224646eacf4bc9d231182ccfa1"
+      ],
+      "foodscene/vegetable_pizza/sound/PizzaSauce.wav": [
+        241998,
+        "70ccdd2be2cf8da8fcce3647ffe9feaf58d02e53092c0e33ebf4102d1c5bc1fb"
+      ],
+      "foodscene/vegetable_pizza/sound/ShreddedMozzarella.wav": [
+        329550,
+        "1de5e84f531bed9b52e089e0c8a0fa76ce41ed39dbf3c0440870327bd049275f"
+      ],
+      "foodscene/vegetable_pizza/sound/cheese.wav": [
+        189006,
+        "e45d03afca8690706ce74e99ad2639117415ca58f99c05d23404849580c124d6"
+      ],
+      "foodscene/vegetable_pizza/sound/finished.wav": [
+        230478,
+        "eca1174842205a733794809e589025f527f2725aa8b2a29fc8ad8d81dc6d72b4"
+      ],
+      "foodscene/vegetable_pizza/sound/order.mp3": [
+        35568,
+        "ff500370b61616ae3fb6953c825a68e1ec9e368d5505a298153e42e9191c91f4"
+      ],
+      "foodscene/vegetable_pizza/sound/serve.wav": [
+        256974,
+        "270d15442d4eaf81f7de69568f8f30c60e50386f296d8f6db313c084c8d3567c"
+      ],
+      "foodscene/vegetable_pizza/sound/vegetables.wav": [
+        227022,
+        "d730a9e1e0409725a119715e67c79135a11407ce917edf16e9eb47b5a85753a5"
+      ],
+      "foodscene/vegetable_pizza/sound/welcome.wav": [
+        375630,
+        "9af414c040d4bb8b6d34a18dfd4288c53a4506b583a06ba472246d4ed9c2ab59"
+      ],
+      "foodscene/vegetable_pizza/vegetable_pizza-plan.txt": [
+        11538,
+        "2de12c94aabf2178646107c2fe1d4a94988c08439895dc8fd6fb760168b6273c",
+        "9652f369fa3de88bea6f062cd856c42918d2316cb37003cbeab6212d10e14458"
+      ]
+    },
+    "RequiredPay": "free"
+  },
+  {
+    "Id": "mortadella_pizza",
+    "Name": "پیتزای کالباس",
+    "ScriptPath": "foodscene/mortadella_pizza/MortadellaPizza.gd",
+    "category": "پیتزا",
+    "version": 9,
+    "needToUpdate": false,
+    "assets": {
+      "materials": [
+        "Dough",
+        "KetchupBottle",
+        "Mortadella",
+        "Mozzarella"
+      ],
+      "tools": [
+        "BreadPeel",
+        "PizzaBox",
+        "PizzaPeel",
+        "PizzaRocker",
+        "RollingPin",
+        "ServingBoard",
+        "TableKnife"
+      ],
+      "models": [
+        "foodmodels/BreadPeel.glb",
+        "foodmodels/Margherita.glb",
+        "foodmodels/Materials/Bread.glb",
+        "foodmodels/Pizza/CutCrust.glb",
+        "foodmodels/Pizza/FrenchBottle.glb",
+        "foodmodels/Pizza/FrenchPacket.glb",
+        "foodmodels/Pizza/KetchupBottle.glb",
+        "foodmodels/Pizza/KetchupPacket.glb",
+        "foodmodels/Pizza/MayoPacket.glb",
+        "foodmodels/Pizza/Mortadella.glb",
+        "foodmodels/Pizza/Mozzarella.glb",
+        "foodmodels/Pizza/MustardBottle.glb",
+        "foodmodels/Pizza/PizzaBox.glb",
+        "foodmodels/PizzaPeel.glb",
+        "foodmodels/Tools/TableKnife.glb"
+      ],
+      "files": [
+        "foodmodels/BreadPeel.glb",
+        "foodmodels/Margherita.glb",
+        "foodmodels/Materials/Bread.glb",
+        "foodmodels/Pizza/CutCrust.glb",
+        "foodmodels/Pizza/FrenchBottle.glb",
+        "foodmodels/Pizza/FrenchPacket.glb",
+        "foodmodels/Pizza/KetchupBottle.glb",
+        "foodmodels/Pizza/KetchupPacket.glb",
+        "foodmodels/Pizza/MayoPacket.glb",
+        "foodmodels/Pizza/Mortadella.glb",
+        "foodmodels/Pizza/Mozzarella.glb",
+        "foodmodels/Pizza/MustardBottle.glb",
+        "foodmodels/Pizza/PizzaBox.glb",
+        "foodmodels/PizzaPeel.glb",
+        "foodmodels/Tools/TableKnife.glb",
+        "foodscene/bake_bread/BakeBread.gd",
+        "foodscene/bake_bread/BreadStation.gd",
+        "foodscene/chocolate_cake/PastryProps.gd",
+        "foodscene/joojeh_kabab/KababProps.gd",
+        "foodscene/margherita/Margherita.gd",
+        "foodscene/margherita/sound/Mozzarella.wav",
+        "foodscene/margherita/sound/PizzaSauce.wav",
+        "foodscene/margherita/sound/TableKnife.wav",
+        "foodscene/margherita/sound/bake.wav",
+        "foodscene/margherita/sound/cheese.wav",
+        "foodscene/margherita/sound/deliver.wav",
+        "foodscene/margherita/sound/dispatch.wav",
+        "foodscene/margherita/sound/drawer_open.wav",
+        "foodscene/margherita/sound/finished.wav",
+        "foodscene/margherita/sound/get_box.wav",
+        "foodscene/margherita/sound/open.wav",
+        "foodscene/margherita/sound/open_table.wav",
+        "foodscene/margherita/sound/pack.wav",
+        "foodscene/margherita/sound/sauce.wav",
+        "foodscene/margherita/sound/serve.wav",
+        "foodscene/margherita/sound/shape.wav",
+        "foodscene/margherita/sound/slice.wav",
+        "foodscene/margherita/sound/welcome.wav",
+        "foodscene/mortadella_pizza/MortadellaPizza.gd",
+        "foodscene/mortadella_pizza/mortadella_pizza-plan.txt",
+        "foodscene/mortadella_pizza/sound/Mortadella.wav",
+        "foodscene/mortadella_pizza/sound/add_meat.wav",
+        "foodscene/mortadella_pizza/sound/cut_meat.wav",
+        "foodscene/mortadella_pizza/sound/order.mp3",
+        "foodscene/mortadella_pizza/sound/welcome.wav",
+        "foodscene/shared/CounterFoodProps.gd",
+        "foodscene/shared/RecipeFlow.gd",
+        "foodscene/sharedsounds/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3",
+        "foodscene/sharedsounds/Colander_CuttingBoard_Plate_ServingTray.mp3",
+        "foodscene/sharedsounds/FryingPan_PotLid_StockPot.mp3",
+        "foodscene/sharedsounds/Oil_Spaghetti_TomatoPaste.mp3",
+        "foodscene/sharedsounds/Onion_Potato.mp3",
+        "foodscene/sharedsounds/Plate_ServingTray.mp3",
+        "foodscene/sharedsounds/bring_cart.mp3",
+        "foodscene/sharedsounds/close.mp3",
+        "foodscene/sharedsounds/deliver.mp3",
+        "foodscene/sharedsounds/drawer_close.mp3",
+        "foodscene/sharedsounds/drawer_open.mp3",
+        "foodscene/sharedsounds/fryingpan.mp3",
+        "foodscene/sharedsounds/open.mp3",
+        "foodscene/sharedsounds/pan_down.mp3",
+        "foodscene/sharedsounds/pour.mp3",
+        "foodscene/sharedsounds/push_cart.mp3",
+        "foodscene/vegetable_pizza/sound/serve.wav"
+      ],
+      "kinds": [
+        "BreadPeel",
+        "Dough",
+        "FrenchBottle",
+        "FrenchPacket",
+        "KetchupBottle",
+        "KetchupPacket",
+        "MayoPacket",
+        "Mortadella",
+        "Mozzarella",
+        "MustardBottle",
+        "PizzaBox",
+        "PizzaPeel",
+        "PizzaRocker",
+        "RollingPin",
+        "ServingBoard",
+        "TableKnife"
+      ],
+      "script": "foodscene/mortadella_pizza/MortadellaPizza.gd",
+      "manifest": "foodscene/mortadella_pizza/mortadella_pizza-plan.txt",
+      "pay": "free"
+    },
+    "checksums": {
+      "foodmodels/BreadPeel.glb": [
+        59668,
+        "ac2a1cf6cfafdf5eeafd425e445832e86fe768e6ea84a3abce5b0160c3551189"
+      ],
+      "foodmodels/Margherita.glb": [
+        1450708,
+        "071e536a219f2e81acf5966130669e4db371443b5208b221ec2d29b8d953f173"
+      ],
+      "foodmodels/Materials/Bread.glb": [
+        513592,
+        "9f23cdf0ddad85b142cf82392547183247c154de207fe573f098d0b3376a64dc"
+      ],
+      "foodmodels/Pizza/CutCrust.glb": [
+        887640,
+        "7448390a95353f62f7c82819395312e1ac1bec63dc52fa65b7911aeeb127ccc5"
+      ],
+      "foodmodels/Pizza/FrenchBottle.glb": [
+        265900,
+        "8f797f8c155640a8c1be03cbb124638c9f4b178b1b5cbfa24edf1924e83aea7f"
+      ],
+      "foodmodels/Pizza/FrenchPacket.glb": [
+        343860,
+        "1943b2928a0f0a6a64093f073eabe87bd51bc554ef7adaeea1a5cb2805a7a8b5"
+      ],
+      "foodmodels/Pizza/KetchupBottle.glb": [
+        265604,
+        "671d6548b224735e3d483c28da41479f7a162164a47789b59b6c21277001ae8d"
+      ],
+      "foodmodels/Pizza/KetchupPacket.glb": [
+        343576,
+        "d4eb3484a59cc6e46930c3b1e429c3528c055c6d324c14f621f5ecb50ff5bd5a"
+      ],
+      "foodmodels/Pizza/MayoPacket.glb": [
+        342612,
+        "26c24ce302af294e0b906f408c660f473b17707edde64065885e07cab659572a"
+      ],
+      "foodmodels/Pizza/Mortadella.glb": [
+        500556,
+        "11895ad69ae242eb7e54ce9abdf2c5b85f27d26b61dbb6aac9629757ea1e7fd5"
+      ],
+      "foodmodels/Pizza/Mozzarella.glb": [
+        79780,
+        "6285fde5d6b4143b4dca605e23434a34c5bea6f3031cd52d28773f297ffa218a"
+      ],
+      "foodmodels/Pizza/MustardBottle.glb": [
+        268392,
+        "a533889f997e2367afd35bd8d8905c52972174bb52d49c43c86662b9b3662676"
+      ],
+      "foodmodels/Pizza/PizzaBox.glb": [
+        15684,
+        "b71f82ffd8690dd0943ef8c626e4c7ec9813f40b1006f709e1219b0334ba1069"
+      ],
+      "foodmodels/PizzaPeel.glb": [
+        72860,
+        "e6f2d46550cda4e2237b9a71c8488378a8677f9a76619e82044cfa18afd4ffb0"
+      ],
+      "foodmodels/Tools/TableKnife.glb": [
+        3796,
+        "4e570594114a2c1f985788ee51ea0b351164e0265b8fc130e0438d1e22518f24"
+      ],
+      "foodscene/bake_bread/BakeBread.gd": [
+        6065,
+        "7164a71e5e8e1f2516071a40b756890b203d22c7b63c9b12ab1d9969b9b80b13",
+        "12060723fbff6384b7695111e5b5e090e39f86fb9de8727b7d0be26001284daa"
+      ],
+      "foodscene/bake_bread/BreadStation.gd": [
+        1707,
+        "90c9020e2fc1e71dbbe603864b4360f386012f5762aec0658f23d23a1fffc307",
+        "aaa7176a46d43eb826e4100014356be677dcd1a06552288019d91475247bd8fd"
+      ],
+      "foodscene/chocolate_cake/PastryProps.gd": [
+        3135,
+        "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
+        "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
+      ],
+      "foodscene/joojeh_kabab/KababProps.gd": [
+        6272,
+        "8a227cac0e1630c98d0072c835f4a729ff3ae1c0371051c2252939ebdff25198",
+        "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
+      ],
+      "foodscene/margherita/Margherita.gd": [
+        18571,
+        "becedfe128ed8e7ab8ee585c2aac0f1ecd330ea913736d9ee767a11fa5ebee24",
+        "9e25366f75d045262a3c69bea15d92d1d2c62f5ee820f764c9404276b156954c"
+      ],
+      "foodscene/margherita/sound/Mozzarella.wav": [
+        182094,
+        "db1517259334e99a64c426ab4cb0ac7ff9822c967ae59193b838ebcbf58920b4"
+      ],
+      "foodscene/margherita/sound/PizzaSauce.wav": [
+        285774,
+        "3bd58f9b843cd8ea506492c162b9f8c0ea14102262608cdff547a3f9df1ffe89"
+      ],
+      "foodscene/margherita/sound/TableKnife.wav": [
+        260430,
+        "daf44f3837302a0fee93c02b4f97c1a207d926cfd838e8e944fbf4685a9b19c0"
+      ],
+      "foodscene/margherita/sound/bake.wav": [
+        394062,
+        "59f4ac1888c3060f3064499943f6f36b1322a000be6c21b2de99d452946d0595"
+      ],
+      "foodscene/margherita/sound/cheese.wav": [
+        157902,
+        "6a9d61c28ac5862c760ce60fc0c72b38f5699396d70aa81351ef1906b0f76414"
+      ],
+      "foodscene/margherita/sound/deliver.wav": [
+        215502,
+        "145031df2a0b0c893c7012c6f1793139056bede91e550a9d8dfd25b8aba06c45"
+      ],
+      "foodscene/margherita/sound/dispatch.wav": [
+        267342,
+        "68f1d8e9c6a53149af8403494a4ba3975c9752468eb150b80a0707ff2c325b28"
+      ],
+      "foodscene/margherita/sound/drawer_open.wav": [
+        171726,
+        "24b20d4ab71cb22f9e0d917393d4d96bb45ea0aa8bcf539d294127603b390e34"
+      ],
+      "foodscene/margherita/sound/finished.wav": [
+        230478,
+        "f2b6be113ed0b143ba4121966daccaf0046de4635e51bbd79624ae65aedcfb00"
+      ],
+      "foodscene/margherita/sound/get_box.wav": [
+        293838,
+        "f4252701acf9bbe91f989b7691e0cb74d5d8f5af7f911e9b8df40fdd47e34500"
+      ],
+      "foodscene/margherita/sound/open.wav": [
+        165966,
+        "3450567c070fa1fe5798ff774af8ac0171ebaa342e305d027efbde67a9dc9f2a"
+      ],
+      "foodscene/margherita/sound/open_table.wav": [
+        185550,
+        "68e669583b6ca35106feb6afab2d60fd486344de3c8d05f99d7293d1c5784c52"
+      ],
+      "foodscene/margherita/sound/pack.wav": [
+        273102,
+        "12422c00426a51a82571010bad7c5224d6d62afc5f342c7e95a9549ac02cf4fd"
+      ],
+      "foodscene/margherita/sound/sauce.wav": [
+        182094,
+        "706655f1de7faeaabb402b74626fff303ef1b57de7bcf1c5ec3ef2bbaad42bcc"
+      ],
+      "foodscene/margherita/sound/serve.wav": [
+        396366,
+        "4f7a749a0455a2d1d2065e54f4c2f00e21a427ae2ed02aab26a44120ae80eced"
+      ],
+      "foodscene/margherita/sound/shape.wav": [
+        178638,
+        "1bc725c0be0727ae166198949d043233f3f3169799412932364797669ddc507d"
+      ],
+      "foodscene/margherita/sound/slice.wav": [
+        259278,
+        "82837603dccf8bdf4b9ddfa8e7eaba44e32606975ef6f649a721c1933ae93fb4"
+      ],
+      "foodscene/margherita/sound/welcome.wav": [
+        380238,
+        "330056722b2d3c359d9c151cadcfc884b3acd4f4b796f70762d60bbc77abfce2"
+      ],
+      "foodscene/mortadella_pizza/MortadellaPizza.gd": [
+        52,
+        "66887b59c28ab87e17365b855254b1b7d97b32bbb40374ad4df947513c23b7e7",
+        "d51de9d90adfc65ed779482553d89a6f1d6b7e224646eacf4bc9d231182ccfa1"
+      ],
+      "foodscene/mortadella_pizza/mortadella_pizza-plan.txt": [
+        9454,
+        "56c4d3d1db206eede2744a38b398d6452e73f7ec2cfff6aa837c4a2b2cf1d3f6",
+        "9f74275b287da2ce92f979cf20c98a55a6d1a3abd6b32ecb157022c2c2f86bdb"
+      ],
+      "foodscene/mortadella_pizza/sound/Mortadella.wav": [
+        271950,
+        "f8a70f3998031f475d1c8029ee8f13ea9d0cbd390ca8ca8c0edc68c4bb81db67"
+      ],
+      "foodscene/mortadella_pizza/sound/add_meat.wav": [
+        225870,
+        "d5fca15a70ba3fc8a34f02f99c31820b9e9c7a9e507b38f533f6b51c30012342"
+      ],
+      "foodscene/mortadella_pizza/sound/cut_meat.wav": [
+        237390,
+        "9cd8576e6058971beb77cf11b113b1065ad05522698e7b51552a5f36973b8dcb"
+      ],
+      "foodscene/mortadella_pizza/sound/order.mp3": [
+        34848,
+        "52a6682142a1c728727f65fcdc81e0db999812c2bac07d11d1823af7a3cc24c4"
+      ],
+      "foodscene/mortadella_pizza/sound/welcome.wav": [
+        372174,
+        "83c6329a1448096088f7a4667162ab4bb6821209d6fe29ffed679df11537ee85"
+      ],
+      "foodscene/shared/CounterFoodProps.gd": [
+        6201,
+        "99979014e7c710b655fab84d913c91371d8e09f798d542f84a28527f827e6266",
+        "aaac5352020d39a274f847f70e7e63b2da486406cab646df533657128f28000c"
+      ],
+      "foodscene/shared/RecipeFlow.gd": [
+        30095,
+        "ed2dd884d8fdf027521252e3d0af6b74a3e6fdada490553a43150d0131b15a97",
+        "1b95729b55e1032b136a49a11e2cbc278f34f4f0a645c9b5470a77553675741b"
+      ],
+      "foodscene/sharedsounds/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3": [
+        32688,
+        "7e8508619159476fa64d423f1a5ae2fd4893dc5f131c8e5bd7bdbe5f3fbdc0ea"
+      ],
+      "foodscene/sharedsounds/Colander_CuttingBoard_Plate_ServingTray.mp3": [
+        32832,
+        "cdcc01d89169396c2cff9fc3b41ca86ec3b1c6e88885f411e39d4d2ea83606ac"
+      ],
+      "foodscene/sharedsounds/FryingPan_PotLid_StockPot.mp3": [
+        34848,
+        "7b08bfec6d098e5fbef246da25ae3c62c9090d3adcefb6c9a0aa6ffad2f08b15"
+      ],
+      "foodscene/sharedsounds/Oil_Spaghetti_TomatoPaste.mp3": [
+        45072,
+        "7d622b12ca916650a59bd5bdfc5ef9bc0e161e115b0358e1bef5435acebcfbdc"
+      ],
+      "foodscene/sharedsounds/Onion_Potato.mp3": [
+        39456,
+        "ee509e8ba09cb718fee0ef19d9c858b3637c7593393f71474eb435f6c6482daa"
+      ],
+      "foodscene/sharedsounds/Plate_ServingTray.mp3": [
+        21312,
+        "27247d347b0d42e13c6095870d84f05db96a9f8a82bcbff62c5b1c8e4d2bc6e3"
+      ],
+      "foodscene/sharedsounds/bring_cart.mp3": [
+        33552,
+        "c2c8d9117a9c70aaae3f05af7da3309e95a69d36334889c61fa744bf1c5c60fe"
+      ],
+      "foodscene/sharedsounds/close.mp3": [
+        20016,
+        "7d103be648cc197ed754c5313d68370a4d32014c96c996dbda8e19a91a7d0195"
+      ],
+      "foodscene/sharedsounds/deliver.mp3": [
+        61901,
+        "ff21630ff3bde10d424867faf3e56ce3e28af5bef70d4a69c8c9b785f9544639"
+      ],
+      "foodscene/sharedsounds/drawer_close.mp3": [
+        13104,
+        "f6b039697c5869bf0d06ec8cac90fd379d0d593c063b46f61883e6c47e3070bd"
+      ],
+      "foodscene/sharedsounds/drawer_open.mp3": [
+        52705,
+        "ca7fd3f6cfbb5ccbfbb09778c5d95090316fb263f5fd872af2a857d92b5585c5"
+      ],
+      "foodscene/sharedsounds/fryingpan.mp3": [
+        69424,
+        "44b1e987e7d2cc4262788be625f5a8c03eff2bd6a44357a70f051397a1ae8b68"
+      ],
+      "foodscene/sharedsounds/open.mp3": [
+        54377,
+        "b2618290ba0fd68fc6e25710d408edb33b6326fe320b0d78f6b97ce08f1f414c"
+      ],
+      "foodscene/sharedsounds/pan_down.mp3": [
+        57721,
+        "e5dc42939463e266cfbc43c71e8186351e53304b5cbc962230c9adcd2ce436c7"
+      ],
+      "foodscene/sharedsounds/pour.mp3": [
+        57721,
+        "4a97e91f4fc6ac8105a00c213f24be993efb72834325283fc3b6ed4c11dad9ca"
+      ],
+      "foodscene/sharedsounds/push_cart.mp3": [
+        31680,
+        "a0a10d84ce012bb3387426c3b6413a6eddfe2f46eafe0ef34779b5b40e824225"
+      ],
+      "foodscene/vegetable_pizza/sound/serve.wav": [
+        256974,
+        "270d15442d4eaf81f7de69568f8f30c60e50386f296d8f6db313c084c8d3567c"
+      ]
+    },
+    "RequiredPay": "free"
+  },
+  {
+    "Id": "sausage_pizza",
+    "Name": "پیتزای سوسیس",
+    "ScriptPath": "foodscene/sausage_pizza/SausagePizza.gd",
+    "category": "پیتزا",
+    "version": 9,
+    "needToUpdate": false,
+    "assets": {
+      "materials": [
+        "Dough",
+        "KetchupBottle",
+        "Mozzarella",
+        "Sausage"
+      ],
+      "tools": [
+        "BreadPeel",
+        "PizzaBox",
+        "PizzaPeel",
+        "PizzaRocker",
+        "RollingPin",
+        "ServingBoard",
+        "TableKnife"
+      ],
+      "models": [
+        "foodmodels/BreadPeel.glb",
+        "foodmodels/Margherita.glb",
+        "foodmodels/Materials/Bread.glb",
+        "foodmodels/Pizza/CutCrust.glb",
+        "foodmodels/Pizza/FrenchBottle.glb",
+        "foodmodels/Pizza/FrenchPacket.glb",
+        "foodmodels/Pizza/KetchupBottle.glb",
+        "foodmodels/Pizza/KetchupPacket.glb",
+        "foodmodels/Pizza/MayoPacket.glb",
+        "foodmodels/Pizza/Mozzarella.glb",
+        "foodmodels/Pizza/MustardBottle.glb",
+        "foodmodels/Pizza/PizzaBox.glb",
+        "foodmodels/Pizza/Sausage.glb",
+        "foodmodels/PizzaPeel.glb",
+        "foodmodels/Tools/TableKnife.glb"
+      ],
+      "files": [
+        "foodmodels/BreadPeel.glb",
+        "foodmodels/Margherita.glb",
+        "foodmodels/Materials/Bread.glb",
+        "foodmodels/Pizza/CutCrust.glb",
+        "foodmodels/Pizza/FrenchBottle.glb",
+        "foodmodels/Pizza/FrenchPacket.glb",
+        "foodmodels/Pizza/KetchupBottle.glb",
+        "foodmodels/Pizza/KetchupPacket.glb",
+        "foodmodels/Pizza/MayoPacket.glb",
+        "foodmodels/Pizza/Mozzarella.glb",
+        "foodmodels/Pizza/MustardBottle.glb",
+        "foodmodels/Pizza/PizzaBox.glb",
+        "foodmodels/Pizza/Sausage.glb",
+        "foodmodels/PizzaPeel.glb",
+        "foodmodels/Tools/TableKnife.glb",
+        "foodscene/bake_bread/BakeBread.gd",
+        "foodscene/bake_bread/BreadStation.gd",
+        "foodscene/chocolate_cake/PastryProps.gd",
+        "foodscene/joojeh_kabab/KababProps.gd",
+        "foodscene/margherita/Margherita.gd",
+        "foodscene/margherita/sound/Mozzarella.wav",
+        "foodscene/margherita/sound/PizzaSauce.wav",
+        "foodscene/margherita/sound/TableKnife.wav",
+        "foodscene/margherita/sound/bake.wav",
+        "foodscene/margherita/sound/cheese.wav",
+        "foodscene/margherita/sound/deliver.wav",
+        "foodscene/margherita/sound/dispatch.wav",
+        "foodscene/margherita/sound/drawer_open.wav",
+        "foodscene/margherita/sound/finished.wav",
+        "foodscene/margherita/sound/get_box.wav",
+        "foodscene/margherita/sound/open.wav",
+        "foodscene/margherita/sound/open_table.wav",
+        "foodscene/margherita/sound/pack.wav",
+        "foodscene/margherita/sound/sauce.wav",
+        "foodscene/margherita/sound/serve.wav",
+        "foodscene/margherita/sound/shape.wav",
+        "foodscene/margherita/sound/slice.wav",
+        "foodscene/margherita/sound/welcome.wav",
+        "foodscene/sausage_pizza/SausagePizza.gd",
+        "foodscene/sausage_pizza/sausage_pizza-plan.txt",
+        "foodscene/sausage_pizza/sound/Sausage.wav",
+        "foodscene/sausage_pizza/sound/add_meat.wav",
+        "foodscene/sausage_pizza/sound/cut_meat.wav",
+        "foodscene/sausage_pizza/sound/order.mp3",
+        "foodscene/sausage_pizza/sound/welcome.wav",
+        "foodscene/shared/CounterFoodProps.gd",
+        "foodscene/shared/RecipeFlow.gd",
+        "foodscene/sharedsounds/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3",
+        "foodscene/sharedsounds/Colander_CuttingBoard_Plate_ServingTray.mp3",
+        "foodscene/sharedsounds/FryingPan_PotLid_StockPot.mp3",
+        "foodscene/sharedsounds/Oil_Spaghetti_TomatoPaste.mp3",
+        "foodscene/sharedsounds/Onion_Potato.mp3",
+        "foodscene/sharedsounds/Plate_ServingTray.mp3",
+        "foodscene/sharedsounds/bring_cart.mp3",
+        "foodscene/sharedsounds/close.mp3",
+        "foodscene/sharedsounds/deliver.mp3",
+        "foodscene/sharedsounds/drawer_close.mp3",
+        "foodscene/sharedsounds/drawer_open.mp3",
+        "foodscene/sharedsounds/fryingpan.mp3",
+        "foodscene/sharedsounds/open.mp3",
+        "foodscene/sharedsounds/pan_down.mp3",
+        "foodscene/sharedsounds/pour.mp3",
+        "foodscene/sharedsounds/push_cart.mp3",
+        "foodscene/vegetable_pizza/sound/serve.wav"
+      ],
+      "kinds": [
+        "BreadPeel",
+        "Dough",
+        "FrenchBottle",
+        "FrenchPacket",
+        "KetchupBottle",
+        "KetchupPacket",
+        "MayoPacket",
+        "Mozzarella",
+        "MustardBottle",
+        "PizzaBox",
+        "PizzaPeel",
+        "PizzaRocker",
+        "RollingPin",
+        "Sausage",
+        "ServingBoard",
+        "TableKnife"
+      ],
+      "script": "foodscene/sausage_pizza/SausagePizza.gd",
+      "manifest": "foodscene/sausage_pizza/sausage_pizza-plan.txt",
+      "pay": "free"
+    },
+    "checksums": {
+      "foodmodels/BreadPeel.glb": [
+        59668,
+        "ac2a1cf6cfafdf5eeafd425e445832e86fe768e6ea84a3abce5b0160c3551189"
+      ],
+      "foodmodels/Margherita.glb": [
+        1450708,
+        "071e536a219f2e81acf5966130669e4db371443b5208b221ec2d29b8d953f173"
+      ],
+      "foodmodels/Materials/Bread.glb": [
+        513592,
+        "9f23cdf0ddad85b142cf82392547183247c154de207fe573f098d0b3376a64dc"
+      ],
+      "foodmodels/Pizza/CutCrust.glb": [
+        887640,
+        "7448390a95353f62f7c82819395312e1ac1bec63dc52fa65b7911aeeb127ccc5"
+      ],
+      "foodmodels/Pizza/FrenchBottle.glb": [
+        265900,
+        "8f797f8c155640a8c1be03cbb124638c9f4b178b1b5cbfa24edf1924e83aea7f"
+      ],
+      "foodmodels/Pizza/FrenchPacket.glb": [
+        343860,
+        "1943b2928a0f0a6a64093f073eabe87bd51bc554ef7adaeea1a5cb2805a7a8b5"
+      ],
+      "foodmodels/Pizza/KetchupBottle.glb": [
+        265604,
+        "671d6548b224735e3d483c28da41479f7a162164a47789b59b6c21277001ae8d"
+      ],
+      "foodmodels/Pizza/KetchupPacket.glb": [
+        343576,
+        "d4eb3484a59cc6e46930c3b1e429c3528c055c6d324c14f621f5ecb50ff5bd5a"
+      ],
+      "foodmodels/Pizza/MayoPacket.glb": [
+        342612,
+        "26c24ce302af294e0b906f408c660f473b17707edde64065885e07cab659572a"
+      ],
+      "foodmodels/Pizza/Mozzarella.glb": [
+        79780,
+        "6285fde5d6b4143b4dca605e23434a34c5bea6f3031cd52d28773f297ffa218a"
+      ],
+      "foodmodels/Pizza/MustardBottle.glb": [
+        268392,
+        "a533889f997e2367afd35bd8d8905c52972174bb52d49c43c86662b9b3662676"
+      ],
+      "foodmodels/Pizza/PizzaBox.glb": [
+        15684,
+        "b71f82ffd8690dd0943ef8c626e4c7ec9813f40b1006f709e1219b0334ba1069"
+      ],
+      "foodmodels/Pizza/Sausage.glb": [
+        500812,
+        "10ce9af3dcbb3de6e09563d405dcbc2efae452003a2ccbe7bcac881394a824ff"
+      ],
+      "foodmodels/PizzaPeel.glb": [
+        72860,
+        "e6f2d46550cda4e2237b9a71c8488378a8677f9a76619e82044cfa18afd4ffb0"
+      ],
+      "foodmodels/Tools/TableKnife.glb": [
+        3796,
+        "4e570594114a2c1f985788ee51ea0b351164e0265b8fc130e0438d1e22518f24"
+      ],
+      "foodscene/bake_bread/BakeBread.gd": [
+        6065,
+        "7164a71e5e8e1f2516071a40b756890b203d22c7b63c9b12ab1d9969b9b80b13",
+        "12060723fbff6384b7695111e5b5e090e39f86fb9de8727b7d0be26001284daa"
+      ],
+      "foodscene/bake_bread/BreadStation.gd": [
+        1707,
+        "90c9020e2fc1e71dbbe603864b4360f386012f5762aec0658f23d23a1fffc307",
+        "aaa7176a46d43eb826e4100014356be677dcd1a06552288019d91475247bd8fd"
+      ],
+      "foodscene/chocolate_cake/PastryProps.gd": [
+        3135,
+        "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
+        "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
+      ],
+      "foodscene/joojeh_kabab/KababProps.gd": [
+        6272,
+        "8a227cac0e1630c98d0072c835f4a729ff3ae1c0371051c2252939ebdff25198",
+        "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
+      ],
+      "foodscene/margherita/Margherita.gd": [
+        18571,
+        "becedfe128ed8e7ab8ee585c2aac0f1ecd330ea913736d9ee767a11fa5ebee24",
+        "9e25366f75d045262a3c69bea15d92d1d2c62f5ee820f764c9404276b156954c"
+      ],
+      "foodscene/margherita/sound/Mozzarella.wav": [
+        182094,
+        "db1517259334e99a64c426ab4cb0ac7ff9822c967ae59193b838ebcbf58920b4"
+      ],
+      "foodscene/margherita/sound/PizzaSauce.wav": [
+        285774,
+        "3bd58f9b843cd8ea506492c162b9f8c0ea14102262608cdff547a3f9df1ffe89"
+      ],
+      "foodscene/margherita/sound/TableKnife.wav": [
+        260430,
+        "daf44f3837302a0fee93c02b4f97c1a207d926cfd838e8e944fbf4685a9b19c0"
+      ],
+      "foodscene/margherita/sound/bake.wav": [
+        394062,
+        "59f4ac1888c3060f3064499943f6f36b1322a000be6c21b2de99d452946d0595"
+      ],
+      "foodscene/margherita/sound/cheese.wav": [
+        157902,
+        "6a9d61c28ac5862c760ce60fc0c72b38f5699396d70aa81351ef1906b0f76414"
+      ],
+      "foodscene/margherita/sound/deliver.wav": [
+        215502,
+        "145031df2a0b0c893c7012c6f1793139056bede91e550a9d8dfd25b8aba06c45"
+      ],
+      "foodscene/margherita/sound/dispatch.wav": [
+        267342,
+        "68f1d8e9c6a53149af8403494a4ba3975c9752468eb150b80a0707ff2c325b28"
+      ],
+      "foodscene/margherita/sound/drawer_open.wav": [
+        171726,
+        "24b20d4ab71cb22f9e0d917393d4d96bb45ea0aa8bcf539d294127603b390e34"
+      ],
+      "foodscene/margherita/sound/finished.wav": [
+        230478,
+        "f2b6be113ed0b143ba4121966daccaf0046de4635e51bbd79624ae65aedcfb00"
+      ],
+      "foodscene/margherita/sound/get_box.wav": [
+        293838,
+        "f4252701acf9bbe91f989b7691e0cb74d5d8f5af7f911e9b8df40fdd47e34500"
+      ],
+      "foodscene/margherita/sound/open.wav": [
+        165966,
+        "3450567c070fa1fe5798ff774af8ac0171ebaa342e305d027efbde67a9dc9f2a"
+      ],
+      "foodscene/margherita/sound/open_table.wav": [
+        185550,
+        "68e669583b6ca35106feb6afab2d60fd486344de3c8d05f99d7293d1c5784c52"
+      ],
+      "foodscene/margherita/sound/pack.wav": [
+        273102,
+        "12422c00426a51a82571010bad7c5224d6d62afc5f342c7e95a9549ac02cf4fd"
+      ],
+      "foodscene/margherita/sound/sauce.wav": [
+        182094,
+        "706655f1de7faeaabb402b74626fff303ef1b57de7bcf1c5ec3ef2bbaad42bcc"
+      ],
+      "foodscene/margherita/sound/serve.wav": [
+        396366,
+        "4f7a749a0455a2d1d2065e54f4c2f00e21a427ae2ed02aab26a44120ae80eced"
+      ],
+      "foodscene/margherita/sound/shape.wav": [
+        178638,
+        "1bc725c0be0727ae166198949d043233f3f3169799412932364797669ddc507d"
+      ],
+      "foodscene/margherita/sound/slice.wav": [
+        259278,
+        "82837603dccf8bdf4b9ddfa8e7eaba44e32606975ef6f649a721c1933ae93fb4"
+      ],
+      "foodscene/margherita/sound/welcome.wav": [
+        380238,
+        "330056722b2d3c359d9c151cadcfc884b3acd4f4b796f70762d60bbc77abfce2"
+      ],
+      "foodscene/sausage_pizza/SausagePizza.gd": [
+        52,
+        "66887b59c28ab87e17365b855254b1b7d97b32bbb40374ad4df947513c23b7e7",
+        "d51de9d90adfc65ed779482553d89a6f1d6b7e224646eacf4bc9d231182ccfa1"
+      ],
+      "foodscene/sausage_pizza/sausage_pizza-plan.txt": [
+        9390,
+        "adf1ab534d586a277e94cf80e35817193e50dd3932e71cc2043cd7b778f977c8",
+        "021cb97a5643a519843083c6ac4424098595891f080745408117556421405b06"
+      ],
+      "foodscene/sausage_pizza/sound/Sausage.wav": [
+        268494,
+        "acb4a56b75ba019495fda5f74f7b64a47fbcfe9ca6ce7e46908b2b7f4cfa053d"
+      ],
+      "foodscene/sausage_pizza/sound/add_meat.wav": [
+        221262,
+        "f55416a74ed26dad418a0c967f7eb57bc1dd1bfad2cb67328bdd68e9ed71b03d"
+      ],
+      "foodscene/sausage_pizza/sound/cut_meat.wav": [
+        232782,
+        "3585a850a70419ac5270c56b96c9005634f2cb6de54cfac0c9985fd8f9a0ca15"
+      ],
+      "foodscene/sausage_pizza/sound/order.mp3": [
+        34128,
+        "8a04ac48ce166b5f0ee77e0f2272c67e98ae5ef38701a31edaf66a8e8e109a54"
+      ],
+      "foodscene/sausage_pizza/sound/welcome.wav": [
+        368718,
+        "2d84c7013f4770b3306f40247eb58f8fd5d3f1eba5732478927e4b7014f8056e"
+      ],
+      "foodscene/shared/CounterFoodProps.gd": [
+        6201,
+        "99979014e7c710b655fab84d913c91371d8e09f798d542f84a28527f827e6266",
+        "aaac5352020d39a274f847f70e7e63b2da486406cab646df533657128f28000c"
+      ],
+      "foodscene/shared/RecipeFlow.gd": [
+        30095,
+        "ed2dd884d8fdf027521252e3d0af6b74a3e6fdada490553a43150d0131b15a97",
+        "1b95729b55e1032b136a49a11e2cbc278f34f4f0a645c9b5470a77553675741b"
+      ],
+      "foodscene/sharedsounds/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3": [
+        32688,
+        "7e8508619159476fa64d423f1a5ae2fd4893dc5f131c8e5bd7bdbe5f3fbdc0ea"
+      ],
+      "foodscene/sharedsounds/Colander_CuttingBoard_Plate_ServingTray.mp3": [
+        32832,
+        "cdcc01d89169396c2cff9fc3b41ca86ec3b1c6e88885f411e39d4d2ea83606ac"
+      ],
+      "foodscene/sharedsounds/FryingPan_PotLid_StockPot.mp3": [
+        34848,
+        "7b08bfec6d098e5fbef246da25ae3c62c9090d3adcefb6c9a0aa6ffad2f08b15"
+      ],
+      "foodscene/sharedsounds/Oil_Spaghetti_TomatoPaste.mp3": [
+        45072,
+        "7d622b12ca916650a59bd5bdfc5ef9bc0e161e115b0358e1bef5435acebcfbdc"
+      ],
+      "foodscene/sharedsounds/Onion_Potato.mp3": [
+        39456,
+        "ee509e8ba09cb718fee0ef19d9c858b3637c7593393f71474eb435f6c6482daa"
+      ],
+      "foodscene/sharedsounds/Plate_ServingTray.mp3": [
+        21312,
+        "27247d347b0d42e13c6095870d84f05db96a9f8a82bcbff62c5b1c8e4d2bc6e3"
+      ],
+      "foodscene/sharedsounds/bring_cart.mp3": [
+        33552,
+        "c2c8d9117a9c70aaae3f05af7da3309e95a69d36334889c61fa744bf1c5c60fe"
+      ],
+      "foodscene/sharedsounds/close.mp3": [
+        20016,
+        "7d103be648cc197ed754c5313d68370a4d32014c96c996dbda8e19a91a7d0195"
+      ],
+      "foodscene/sharedsounds/deliver.mp3": [
+        61901,
+        "ff21630ff3bde10d424867faf3e56ce3e28af5bef70d4a69c8c9b785f9544639"
+      ],
+      "foodscene/sharedsounds/drawer_close.mp3": [
+        13104,
+        "f6b039697c5869bf0d06ec8cac90fd379d0d593c063b46f61883e6c47e3070bd"
+      ],
+      "foodscene/sharedsounds/drawer_open.mp3": [
+        52705,
+        "ca7fd3f6cfbb5ccbfbb09778c5d95090316fb263f5fd872af2a857d92b5585c5"
+      ],
+      "foodscene/sharedsounds/fryingpan.mp3": [
+        69424,
+        "44b1e987e7d2cc4262788be625f5a8c03eff2bd6a44357a70f051397a1ae8b68"
+      ],
+      "foodscene/sharedsounds/open.mp3": [
+        54377,
+        "b2618290ba0fd68fc6e25710d408edb33b6326fe320b0d78f6b97ce08f1f414c"
+      ],
+      "foodscene/sharedsounds/pan_down.mp3": [
+        57721,
+        "e5dc42939463e266cfbc43c71e8186351e53304b5cbc962230c9adcd2ce436c7"
+      ],
+      "foodscene/sharedsounds/pour.mp3": [
+        57721,
+        "4a97e91f4fc6ac8105a00c213f24be993efb72834325283fc3b6ed4c11dad9ca"
+      ],
+      "foodscene/sharedsounds/push_cart.mp3": [
+        31680,
+        "a0a10d84ce012bb3387426c3b6413a6eddfe2f46eafe0ef34779b5b40e824225"
+      ],
+      "foodscene/vegetable_pizza/sound/serve.wav": [
+        256974,
+        "270d15442d4eaf81f7de69568f8f30c60e50386f296d8f6db313c084c8d3567c"
+      ]
+    },
+    "RequiredPay": "free"
+  },
+  {
+    "Id": "roastbeef_pizza",
+    "Name": "پیتزای رست‌بیف",
+    "ScriptPath": "foodscene/roastbeef_pizza/RoastbeefPizza.gd",
+    "category": "پیتزا",
+    "version": 9,
+    "needToUpdate": false,
+    "assets": {
+      "materials": [
+        "Dough",
+        "KetchupBottle",
+        "Mozzarella",
+        "RoastBeef"
+      ],
+      "tools": [
+        "BreadPeel",
+        "PizzaBox",
+        "PizzaPeel",
+        "PizzaRocker",
+        "RollingPin",
+        "ServingBoard"
+      ],
+      "models": [
+        "foodmodels/BreadPeel.glb",
+        "foodmodels/Margherita.glb",
+        "foodmodels/Materials/Bread.glb",
+        "foodmodels/Pizza/CutCrust.glb",
+        "foodmodels/Pizza/FrenchBottle.glb",
+        "foodmodels/Pizza/FrenchPacket.glb",
+        "foodmodels/Pizza/KetchupBottle.glb",
+        "foodmodels/Pizza/KetchupPacket.glb",
+        "foodmodels/Pizza/MayoPacket.glb",
+        "foodmodels/Pizza/Mozzarella.glb",
+        "foodmodels/Pizza/MustardBottle.glb",
+        "foodmodels/Pizza/PizzaBox.glb",
+        "foodmodels/Pizza/RoastBeef.glb",
+        "foodmodels/PizzaPeel.glb"
+      ],
+      "files": [
+        "foodmodels/BreadPeel.glb",
+        "foodmodels/Margherita.glb",
+        "foodmodels/Materials/Bread.glb",
+        "foodmodels/Pizza/CutCrust.glb",
+        "foodmodels/Pizza/FrenchBottle.glb",
+        "foodmodels/Pizza/FrenchPacket.glb",
+        "foodmodels/Pizza/KetchupBottle.glb",
+        "foodmodels/Pizza/KetchupPacket.glb",
+        "foodmodels/Pizza/MayoPacket.glb",
+        "foodmodels/Pizza/Mozzarella.glb",
+        "foodmodels/Pizza/MustardBottle.glb",
+        "foodmodels/Pizza/PizzaBox.glb",
+        "foodmodels/Pizza/RoastBeef.glb",
+        "foodmodels/PizzaPeel.glb",
+        "foodscene/bake_bread/BakeBread.gd",
+        "foodscene/bake_bread/BreadStation.gd",
+        "foodscene/chocolate_cake/PastryProps.gd",
+        "foodscene/joojeh_kabab/KababProps.gd",
+        "foodscene/margherita/Margherita.gd",
+        "foodscene/margherita/sound/Mozzarella.wav",
+        "foodscene/margherita/sound/PizzaSauce.wav",
+        "foodscene/margherita/sound/TableKnife.wav",
+        "foodscene/margherita/sound/bake.wav",
+        "foodscene/margherita/sound/cheese.wav",
+        "foodscene/margherita/sound/deliver.wav",
+        "foodscene/margherita/sound/dispatch.wav",
+        "foodscene/margherita/sound/drawer_open.wav",
+        "foodscene/margherita/sound/finished.wav",
+        "foodscene/margherita/sound/get_box.wav",
+        "foodscene/margherita/sound/open.wav",
+        "foodscene/margherita/sound/open_table.wav",
+        "foodscene/margherita/sound/pack.wav",
+        "foodscene/margherita/sound/sauce.wav",
+        "foodscene/margherita/sound/serve.wav",
+        "foodscene/margherita/sound/shape.wav",
+        "foodscene/margherita/sound/slice.wav",
+        "foodscene/margherita/sound/welcome.wav",
+        "foodscene/roastbeef_pizza/RoastbeefPizza.gd",
+        "foodscene/roastbeef_pizza/roastbeef_pizza-plan.txt",
+        "foodscene/roastbeef_pizza/sound/RoastBeef.wav",
+        "foodscene/roastbeef_pizza/sound/add_meat.wav",
+        "foodscene/roastbeef_pizza/sound/order.mp3",
+        "foodscene/roastbeef_pizza/sound/welcome.wav",
+        "foodscene/shared/CounterFoodProps.gd",
+        "foodscene/shared/RecipeFlow.gd",
+        "foodscene/sharedsounds/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3",
+        "foodscene/sharedsounds/Colander_CuttingBoard_Plate_ServingTray.mp3",
+        "foodscene/sharedsounds/FryingPan_PotLid_StockPot.mp3",
+        "foodscene/sharedsounds/Oil_Spaghetti_TomatoPaste.mp3",
+        "foodscene/sharedsounds/Onion_Potato.mp3",
+        "foodscene/sharedsounds/Plate_ServingTray.mp3",
+        "foodscene/sharedsounds/bring_cart.mp3",
+        "foodscene/sharedsounds/close.mp3",
+        "foodscene/sharedsounds/deliver.mp3",
+        "foodscene/sharedsounds/drawer_close.mp3",
+        "foodscene/sharedsounds/drawer_open.mp3",
+        "foodscene/sharedsounds/fryingpan.mp3",
+        "foodscene/sharedsounds/open.mp3",
+        "foodscene/sharedsounds/pan_down.mp3",
+        "foodscene/sharedsounds/pour.mp3",
+        "foodscene/sharedsounds/push_cart.mp3",
+        "foodscene/vegetable_pizza/sound/serve.wav"
+      ],
+      "kinds": [
+        "BreadPeel",
+        "Dough",
+        "FrenchBottle",
+        "FrenchPacket",
+        "KetchupBottle",
+        "KetchupPacket",
+        "MayoPacket",
+        "Mozzarella",
+        "MustardBottle",
+        "PizzaBox",
+        "PizzaPeel",
+        "PizzaRocker",
+        "RoastBeef",
+        "RollingPin",
+        "ServingBoard"
+      ],
+      "script": "foodscene/roastbeef_pizza/RoastbeefPizza.gd",
+      "manifest": "foodscene/roastbeef_pizza/roastbeef_pizza-plan.txt",
+      "pay": "free"
+    },
+    "checksums": {
+      "foodmodels/BreadPeel.glb": [
+        59668,
+        "ac2a1cf6cfafdf5eeafd425e445832e86fe768e6ea84a3abce5b0160c3551189"
+      ],
+      "foodmodels/Margherita.glb": [
+        1450708,
+        "071e536a219f2e81acf5966130669e4db371443b5208b221ec2d29b8d953f173"
+      ],
+      "foodmodels/Materials/Bread.glb": [
+        513592,
+        "9f23cdf0ddad85b142cf82392547183247c154de207fe573f098d0b3376a64dc"
+      ],
+      "foodmodels/Pizza/CutCrust.glb": [
+        887640,
+        "7448390a95353f62f7c82819395312e1ac1bec63dc52fa65b7911aeeb127ccc5"
+      ],
+      "foodmodels/Pizza/FrenchBottle.glb": [
+        265900,
+        "8f797f8c155640a8c1be03cbb124638c9f4b178b1b5cbfa24edf1924e83aea7f"
+      ],
+      "foodmodels/Pizza/FrenchPacket.glb": [
+        343860,
+        "1943b2928a0f0a6a64093f073eabe87bd51bc554ef7adaeea1a5cb2805a7a8b5"
+      ],
+      "foodmodels/Pizza/KetchupBottle.glb": [
+        265604,
+        "671d6548b224735e3d483c28da41479f7a162164a47789b59b6c21277001ae8d"
+      ],
+      "foodmodels/Pizza/KetchupPacket.glb": [
+        343576,
+        "d4eb3484a59cc6e46930c3b1e429c3528c055c6d324c14f621f5ecb50ff5bd5a"
+      ],
+      "foodmodels/Pizza/MayoPacket.glb": [
+        342612,
+        "26c24ce302af294e0b906f408c660f473b17707edde64065885e07cab659572a"
+      ],
+      "foodmodels/Pizza/Mozzarella.glb": [
+        79780,
+        "6285fde5d6b4143b4dca605e23434a34c5bea6f3031cd52d28773f297ffa218a"
+      ],
+      "foodmodels/Pizza/MustardBottle.glb": [
+        268392,
+        "a533889f997e2367afd35bd8d8905c52972174bb52d49c43c86662b9b3662676"
+      ],
+      "foodmodels/Pizza/PizzaBox.glb": [
+        15684,
+        "b71f82ffd8690dd0943ef8c626e4c7ec9813f40b1006f709e1219b0334ba1069"
+      ],
+      "foodmodels/Pizza/RoastBeef.glb": [
+        299812,
+        "85a5ff9e19808a3db6e6f77e5d6914d07f3cd1fae50d24514937680027bfc064"
+      ],
+      "foodmodels/PizzaPeel.glb": [
+        72860,
+        "e6f2d46550cda4e2237b9a71c8488378a8677f9a76619e82044cfa18afd4ffb0"
+      ],
+      "foodscene/bake_bread/BakeBread.gd": [
+        6065,
+        "7164a71e5e8e1f2516071a40b756890b203d22c7b63c9b12ab1d9969b9b80b13",
+        "12060723fbff6384b7695111e5b5e090e39f86fb9de8727b7d0be26001284daa"
+      ],
+      "foodscene/bake_bread/BreadStation.gd": [
+        1707,
+        "90c9020e2fc1e71dbbe603864b4360f386012f5762aec0658f23d23a1fffc307",
+        "aaa7176a46d43eb826e4100014356be677dcd1a06552288019d91475247bd8fd"
+      ],
+      "foodscene/chocolate_cake/PastryProps.gd": [
+        3135,
+        "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
+        "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
+      ],
+      "foodscene/joojeh_kabab/KababProps.gd": [
+        6272,
+        "8a227cac0e1630c98d0072c835f4a729ff3ae1c0371051c2252939ebdff25198",
+        "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
+      ],
+      "foodscene/margherita/Margherita.gd": [
+        18571,
+        "becedfe128ed8e7ab8ee585c2aac0f1ecd330ea913736d9ee767a11fa5ebee24",
+        "9e25366f75d045262a3c69bea15d92d1d2c62f5ee820f764c9404276b156954c"
+      ],
+      "foodscene/margherita/sound/Mozzarella.wav": [
+        182094,
+        "db1517259334e99a64c426ab4cb0ac7ff9822c967ae59193b838ebcbf58920b4"
+      ],
+      "foodscene/margherita/sound/PizzaSauce.wav": [
+        285774,
+        "3bd58f9b843cd8ea506492c162b9f8c0ea14102262608cdff547a3f9df1ffe89"
+      ],
+      "foodscene/margherita/sound/TableKnife.wav": [
+        260430,
+        "daf44f3837302a0fee93c02b4f97c1a207d926cfd838e8e944fbf4685a9b19c0"
+      ],
+      "foodscene/margherita/sound/bake.wav": [
+        394062,
+        "59f4ac1888c3060f3064499943f6f36b1322a000be6c21b2de99d452946d0595"
+      ],
+      "foodscene/margherita/sound/cheese.wav": [
+        157902,
+        "6a9d61c28ac5862c760ce60fc0c72b38f5699396d70aa81351ef1906b0f76414"
+      ],
+      "foodscene/margherita/sound/deliver.wav": [
+        215502,
+        "145031df2a0b0c893c7012c6f1793139056bede91e550a9d8dfd25b8aba06c45"
+      ],
+      "foodscene/margherita/sound/dispatch.wav": [
+        267342,
+        "68f1d8e9c6a53149af8403494a4ba3975c9752468eb150b80a0707ff2c325b28"
+      ],
+      "foodscene/margherita/sound/drawer_open.wav": [
+        171726,
+        "24b20d4ab71cb22f9e0d917393d4d96bb45ea0aa8bcf539d294127603b390e34"
+      ],
+      "foodscene/margherita/sound/finished.wav": [
+        230478,
+        "f2b6be113ed0b143ba4121966daccaf0046de4635e51bbd79624ae65aedcfb00"
+      ],
+      "foodscene/margherita/sound/get_box.wav": [
+        293838,
+        "f4252701acf9bbe91f989b7691e0cb74d5d8f5af7f911e9b8df40fdd47e34500"
+      ],
+      "foodscene/margherita/sound/open.wav": [
+        165966,
+        "3450567c070fa1fe5798ff774af8ac0171ebaa342e305d027efbde67a9dc9f2a"
+      ],
+      "foodscene/margherita/sound/open_table.wav": [
+        185550,
+        "68e669583b6ca35106feb6afab2d60fd486344de3c8d05f99d7293d1c5784c52"
+      ],
+      "foodscene/margherita/sound/pack.wav": [
+        273102,
+        "12422c00426a51a82571010bad7c5224d6d62afc5f342c7e95a9549ac02cf4fd"
+      ],
+      "foodscene/margherita/sound/sauce.wav": [
+        182094,
+        "706655f1de7faeaabb402b74626fff303ef1b57de7bcf1c5ec3ef2bbaad42bcc"
+      ],
+      "foodscene/margherita/sound/serve.wav": [
+        396366,
+        "4f7a749a0455a2d1d2065e54f4c2f00e21a427ae2ed02aab26a44120ae80eced"
+      ],
+      "foodscene/margherita/sound/shape.wav": [
+        178638,
+        "1bc725c0be0727ae166198949d043233f3f3169799412932364797669ddc507d"
+      ],
+      "foodscene/margherita/sound/slice.wav": [
+        259278,
+        "82837603dccf8bdf4b9ddfa8e7eaba44e32606975ef6f649a721c1933ae93fb4"
+      ],
+      "foodscene/margherita/sound/welcome.wav": [
+        380238,
+        "330056722b2d3c359d9c151cadcfc884b3acd4f4b796f70762d60bbc77abfce2"
+      ],
+      "foodscene/roastbeef_pizza/RoastbeefPizza.gd": [
+        52,
+        "66887b59c28ab87e17365b855254b1b7d97b32bbb40374ad4df947513c23b7e7",
+        "d51de9d90adfc65ed779482553d89a6f1d6b7e224646eacf4bc9d231182ccfa1"
+      ],
+      "foodscene/roastbeef_pizza/roastbeef_pizza-plan.txt": [
+        8442,
+        "3817b8c31d44a043a1e94aba7fce11cd7fbf33a8085fa53a6259669d11d60330",
+        "a32bb595b21021b348999c7e7b04329aed9178b6657e915ddff6abf4a8ebaade"
+      ],
+      "foodscene/roastbeef_pizza/sound/RoastBeef.wav": [
+        294990,
+        "8c9e1454751b90dc7bb2daeb6258086aedadef583186e5ecaf89e55d6d8dfeaf"
+      ],
+      "foodscene/roastbeef_pizza/sound/add_meat.wav": [
+        217806,
+        "42ee4a7c72ee4a724f6dfd7e26395c267b37c643a28d333953853fd9ac43560c"
+      ],
+      "foodscene/roastbeef_pizza/sound/order.mp3": [
+        34704,
+        "60b81bf1a3f1711429e9ab1f44c724cdc1ba98922af4e6b29fdf1d655f8c616e"
+      ],
+      "foodscene/roastbeef_pizza/sound/welcome.wav": [
+        379086,
+        "324a904308395a1ec878cf0268e0b39d57565d06b7d2736f219774f15c316e5d"
+      ],
+      "foodscene/shared/CounterFoodProps.gd": [
+        6201,
+        "99979014e7c710b655fab84d913c91371d8e09f798d542f84a28527f827e6266",
+        "aaac5352020d39a274f847f70e7e63b2da486406cab646df533657128f28000c"
+      ],
+      "foodscene/shared/RecipeFlow.gd": [
+        30095,
+        "ed2dd884d8fdf027521252e3d0af6b74a3e6fdada490553a43150d0131b15a97",
+        "1b95729b55e1032b136a49a11e2cbc278f34f4f0a645c9b5470a77553675741b"
+      ],
+      "foodscene/sharedsounds/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3": [
+        32688,
+        "7e8508619159476fa64d423f1a5ae2fd4893dc5f131c8e5bd7bdbe5f3fbdc0ea"
+      ],
+      "foodscene/sharedsounds/Colander_CuttingBoard_Plate_ServingTray.mp3": [
+        32832,
+        "cdcc01d89169396c2cff9fc3b41ca86ec3b1c6e88885f411e39d4d2ea83606ac"
+      ],
+      "foodscene/sharedsounds/FryingPan_PotLid_StockPot.mp3": [
+        34848,
+        "7b08bfec6d098e5fbef246da25ae3c62c9090d3adcefb6c9a0aa6ffad2f08b15"
+      ],
+      "foodscene/sharedsounds/Oil_Spaghetti_TomatoPaste.mp3": [
+        45072,
+        "7d622b12ca916650a59bd5bdfc5ef9bc0e161e115b0358e1bef5435acebcfbdc"
+      ],
+      "foodscene/sharedsounds/Onion_Potato.mp3": [
+        39456,
+        "ee509e8ba09cb718fee0ef19d9c858b3637c7593393f71474eb435f6c6482daa"
+      ],
+      "foodscene/sharedsounds/Plate_ServingTray.mp3": [
+        21312,
+        "27247d347b0d42e13c6095870d84f05db96a9f8a82bcbff62c5b1c8e4d2bc6e3"
+      ],
+      "foodscene/sharedsounds/bring_cart.mp3": [
+        33552,
+        "c2c8d9117a9c70aaae3f05af7da3309e95a69d36334889c61fa744bf1c5c60fe"
+      ],
+      "foodscene/sharedsounds/close.mp3": [
+        20016,
+        "7d103be648cc197ed754c5313d68370a4d32014c96c996dbda8e19a91a7d0195"
+      ],
+      "foodscene/sharedsounds/deliver.mp3": [
+        61901,
+        "ff21630ff3bde10d424867faf3e56ce3e28af5bef70d4a69c8c9b785f9544639"
+      ],
+      "foodscene/sharedsounds/drawer_close.mp3": [
+        13104,
+        "f6b039697c5869bf0d06ec8cac90fd379d0d593c063b46f61883e6c47e3070bd"
+      ],
+      "foodscene/sharedsounds/drawer_open.mp3": [
+        52705,
+        "ca7fd3f6cfbb5ccbfbb09778c5d95090316fb263f5fd872af2a857d92b5585c5"
+      ],
+      "foodscene/sharedsounds/fryingpan.mp3": [
+        69424,
+        "44b1e987e7d2cc4262788be625f5a8c03eff2bd6a44357a70f051397a1ae8b68"
+      ],
+      "foodscene/sharedsounds/open.mp3": [
+        54377,
+        "b2618290ba0fd68fc6e25710d408edb33b6326fe320b0d78f6b97ce08f1f414c"
+      ],
+      "foodscene/sharedsounds/pan_down.mp3": [
+        57721,
+        "e5dc42939463e266cfbc43c71e8186351e53304b5cbc962230c9adcd2ce436c7"
+      ],
+      "foodscene/sharedsounds/pour.mp3": [
+        57721,
+        "4a97e91f4fc6ac8105a00c213f24be993efb72834325283fc3b6ed4c11dad9ca"
+      ],
+      "foodscene/sharedsounds/push_cart.mp3": [
+        31680,
+        "a0a10d84ce012bb3387426c3b6413a6eddfe2f46eafe0ef34779b5b40e824225"
+      ],
+      "foodscene/vegetable_pizza/sound/serve.wav": [
+        256974,
+        "270d15442d4eaf81f7de69568f8f30c60e50386f296d8f6db313c084c8d3567c"
+      ]
+    },
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "پپرونی",
+    "category": "پیتزا",
+    "version": 1,
+    "needToUpdate": false,
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "چهار پنیر",
+    "category": "پیتزا",
+    "version": 1,
+    "needToUpdate": false,
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "مارینارا",
+    "category": "پیتزا",
+    "version": 1,
+    "needToUpdate": false,
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "سالاد شیرازی",
+    "category": "سالاد",
+    "version": 1,
+    "needToUpdate": false,
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "سالاد فصل",
+    "category": "سالاد",
+    "version": 1,
+    "needToUpdate": false,
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "باقلوا",
+    "category": "شیرینی",
+    "version": 1,
+    "needToUpdate": false,
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "نان برنجی",
+    "category": "شیرینی",
+    "version": 1,
+    "needToUpdate": false,
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "شیرینی نخودچی",
+    "category": "شیرینی",
+    "version": 1,
+    "needToUpdate": false,
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "کیک زعفرانی",
+    "category": "شیرینی",
+    "version": 1,
+    "needToUpdate": false,
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
+    "RequiredPay": "free"
+  },
+  {
+    "Id": "chocolate_cake",
+    "Name": "کیک شکلاتی",
+    "ScriptPath": "foodscene/chocolate_cake/ChocolateCake.gd",
+    "category": "شیرینی",
+    "version": 16,
+    "needToUpdate": false,
+    "assets": {
+      "materials": [
+        "BakingSoda",
+        "CakeFlour",
+        "CakeOil",
+        "CasterSugar",
+        "FineSalt",
+        "NaturalCocoa",
+        "Water",
+        "WhiteVinegar"
+      ],
+      "tools": [
+        "CakeTin",
+        "CakeTray",
+        "CoolingRack",
+        "MixBowl",
+        "OvenMitts",
+        "PastryBrush",
+        "PastryDeckOven",
+        "Scale",
+        "Whisk"
+      ],
+      "models": [
+        "foodmodels/Tools/CakeTray.glb"
+      ],
+      "files": [
+        "foodmodels/Tools/CakeTray.glb",
+        "foodscene/chocolate_cake/ChocolateCake.gd",
+        "foodscene/chocolate_cake/PastryProps.gd",
+        "foodscene/chocolate_cake/chocolate_cake-plan.txt",
+        "foodscene/chocolate_cake/sound/BakingSoda.wav",
+        "foodscene/chocolate_cake/sound/CakeFlour.wav",
+        "foodscene/chocolate_cake/sound/CakeOil.wav",
+        "foodscene/chocolate_cake/sound/CakePlate.wav",
+        "foodscene/chocolate_cake/sound/CakeTin.wav",
+        "foodscene/chocolate_cake/sound/CakeTray.wav",
+        "foodscene/chocolate_cake/sound/CasterSugar.wav",
+        "foodscene/chocolate_cake/sound/CoolingRack.wav",
+        "foodscene/chocolate_cake/sound/FineSalt.wav",
+        "foodscene/chocolate_cake/sound/MixBowl.wav",
+        "foodscene/chocolate_cake/sound/NaturalCocoa.wav",
+        "foodscene/chocolate_cake/sound/OvenMitts.wav",
+        "foodscene/chocolate_cake/sound/PastryBrush.wav",
+        "foodscene/chocolate_cake/sound/Scale.wav",
+        "foodscene/chocolate_cake/sound/Water.wav",
+        "foodscene/chocolate_cake/sound/Whisk.wav",
+        "foodscene/chocolate_cake/sound/WhiteVinegar.wav",
+        "foodscene/chocolate_cake/sound/add_BakingSoda.wav",
+        "foodscene/chocolate_cake/sound/add_CakeFlour.wav",
+        "foodscene/chocolate_cake/sound/add_CakeOil.wav",
+        "foodscene/chocolate_cake/sound/add_CasterSugar.wav",
+        "foodscene/chocolate_cake/sound/add_FineSalt.wav",
+        "foodscene/chocolate_cake/sound/add_NaturalCocoa.wav",
+        "foodscene/chocolate_cake/sound/add_Water.wav",
+        "foodscene/chocolate_cake/sound/add_WhiteVinegar.wav",
+        "foodscene/chocolate_cake/sound/bake.wav",
+        "foodscene/chocolate_cake/sound/bring_cart.wav",
+        "foodscene/chocolate_cake/sound/cool.wav",
+        "foodscene/chocolate_cake/sound/decorate.wav",
+        "foodscene/chocolate_cake/sound/deliver.wav",
+        "foodscene/chocolate_cake/sound/deliver_table.wav",
+        "foodscene/chocolate_cake/sound/dry.wav",
+        "foodscene/chocolate_cake/sound/fill.wav",
+        "foodscene/chocolate_cake/sound/finished.wav",
+        "foodscene/chocolate_cake/sound/grease.wav",
+        "foodscene/chocolate_cake/sound/load_cart.wav",
+        "foodscene/chocolate_cake/sound/mix.wav",
+        "foodscene/chocolate_cake/sound/order.mp3",
+        "foodscene/chocolate_cake/sound/preheat.wav",
+        "foodscene/chocolate_cake/sound/push_cart.wav",
+        "foodscene/chocolate_cake/sound/serve.wav",
+        "foodscene/chocolate_cake/sound/stir_dry.wav",
+        "foodscene/chocolate_cake/sound/welcome.wav",
+        "foodscene/joojeh_kabab/KababProps.gd",
+        "foodscene/shared/CounterFoodProps.gd",
+        "foodscene/shared/RecipeFlow.gd",
+        "foodscene/sharedsounds/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3",
+        "foodscene/sharedsounds/Colander_CuttingBoard_Plate_ServingTray.mp3",
+        "foodscene/sharedsounds/FryingPan_PotLid_StockPot.mp3",
+        "foodscene/sharedsounds/Oil_Spaghetti_TomatoPaste.mp3",
+        "foodscene/sharedsounds/Onion_Potato.mp3",
+        "foodscene/sharedsounds/Plate_ServingTray.mp3",
+        "foodscene/sharedsounds/bring_cart.mp3",
+        "foodscene/sharedsounds/close.mp3",
+        "foodscene/sharedsounds/deliver.mp3",
+        "foodscene/sharedsounds/drawer_close.mp3",
+        "foodscene/sharedsounds/drawer_open.mp3",
+        "foodscene/sharedsounds/fryingpan.mp3",
+        "foodscene/sharedsounds/open.mp3",
+        "foodscene/sharedsounds/pan_down.mp3",
+        "foodscene/sharedsounds/pour.mp3",
+        "foodscene/sharedsounds/push_cart.mp3"
+      ],
+      "kinds": [
+        "BakingSoda",
+        "CakeFlour",
+        "CakeOil",
+        "CakeTin",
+        "CakeTray",
+        "CasterSugar",
+        "CoolingRack",
+        "FineSalt",
+        "MixBowl",
+        "NaturalCocoa",
+        "OvenMitts",
+        "PastryBrush",
+        "PastryDeckOven",
+        "Scale",
+        "Water",
+        "Whisk",
+        "WhiteVinegar"
+      ],
+      "script": "foodscene/chocolate_cake/ChocolateCake.gd",
+      "manifest": "foodscene/chocolate_cake/chocolate_cake-plan.txt",
+      "pay": "free"
+    },
+    "checksums": {
+      "foodmodels/Tools/CakeTray.glb": [
+        133752,
+        "b8ac008df939acaac072ac1fcecca3721cd1aed9f443bd25ce57283391f54377"
+      ],
+      "foodscene/chocolate_cake/ChocolateCake.gd": [
+        16815,
+        "3e7cf41898815b50b04951d5d2a5802a6c0a5301229b50c521c4229d32e37d61",
+        "11c39f5fcec459363cd9aeb6dc56d9f8c63b24fa29adb6c55da2980a16f78aee"
+      ],
+      "foodscene/chocolate_cake/PastryProps.gd": [
+        3135,
+        "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
+        "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
+      ],
+      "foodscene/chocolate_cake/chocolate_cake-plan.txt": [
+        29689,
+        "86823639e3f14d132db2637bf858d1a5b15ab4914d518a49c30da171fd4d88fe",
+        "55a9907e886deb1fc0cebd7d69d9308476f053ca6da98b24608f312dcd535f90"
+      ],
+      "foodscene/chocolate_cake/sound/BakingSoda.wav": [
+        163082,
+        "eb53a5eee9dc42a42401eac536b5f5170be838a1687cb8575fedccc4647d3a27"
+      ],
+      "foodscene/chocolate_cake/sound/CakeFlour.wav": [
+        185652,
+        "b5bd0d39df282dfe90c80f61acc9d310f29690f97852bdbb1044904f71bc6866"
+      ],
+      "foodscene/chocolate_cake/sound/CakeOil.wav": [
+        185652,
+        "4c6d43d4f57a14ca5208fcd605a12cf0f8b1121d1bf2f82beb52c71393128974"
+      ],
+      "foodscene/chocolate_cake/sound/CakePlate.wav": [
+        155560,
+        "3bc2ecf25d80d5e82d38063b982acc4614e48f7260c6a78faecf465f1fa4008c"
+      ],
+      "foodscene/chocolate_cake/sound/CakeTin.wav": [
+        209476,
+        "346db9fcd944b2119dc671eadc019afe629daca323f2c0b3fd477a030f7742cd"
+      ],
+      "foodscene/chocolate_cake/sound/CakeTray.wav": [
+        178128,
+        "8b9575beefa4b6290424b2b7a4dabcfbd9dffb4c1b415c3249bdcd4c5e0743ad"
+      ],
+      "foodscene/chocolate_cake/sound/CasterSugar.wav": [
+        136750,
+        "703e6eb839223d4597171d663db04462109ce5d79a1d3b7ce4b6ec6ed5d1d7ba"
+      ],
+      "foodscene/chocolate_cake/sound/CoolingRack.wav": [
+        144274,
+        "3cbd536ecf2349dfc5ea386d0cc6a12733477ead53bd523b0139babd1de5eabd"
+      ],
+      "foodscene/chocolate_cake/sound/FineSalt.wav": [
+        124212,
+        "4c36d37a915680e1f7c9074d9c80d9392fe7643487fe89921ffae6b2f429a530"
+      ],
+      "foodscene/chocolate_cake/sound/MixBowl.wav": [
+        166844,
+        "b81b7551b50421b89f2ebf6532569f053c7ca9bc6aa3aeb7cbc42845b87bf68a"
+      ],
+      "foodscene/chocolate_cake/sound/NaturalCocoa.wav": [
+        166844,
+        "32febf9f9375c74c939ac142174109912253fa89caf0bc047dcad6982cca5c49"
+      ],
+      "foodscene/chocolate_cake/sound/OvenMitts.wav": [
+        140512,
+        "e29e519338bbd6b921fe2b22989ab0539cd3a36c13888b8df471015785e6865f"
+      ],
+      "foodscene/chocolate_cake/sound/PastryBrush.wav": [
+        170606,
+        "2dddf18a6da566c2d05ec67ee988bebbf82741376fab8d6833482c8e5d57142d"
+      ],
+      "foodscene/chocolate_cake/sound/Scale.wav": [
+        148036,
+        "ed35f6e15455b10ae8e97192e6d7754d38498410aeb6e01ffcea296b9e1b55f7"
+      ],
+      "foodscene/chocolate_cake/sound/Water.wav": [
+        136750,
+        "be86521071bf7a4bac5737ad2c6b9a8970106c834ccafb65cd68cff4b78f912f"
+      ],
+      "foodscene/chocolate_cake/sound/Whisk.wav": [
+        136750,
+        "9c13c832ca3ce85e07ce32bb7c990964b421c9bdd14dc12751a2e611de57caac"
+      ],
+      "foodscene/chocolate_cake/sound/WhiteVinegar.wav": [
+        209476,
+        "b1f6dc2658544d342d0bc1ebd939b31c3e1df7856347ecfe9afe1f5447d01e71"
+      ],
+      "foodscene/chocolate_cake/sound/add_BakingSoda.wav": [
+        178128,
+        "8d9435cc65f10df508224215e640265a236d5fe65c888ba097011ed35d0636af"
+      ],
+      "foodscene/chocolate_cake/sound/add_CakeFlour.wav": [
+        259630,
+        "3ef65b5031e4d41c7042722da06a226dce5ece8984963f7cc9fb324ede8124d8"
+      ],
+      "foodscene/chocolate_cake/sound/add_CakeOil.wav": [
+        336118,
+        "64a2ffeb50fce59f67d2ee3d68bd6f97ebdfe88f16a326b2a1da6145cc32baeb"
+      ],
+      "foodscene/chocolate_cake/sound/add_CasterSugar.wav": [
+        235808,
+        "40aed89296c67c264aa8022e7b7aad28da56e0b1153dbb87ee52403a22518f53"
+      ],
+      "foodscene/chocolate_cake/sound/add_FineSalt.wav": [
+        194430,
+        "e52c4fce3820f5c286c6e09740ff0ef1c507b7339311e0249ca89c4b35de65f3"
+      ],
+      "foodscene/chocolate_cake/sound/add_NaturalCocoa.wav": [
+        228284,
+        "93feb92928e9f4a0d60d62ab8bba4e770adaafaa88750ba8bfe41bb72563a6cc"
+      ],
+      "foodscene/chocolate_cake/sound/add_Water.wav": [
+        247092,
+        "905607777b8088b2ed8d194c913d6f6a7fab0f6d981294a5541ab90d34849653"
+      ],
+      "foodscene/chocolate_cake/sound/add_WhiteVinegar.wav": [
+        243330,
+        "90d88554fe44dfede0347caac5e31ac5fa28cd2774b41a5d846c8f60e0690fce"
+      ],
+      "foodscene/chocolate_cake/sound/bake.wav": [
+        420128,
+        "257ba7146310a326559efb0281bf0c2c43fc669f3321a01e41d0f950c0625cba"
+      ],
+      "foodscene/chocolate_cake/sound/bring_cart.wav": [
+        174368,
+        "6b47c9f062fe3791a2e22307a020463cb8d0be582e82f485c9a1485d2b6b07c4"
+      ],
+      "foodscene/chocolate_cake/sound/cool.wav": [
+        440190,
+        "8fced9cafd06ff65c45f94d11d8012629d66ddaf2d09f1b0b9105ba9c1623bdf"
+      ],
+      "foodscene/chocolate_cake/sound/decorate.wav": [
+        181890,
+        "9ec0e6876e3e02649d2c264f2f99a38181d68896797a2c49a255172870aa463e"
+      ],
+      "foodscene/chocolate_cake/sound/deliver.wav": [
+        155560,
+        "b8bc0f581b9aa99128439af5b6161156fc27219e8d32ff6d6056d0a3618cb8ad"
+      ],
+      "foodscene/chocolate_cake/sound/deliver_table.wav": [
+        278440,
+        "e9b8fccae7e28a35a1271c27132afc9ae3c1ce4e3895bd6afe5ed919431407c0"
+      ],
+      "foodscene/chocolate_cake/sound/dry.wav": [
+        892840,
+        "67e747ed64e69c1fb22f78554cd2a48806e55f7b7e6e3e1000ac4b2727b31260"
+      ],
+      "foodscene/chocolate_cake/sound/fill.wav": [
+        198190,
+        "56a77ae6572de213d130962a8097e923391d41a15bb38ee94b3a91157dd1a917"
+      ],
+      "foodscene/chocolate_cake/sound/finished.wav": [
+        339880,
+        "e6787edc1ebfde5609a527dfedba9c35c6015252e6424871c89cb74582b1e452"
+      ],
+      "foodscene/chocolate_cake/sound/grease.wav": [
+        336118,
+        "b8e399a5fc37e39c1254f29e4b61fd2a3ff767ca12f9f74ba4b4de026df145a7"
+      ],
+      "foodscene/chocolate_cake/sound/load_cart.wav": [
+        170606,
+        "98b3ba54a67d04e249df026ffae2fffaeb690ed630654f17f699f0f3d3657d75"
+      ],
+      "foodscene/chocolate_cake/sound/mix.wav": [
+        524200,
+        "875f799a2eb0a5b8566738c3b33ed51005343f3f1496dd8b38bddf144aed66cf"
+      ],
+      "foodscene/chocolate_cake/sound/order.mp3": [
+        89243,
+        "a5bc16dc12f4807f1d226df784e1309d2311fbd9b46450729c3fd57c03253f93"
+      ],
+      "foodscene/chocolate_cake/sound/preheat.wav": [
+        304770,
+        "978ff2c1fcf0253803d0531d16d1214d29f07bab9929cc78975f6c1c0eac3761"
+      ],
+      "foodscene/chocolate_cake/sound/push_cart.wav": [
+        140512,
+        "fb134b1e4d9d91f6da235800f5d65dd88381f4eacf75f214f29bd86d26ed18e1"
+      ],
+      "foodscene/chocolate_cake/sound/serve.wav": [
+        401320,
+        "27bf26e03cee38ad14eb918b45e00d0178a22eb485398a86978e7df203768ab2"
+      ],
+      "foodscene/chocolate_cake/sound/stir_dry.wav": [
+        194430,
+        "6273817057dedf91811527f29580441097b75b6ad955b1c39541f17e146864bf"
+      ],
+      "foodscene/chocolate_cake/sound/welcome.wav": [
+        308532,
+        "b71be00c4b1852f43102f5aff8fc1e740201c6aa0f80d75d45fb9a3d7e2c2c39"
+      ],
+      "foodscene/joojeh_kabab/KababProps.gd": [
+        6272,
+        "8a227cac0e1630c98d0072c835f4a729ff3ae1c0371051c2252939ebdff25198",
+        "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
+      ],
+      "foodscene/shared/CounterFoodProps.gd": [
+        6201,
+        "99979014e7c710b655fab84d913c91371d8e09f798d542f84a28527f827e6266",
+        "aaac5352020d39a274f847f70e7e63b2da486406cab646df533657128f28000c"
+      ],
+      "foodscene/shared/RecipeFlow.gd": [
+        30095,
+        "ed2dd884d8fdf027521252e3d0af6b74a3e6fdada490553a43150d0131b15a97",
+        "1b95729b55e1032b136a49a11e2cbc278f34f4f0a645c9b5470a77553675741b"
+      ],
+      "foodscene/sharedsounds/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3": [
+        32688,
+        "7e8508619159476fa64d423f1a5ae2fd4893dc5f131c8e5bd7bdbe5f3fbdc0ea"
+      ],
+      "foodscene/sharedsounds/Colander_CuttingBoard_Plate_ServingTray.mp3": [
+        32832,
+        "cdcc01d89169396c2cff9fc3b41ca86ec3b1c6e88885f411e39d4d2ea83606ac"
+      ],
+      "foodscene/sharedsounds/FryingPan_PotLid_StockPot.mp3": [
+        34848,
+        "7b08bfec6d098e5fbef246da25ae3c62c9090d3adcefb6c9a0aa6ffad2f08b15"
+      ],
+      "foodscene/sharedsounds/Oil_Spaghetti_TomatoPaste.mp3": [
+        45072,
+        "7d622b12ca916650a59bd5bdfc5ef9bc0e161e115b0358e1bef5435acebcfbdc"
+      ],
+      "foodscene/sharedsounds/Onion_Potato.mp3": [
+        39456,
+        "ee509e8ba09cb718fee0ef19d9c858b3637c7593393f71474eb435f6c6482daa"
+      ],
+      "foodscene/sharedsounds/Plate_ServingTray.mp3": [
+        21312,
+        "27247d347b0d42e13c6095870d84f05db96a9f8a82bcbff62c5b1c8e4d2bc6e3"
+      ],
+      "foodscene/sharedsounds/bring_cart.mp3": [
+        33552,
+        "c2c8d9117a9c70aaae3f05af7da3309e95a69d36334889c61fa744bf1c5c60fe"
+      ],
+      "foodscene/sharedsounds/close.mp3": [
+        20016,
+        "7d103be648cc197ed754c5313d68370a4d32014c96c996dbda8e19a91a7d0195"
+      ],
+      "foodscene/sharedsounds/deliver.mp3": [
+        61901,
+        "ff21630ff3bde10d424867faf3e56ce3e28af5bef70d4a69c8c9b785f9544639"
+      ],
+      "foodscene/sharedsounds/drawer_close.mp3": [
+        13104,
+        "f6b039697c5869bf0d06ec8cac90fd379d0d593c063b46f61883e6c47e3070bd"
+      ],
+      "foodscene/sharedsounds/drawer_open.mp3": [
+        52705,
+        "ca7fd3f6cfbb5ccbfbb09778c5d95090316fb263f5fd872af2a857d92b5585c5"
+      ],
+      "foodscene/sharedsounds/fryingpan.mp3": [
+        69424,
+        "44b1e987e7d2cc4262788be625f5a8c03eff2bd6a44357a70f051397a1ae8b68"
+      ],
+      "foodscene/sharedsounds/open.mp3": [
+        54377,
+        "b2618290ba0fd68fc6e25710d408edb33b6326fe320b0d78f6b97ce08f1f414c"
+      ],
+      "foodscene/sharedsounds/pan_down.mp3": [
+        57721,
+        "e5dc42939463e266cfbc43c71e8186351e53304b5cbc962230c9adcd2ce436c7"
+      ],
+      "foodscene/sharedsounds/pour.mp3": [
+        57721,
+        "4a97e91f4fc6ac8105a00c213f24be993efb72834325283fc3b6ed4c11dad9ca"
+      ],
+      "foodscene/sharedsounds/push_cart.mp3": [
+        31680,
+        "a0a10d84ce012bb3387426c3b6413a6eddfe2f46eafe0ef34779b5b40e824225"
+      ]
+    },
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "چای ایرانی",
+    "category": "نوشیدنی گرم",
+    "version": 1,
+    "needToUpdate": false,
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "قهوه ترک",
+    "category": "نوشیدنی گرم",
+    "version": 1,
+    "needToUpdate": false,
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "شربت بهارنارنج",
+    "category": "نوشیدنی سرد",
+    "version": 1,
+    "needToUpdate": false,
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "قهوه سرد",
+    "category": "نوشیدنی سرد",
+    "version": 1,
+    "needToUpdate": false,
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
+    "RequiredPay": "free"
+  }
+]

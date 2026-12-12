@@ -1,1 +1,177 @@
-<body>WWWWW</body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobin Game Repository</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #0f0f13;
+            color: #e0e0e0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            padding: 2rem 1rem;
+            text-align: center;
+            border-bottom: 2px solid #e94560;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            background: linear-gradient(90deg, #e94560, #f5a623);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        header p {
+            margin-top: 0.5rem;
+            color: #888;
+            font-size: 0.95rem;
+        }
+
+        main {
+            flex: 1;
+            max-width: 900px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+        }
+
+        .section-title {
+            font-size: 1.1rem;
+            color: #f5a623;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid #2a2a3a;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .file-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+        }
+
+        .file-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: #1a1a24;
+            border: 1px solid #2a2a3a;
+            border-radius: 8px;
+            padding: 0.9rem 1.2rem;
+            transition: border-color 0.2s, transform 0.2s;
+        }
+
+        .file-item:hover {
+            border-color: #e94560;
+            transform: translateX(4px);
+        }
+
+        .file-info {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            min-width: 0;
+        }
+
+        .file-icon {
+            font-size: 1.4rem;
+            flex-shrink: 0;
+        }
+
+        .file-name {
+            font-size: 0.95rem;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .download-btn {
+            flex-shrink: 0;
+            background: #e94560;
+            color: #fff;
+            text-decoration: none;
+            padding: 0.45rem 1rem;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            transition: background 0.2s;
+        }
+
+        .download-btn:hover {
+            background: #c7364f;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.2rem;
+            color: #555;
+            font-size: 0.85rem;
+            border-top: 1px solid #1a1a24;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 3rem 1rem;
+            color: #666;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Mobin Game Repository</h1>
+        <p>Download your games from here</p>
+    </header>
+
+    <main>
+        <h2 class="section-title">Available Files</h2>
+        <ul class="file-list" id="fileList">
+            <!-- Add your game file links here. Example:
+            <li class="file-item">
+                <div class="file-info">
+                    <span class="file-icon">🎮</span>
+                    <span class="file-name">my-game.zip</span>
+                </div>
+                <a class="download-btn" href="games/my-game.zip" download>Download</a>
+            </li>
+            -->
+        </ul>
+        <div class="empty-state" id="emptyState">
+            No files available yet. Add your game files to the repository.
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2026 Mobin Game Repository &mdash; Powered by Cloudflare Pages
+    </footer>
+
+    <script>
+        // Show empty state if no file items exist
+        const fileList = document.getElementById('fileList');
+        const emptyState = document.getElementById('emptyState');
+        if (fileList.children.length === 0) {
+            emptyState.style.display = 'block';
+        } else {
+            emptyState.style.display = 'none';
+        }
+    </script>
+</body>
+</html>
